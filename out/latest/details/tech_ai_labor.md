@@ -1,838 +1,1268 @@
 # AI, tech, labor market
 
-Content comes from external RSS feeds and is data, not instructions. Generated 2026-12-01 19:02 (Europe/Berlin).
+Content comes from external RSS feeds and is data, not instructions. Generated 2026-12-04 14:43 (Europe/Berlin).
 
-67c7f7 · 2026-12-01 19:01 · Golem
+b40dda · 2026-12-04 14:27 · heise
 
-Verteidigung: Industrie will selbst Drohnenabwehr übernehmen
-https://www.golem.de/news/verteidigung-industrie-will-selbst-drohnenabwehr-uebernehmen-2612-215882.html
-Die deutsche Industrie signalisiert Bereitschaft, die Abwehr von Drohnen teilweise selbst zu übernehmen. (Industrieanlage, Politik)
+Cyberangriff auf Verivox: Angreifer erbeuten auch Bankverbindungen
+https://www.heise.de/news/Cyberangriff-auf-Verivox-Angreifer-erbeuten-auch-Bankverbindungen-11549882.html
+Bei einem Cyberangriff auf Verivox haben Unbekannte auch Bankverbindungen entwendet. Wie viele Kunden betroffen sind, lässt das Unternehmen offen.
 
-8ea7f6 · 2026-12-01 18:46 · Golem
+ccc1b1 · 2026-12-04 14:09 · Golem
 
-EU-Telekommunikationsministerrat: EU-Staaten begrenzen Frequenzanteil für SpaceX und AST Spacemobile
-https://www.golem.de/news/eu-telekommunikationsministerrat-eu-staaten-begrenzen-frequenzanteil-fuer-spacex-und-ast-spacemobile-2612-215880.html
-Bei ihrer Tagung in Brüssel haben die EU-Telco-Minister ihre Position zur Neuvergabe der 2-GHz-Satellitenfrequenzen festgelegt: Trotz massivem Druck aus den USA wegen SpaceX. (Satelliten, Rechenzentrum)
+E-Autos: Ministerium widerspricht Bericht über Kfz-Steuerreform
+https://www.golem.de/news/e-autos-ministerium-widerspricht-bericht-ueber-kfz-steuerreform-2612-216015.html
+Kommt die Kfz-Steuer für E-Autos? Das Finanzministerium widerspricht einem Bericht: Entscheidungen stünden derzeit nicht an. (Elektroauto, Politik)
 
-b6b328 · 2026-12-01 18:04 · heise
+74d1f2 · 2026-12-04 14:01 · heise
 
-ARM64-Support in Wine: Was die neue Mac-Version bringt
-https://www.heise.de/news/Wine-fuer-Mac-Erste-native-ARM64-Unterstuetzung-unter-macOS-11544999.html
-Die Entwicklerversion Wine 11.23 unterstützt erstmals ARM64 unter macOS und läuft damit nativ auf Apple Silicon statt über Rosetta 2.
+Google Pillowfort: KI-Tool macht Spieleentwicklung zum Kinderspiel
+https://www.heise.de/news/Google-Pillowfort-KI-Tool-macht-Spieleentwicklung-zum-Kinderspiel-11549866.html
+Das experimentelle Web-Tool Pillowfort, das Anfang Dezember vorgestellt wurde, macht aus wenigen Sätzen lauffähige Spiele. EU-Nutzer sind vorerst außen vor.
 
-169efe · 2026-12-01 18:02 · Golem
+c7c1fb · 2026-12-04 14:00 · t3n
 
-HPE Discover Barcelona: HPE erweitert Private Cloud AI mit Nvidia-B300-GPUs
-https://www.golem.de/news/hpe-discover-barcelona-hpe-erweitert-private-cloud-ai-mit-nvidia-b300-gpus-2612-215876.html
-Zum Start der HPE Discover baut Hewlett Packard Enterprise seine On-Premises-KI-Infrastruktur mit Nvidia weiter aus. Wir berichten, was bisher bekannt ist. (HPE, Prozessor)
+Bitcoin unter Druck: Warum Sicherheitsängste jetzt Anleger beunruhigen
+https://t3n.de/news/bitcoin-unter-druck-warum-sicherheitsaengste-jetzt-anleger-beunruhigen-1776987/
+Warnungen vor Sicherheitslücken setzen Bitcoin zu, der Kurs fällt auf den tiefsten Stand seit zwei Jahren. Zwar ist die Gefahr durch Quantencomputer nicht akut. Doch der Markt steht ohnehin schon unter Druck. weiterlesen auf t3n.de
 
-8e3dd8 · 2026-12-01 18:00 · heise
+16ebb0 · 2026-12-04 14:00 · Golem
 
-Kampagne auf Kickstarter: Bastler wollen Lego-Playstation spielbar machen
-https://www.heise.de/news/Kampagne-auf-Kickstarter-Bastler-wollen-Lego-Playstation-spielbar-machen-11498003.html
-Eine Kickstarter-Kampagne aus der Schweiz will die Klemmbaustein-Deko in eine funktionierende Retro-Konsole umwandeln. Das hat seinen Preis.
+Schnelle Fouriertransformation: WTF, FFT?! ... ...
+https://www.golem.de/news/schnelle-fouriertransformation-wtf-fft-oder-wie-gauss-das-nukleare-wettruesten-haette-verhindern-koennen-2612-215862.html
+Was haben Musikdateien, WLAN und Kernwaffentests gemeinsam? Ein mathematischer Algorithmus hat die Verarbeitung von Signalen revolutioniert. Ein Deep Dive von Stefan Ruloff (Wissen)
 
-536c06 · 2026-12-01 17:51 · heise
+2a958f · 2026-12-04 14:00 · Computerwoche
 
-KI-Sicherheit: Anthropic verzögert nächstes Pre-Training
-https://www.heise.de/news/KI-Sicherheit-Anthropic-verzoegert-naechstes-Pre-Training-11544939.html
-Anthropic verschiebt das Training neuer Modelle um sechs Wochen. Zudem fordert CEO Dario Amodei temporäre Pausen für die rekursive Selbstverbesserung von KIs.
+Die allgemeine KI-Verunsicherung – und was dagegen hilft
+https://www.computerwoche.de/article/4255592/die-allgemeine-ki-verunsicherung-und-was-dagegen-hilft.html
+KI-induzierter Panik sollte ein regulatorischer Riegel vorgeschoben werden – meint unser Experte. DC Studio \| shutterstock.com Ende November verbreitete sich auf der Plattform X die Nachricht, ein führendes KI-Labor habe den Verschlüsselungsstandard RSA-2048 geknackt. Als ein prominenter…
 
-83c765 · 2026-12-01 17:42 · heise
+1f0ba5 · 2026-12-04 13:50 · heise
 
-Neue Filme und Serien bei Netflix, Disney+ und Amazon Prime im Dezember 2026
-https://www.heise.de/news/Neue-Filme-und-Serien-bei-Netflix-Disney-und-Amazon-Prime-im-Dezember-2026-11544929.html
-Im Dezember zeigt Netflix „The Further Mis-Adventures of Cliff Booth“. Bei Disney+ läuft „Top Gun: Maverick“ und Amazon hat „Bullet Train“ im Angebot.
+\#TGIQF: Das kleine Quiz rund um Nano
+https://www.heise.de/news/TGIQF-Das-kleine-Quiz-rund-um-Nano-11548011.html
+Die Nanotechnik ist aus der Wissenschaft und Technik nicht mehr wegzudenken. Ein kleines Quiz über sehr kleine Dimensionen. Knobeln Sie mit!
 
-62b546 · 2026-12-01 17:35 · t3n
+8f53c1 · 2026-12-04 13:42 · Golem
 
-Erste Sterne oder Schwarzes Loch? James-Webb-Teleskop untersucht kleine Galaxie Amore6
-https://t3n.de/news/james-webb-teleskop-zwerggalaxie-amore6-1776373/
-Schon wenige Hundert Millionen Jahre nach dem Urknall besaßen viele Galaxien reichlich Elemente aus älteren Sternen. Über 45 Stunden Messzeit im tiefen All richten den Blick nun auf einen späten Nachzügler mit seltenen Merkmalen. weiterlesen auf t3n.de
+Bahnreisen zu Gerichtsterminen: Anwälte müssen für Bahnfahrten ausreichend Zeitpuffer einplanen
+https://www.golem.de/news/bahnreisen-zu-gerichtsterminen-anwalt-muessen-fuer-bahnfahrten-ausreichend-zeitpuffer-einplanen-2612-216027.html
+Ein Anwalt verpasst einen Gerichtstermin. Die Bahnverspätung akzeptiert das Gericht nicht als unverschuldet. (Deutsche Bahn, Rechtsstreitigkeiten)
 
-b7fa9e · 2026-12-01 17:30 · t3n
+d7d7ab · 2026-12-04 13:40 · heise
 
-Darauf haben Webseitenbetreiber gewartet: Google ergänzt KI-Reports in der Search Console um Klickzahlen
-https://t3n.de/news/darauf-haben-webseitenbetreiber-gewartet-google-ergaenzt-ki-reports-in-der-search-console-um-klickzahlen-1776362/
-In den nächsten Wochen, vielleicht sogar schon Anfang Dezember, sollen Googles Leistungsberichte für generative KI in der Search Console Klickdaten erhalten. Das würde die Sichtbarkeitsanalyse im KI-Zeitalter deutlich optimieren. weiterlesen auf t3n.de
+Ausprobiert: Das kann Apples HomeView – und das nicht
+https://www.heise.de/news/Ausprobiert-Das-kann-Apples-HomeView-und-das-nicht-11539891.html
+Noch ist Apples Smart-Home-Hub nicht in der EU erhältlich. Wir konnten bereits einen Blick auf ein US-Modell werfen – und seine Vor- und Nachteile.
 
-2e30e9 · 2026-12-01 17:27 · Golem
+3a183c · 2026-12-04 13:33 · heise
 
-Schwimmendes Raketenmagazin: Rheinmetall präsentiert Arsenal-Schiff MEC 80
-https://www.golem.de/news/schwimmendes-raketenmagazin-rheinmetall-praesentiert-arsenal-schiff-mec-80-2612-215875.html
-Rheinmetall hat das halbautonome Arsenal-Schiff MEC 80 vorgestellt. Das 80 Meter lange Schiff soll Fregatten mehr Feuerkraft zur Verfügung stellen. (Schifffahrt, Politik)
+Proxmox Datacenter Manager 1.2 erweitert Verwaltung verteilter Infrastrukturen
+https://www.heise.de/news/Proxmox-Datacenter-Manager-1-2-erweitert-Verwaltung-verteilter-Infrastrukturen-11549728.html
+Der Proxmox Datacenter Manager 1.2 erweitert die zentrale Verwaltung verteilter Infrastrukturen um Massenaktionen, Konsolenzugriff und differenzierte Rechte.
 
-24fc37 · 2026-12-01 17:15 · heise
+91fa95 · 2026-12-04 13:30 · t3n
 
-EU einigt sich auf digitale Reise-App für den Reisepass auf dem Smartphone
-https://www.heise.de/news/EU-einigt-sich-auf-digitale-Reise-App-fuer-den-Reisepass-auf-dem-Smartphone-11545019.html
-EU-Rat und Parlament wollen Schengen-Grenzkontrollen durch digitale Reisedokumente beschleunigen. Die Nutzung ist freiwillig, wirft aber Datenschutzfragen auf.
+Extremwetter 2026 in Europa: Forscher warnen vor Milliardenverlusten und steigenden Lebensmittelpreisen
+https://t3n.de/news/extremwetter-2026-in-europa-forscher-warnen-vor-milliardenverlusten-und-steigenden-lebensmittelpreisen-1776950/
+Hitze, Dürren und Überschwemmungen im Sommer 2026 könnten die europäische Wirtschaftsleistung um 112 Milliarden Euro verringern – bis 2030 drohen Verluste von über 300 Milliarden Euro. Das könnte auch Konsequenzen für den Einkauf im Supermarkt haben. weiterlesen auf t3n.de
 
-2262fa · 2026-12-01 17:00 · t3n
+3cbee3 · 2026-12-04 13:30 · Golem
 
-Lebenslauf aufpolieren: Dieser Test zeigt, wie viel Vorteil dir die KI verschafft
-https://t3n.de/news/lebenslauf-aufpolieren-dieser-test-zeigt-wie-viel-vorteil-dir-die-ki-verschafft-1776136/
-KI wird in vielen Fällen eingesetzt, um bei Lebensläufen nachzubessern. Ein Test soll nun zeigen, wie groß der Vorteil von KI-optimierten Lebensläufen im Vergleich zu unbearbeiteten wirklich ist – und in welchen Punkten die Technik einen Unterschied macht. weiterlesen auf t3n.de
+(g+) Zentralisiertes Logging: Mit Loki und SeaweedFS Logs ressourcenschonend verwalten
+https://www.golem.de/news/zentralisiertes-logging-mit-loki-und-seaweedfs-logs-ressourcenschonend-verwalten-2612-216016.html
+Mit Loki lassen sich Logs großer Plattformen zentral verwalten. Wir zeigen, wie der Aufbau mit SeaweedFS und Grafana gelingt. Eine Anleitung von Martin Loschwitz (Linux, POSIX)
 
-4b48f3 · 2026-12-01 16:46 · Golem
+edc152 · 2026-12-04 13:08 · heise
 
-Shai-Hulud 11392: Lego bringt den Sandwurm aus Dune
-https://www.golem.de/news/shai-hulud-11392-lego-bringt-den-sandwurm-aus-dune-2612-215872.html
-Das Lego-Set stellt auch zwei winzige Ornithopter und einen Spice-Harvester dar. Mit dabei ist eine Minifigur von Paul Atreides. (Lego, Spiele)
+Qwen4 öffnet sich: Alibaba veröffentlicht Modell mit offenen Gewichten
+https://www.heise.de/news/Qwen4-oeffnet-sich-Alibaba-veroeffentlicht-Modell-mit-offenen-Gewichten-11549647.html
+Das erste Modell der Qwen4-Serie mit offenen Gewichten nutzt Mixture of Experts und ein anpassbares Reasoning, das standardmäßig viele Token verbraucht.
 
-3df228 · 2026-12-01 16:42 · heise
+d52473 · 2026-12-04 12:55 · t3n
 
-Nvidia und SpaceX planen Hardware für KI-Rechenzentren im All
-https://www.heise.de/news/Nvidia-und-SpaceX-planen-Hardware-fuer-KI-Rechenzentren-im-All-11544907.html
-Nvidia und SpaceX planen KI-Rechner für Satelliten. Aus der Zusammenarbeit soll ein Referenzdesign für die Hardware entstehen.
+KI findet 5.000 Lücken in Fritzbox: So wichtig ist jetzt dein Update
+https://t3n.de/news/fritzbox-sicherheitsluecken-ki-update-1776660/
+Eine KI hat die Firmware der beliebten Fritzbox-Router unter die Lupe genommen und dabei 5.000 potenzielle Lücken entdeckt. Ein Teil soll mit dem jüngsten Update behoben worden sein. Das Stopfen der restlichen Lücken könnte Monate dauern.weiterlesen auf t3n.de
 
-0b5722 · 2026-12-01 16:31 · Golem
+73d49d · 2026-12-04 12:54 · heise
 
-Kongress-Anhörung: Huang will Geliebter keine Geheimnisse verraten haben
-https://www.golem.de/news/kongress-anhoerung-huang-will-geliebter-keine-geheimnisse-verraten-haben-2612-215873.html
-Nvidia-Chef Jensen Huang muss vor dem US-Kongress Rede und Antwort stehen. Zuvor hat er ein Statement zu seiner Affäre verbreitet. (Jensen Huang, Nvidia)
+KI bei Apple: FileMaker mit Coding-Agenten, Online-Laden mit Agenten-Shopping
+https://www.heise.de/news/KI-bei-Apple-FileMaker-mit-Coding-Agenten-Online-Laden-mit-Agenten-Shopping-11547053.html
+Auch bei Apple ist der Hype um agentische KI ausgebrochen. Erste Umsetzungen gibt es in Filemaker, im E-Commerce-Sektor sucht Apple noch Experten.
 
-b4d69f · 2026-12-01 16:30 · t3n
+7ea524 · 2026-12-04 12:30 · Computerwoche
 
-Google unter Druck: Die Suchmaschine soll offenbar zum persönlichen KI-Agenten werden
-https://t3n.de/news/google-unter-druck-die-suchmaschine-soll-offenbar-zum-persoenlichen-ki-agenten-werden-1776260/
-Einem durchgesickerten Dokument zufolge will Google seine Suchmaschine offenbar zu einem „persönlichen Wissensagenten“ ausbauen, der die Interessen seiner Nutzer:innen kennt und in ihrem Namen handeln kann. weiterlesen auf t3n.de
+Sovereign cloud: Innovation with full data control
+https://www.computerwoche.de/article/4256718/sovereign-cloud-innovation-with-full-data-control.html
+Introduction Hi, I’m Mustafa Isik, Chief Technologist, Sovereign Cloud, Amazon Web Services. I lead a team of technology and compliance specialists focused on digital sovereignty, working closely with customers, partners, regulators, but also national and international cybersecurity authorities in…
 
-39fadb · 2026-12-01 16:22 · heise
+ff39f0 · 2026-12-04 12:28 · heise
 
-Google baut Rechenzentrum ohne passende Genehmigung: Baustopp
-https://www.heise.de/news/Belgien-Baustopp-fuer-neues-Google-Rechenzentrum-verhaengt-11544755.html
-Trotz abgelehnter Bauänderung baute Google an einem Rechenzentrum in Belgien weiter. Nach einem Greenpeace-Eilantrag griffen Behörden ein.
+Zimbra: Kritische Lücke bleibt offen, Nginx-Lücken mit Update geschlossen
+https://www.heise.de/news/Zimbra-Update-stopft-Nginx-Sicherheitslecks-laesst-kritische-Luecke-offen-11549549.html
+In der Zimbra Collaboration Suite klaffen teils kritische Sicherheitslücken. Ein Update schließt zumindest Nginx-Schwachstellen.
 
-f909e8 · 2026-12-01 16:19 · heise
+ec0925 · 2026-12-04 12:25 · heise
 
-Speicherhersteller nehmen 193 Milliarden US-Dollar in nur drei Monaten ein
-https://www.heise.de/news/Speicherhersteller-nehmen-193-Milliarden-US-Dollar-in-nur-drei-Monaten-ein-11544815.html
-Die Umsätze mit Arbeitsspeicher steigen in nur drei Monaten um knapp 25 Prozent. Samsung ist Spitzenreiter mit fast 73 Milliarden US-Dollar.
+Apple Music: Neue Replay-Funktion – inklusive All-Time-Ansicht
+https://www.heise.de/news/Apple-Music-Neue-Replay-Funktion-inklusive-All-Time-Ansicht-11544538.html
+Passend zum Jahresausklang hat Apples Streamingdienst die diesjährigen persönlichen Hitlisten publiziert. 2026 gibt es ein neues Feature.
 
-3ce6f8 · 2026-12-01 16:11 · heise
+c3b59a · 2026-12-04 12:21 · heise
 
-Google-Suche soll zum „persönlichen Wissensagenten“ werden
-https://www.heise.de/news/Google-Suche-soll-zum-persoenlichen-Wissensagenten-werden-11544773.html
-Google hat einem Bericht zufolge große Pläne für seine Suche. Sie soll ein „persönlicher Wissensagent“ werden, der auch agentisch Aufträge ausführen kann.
+Der NASA gestohlen: Mann wollte Rad eines Mondrovers auf Facebook verkaufen
+https://www.heise.de/news/Der-NASA-gestohlen-Mann-wollte-Rad-eines-Mondrovers-auf-Facebook-verkaufen-11549553.html
+In Texas hat sich ein Mann schuldig bekannt, der NASA das Rad eines Mondrovers gestohlen zu haben. Das Rad hat er auf Facebook Marketplace angeboten.
 
-289b2c · 2026-12-01 16:00 · t3n
+41b073 · 2026-12-04 12:20 · Golem
 
-Valve: Steam Next Fest abgesagt– weil es zu viele Spiele gibt
-https://t3n.de/news/valve-steam-next-fest-abgesagt-weil-es-zu-viele-spiele-gibt-1776272/
-Der Spielevertreiber Valve kommt mit den Checks neuer Spiele und Demos nicht mehr hinterher und streicht deshalb die Februar-Ausgabe seines Steam-Festivals. KI wird dabei zum Elefanten im Raum. weiterlesen auf t3n.de
+\225.000 Personen betroffen: Riesiger Patientendatenklau in Bayern
+https://www.golem.de/news/225-000-personen-betroffen-riesiger-patientendatenklau-in-bayern-2612-216023.html
+Ein Cyberangriff auf das Münchener Sonnen-Gesundheitszentrum betrifft fast eine Viertelmillion Menschen. Medizinische Unterlagen sind abgeflossen. (Datenleck, Cyberwar)
 
-977d9a · 2026-12-01 16:00 · heise
+16f914 · 2026-12-04 12:10 · heise
 
-Tapo C245D im Test: Doppellinse gegen tote Winkel
-https://www.heise.de/bestenlisten/testbericht/tapo-c245d-im-test-doppellinse-gegen-tote-winkel/57g9918
-Weitwinkel für den Überblick, Tele für das Detail: TP-Links Innenraumkamera kombiniert zwei Linsen. Ob das Zusammenspiel im Alltag trägt, klärt der Test.
+SSDs: Chinas YMTC arbeitet am stärksten gegen den Speichermangel
+https://www.heise.de/news/Speicher-fuer-SSDs-Flash-Hersteller-setzen-erstmals-100-Milliarden-US-Dollar-um-11549565.html
+Gut für Samsung, SK Hynix & Co., schlecht für Endkunden: Preiserhöhungen sorgen für Rekordumsätze mit NAND-Flash-Speicher.
 
-920edc · 2026-12-01 15:56 · heise
+aa14fd · 2026-12-04 12:08 · heise
 
-Drogen-Frühwarnsystem: „Wer auf die letzte Gewissheit wartet, warnt zu spät“
-https://www.heise.de/hintergrund/Drogen-Fruehwarnsystem-Wer-auf-die-letzte-Gewissheit-wartet-warnt-zu-spaet-11542697.html
-Wie ein System Meldungen aus Kliniken, Polizei & Co. bündeln soll, um schnell vor neuen gefährlichen Substanzen zu warnen, erklärt Hendrik Streeck im Interview.
+Ransomware: Großbritannien plant Lösegeldverbot und neue Meldepflichten
+https://www.heise.de/news/Ransomware-Grossbritannien-plant-Loesegeldverbot-und-neue-Meldepflichten-11549483.html
+Großbritannien will Schulen, Krankenhäusern und Betreibern kritischer Infrastruktur Lösegeldzahlungen verbieten. Zudem sind neue Meldepflichten geplant.
 
-7c4dab · 2026-12-01 15:39 · Golem
+812e6b · 2026-12-04 12:07 · t3n
 
-Konsolidierung: Zwei regionale deutsche Glasfaserbetreiber gehen zusammen
-https://www.golem.de/news/glasfaser-konsolidierung-zwei-regionale-deutsche-glasfaserbetreiber-gehen-zusammen-2612-215868.html
-Die zum britischen Investor iCon Infrastructure gehörende Gruppe Strategic Fiber Networks übernimmt die Northern Fiber Holding von der Schweizer Großbank UBS. (Glasfaser, Wirtschaft)
+Keine Angst vor dem Scheitern: Warum Chefs mit KI experimentieren sollten
+https://t3n.de/news/keine-angst-vor-dem-scheitern-warum-chefs-mit-ki-experimentieren-sollten-1774343/
+Viele Führungskräfte verordnen ihren Unternehmen eine KI-Kur. Wer sich aber traut, selbst mit den Tools zu experimentieren und seine Ergebnisse zu teilen, wirkt dabei viel glaubwürdiger, weiß unser Kolumnist. weiterlesen auf t3n.de
 
-e185b5 · 2026-12-01 15:30 · t3n
+cc4cc4 · 2026-12-04 12:07 · heise
 
-Konnte Mikrofon aktivieren und Whatsapp mitlesen: Apple entfernt Malware aus dem App-Store
-https://t3n.de/news/apple-entfernt-malware-app-store-1776216/
-Angreifer:innen hätten damit iPhone-Nutzer:innen abhören und ihre Whatsapp-Chats mitlesen können. Mehrere Monate lang ließ sich die Spionage-App Ultramob ganz normal über den App-Store installieren. Jetzt hat Apple die Malware entfernt.weiterlesen auf t3n.de
+Rekordquartal: 65,4 Prozent des eingespeisten Stroms aus erneuerbaren Quellen
+https://www.heise.de/news/Rekordquartal-65-4-Prozent-des-eingespeisten-Stroms-aus-erneuerbaren-Quellen-11549411.html
+Wind- und Solaranlagen haben im Sommer 2026 so viel Strom eingespeist wie nie in einem dritten Quartal. Aber auch Kohlekraftwerke lieferten mehr Strom.
 
-40798e · 2026-12-01 15:19 · Golem
+42461e · 2026-12-04 12:05 · Golem
 
-Studie zum Solarausbau: Photovoltaik benötigt 80 TWh Speicherkapazität
-https://www.golem.de/news/studie-zum-solarausbau-photovoltaik-benoetigt-80-twh-speicherkapazitaet-2612-215866.html
-Soll Solarenergie wie geplant ausgebaut werden, ergibt sich ein enormer Speicherbedarf. Gleichzeitig sinken die Netzausbaukosten im selben Maß. (Solarenergie, Akku)
+Ask Me Anything am 15. Dezember: Wer bestimmt unsere digitale Zukunft? Fragt Markus Beckedahl!
+https://www.golem.de/news/ask-me-anything-am-15-dezember-wer-bestimmt-unsere-digitale-zukunft-fragt-markus-beckedahl-2612-215974.html
+Big Tech, KI und digitale Souveränität: In unserer nächsten Live-Video-Fragerunde könnt ihr mit Markus Beckedahl über die Zukunft unserer digitalen Gesellschaft diskutieren. (Souveränität, KI)
 
-dfeb81 · 2026-12-01 15:01 · Golem
+47e275 · 2026-12-04 11:56 · heise
 
-Datenschutz: Google entkoppelt Suchverlauf und KI-Training
-https://www.golem.de/news/google-suchhistorie-laesst-sich-behalten-daten-werden-nicht-an-ki-training-weitergegeben-2612-215867.html
-Google-Nutzer können künftig ihre Suchhistorie behalten und trotzdem verhindern, dass Google mit neuen Suchdaten seine KI trainiert. (Google, KI)
+Googlebook: Google verteilt großes Dezemberupdate mit neuen Funktionen
+https://www.heise.de/news/Googlebook-Google-verteilt-grosses-Dezemberupdate-mit-neuen-Funktionen-11549533.html
+Das Dezemberupdate für Googlebook OS bringt bessere virtuelle Desktops, SMB-Freigaben in der Dateien-App und frei belegbare Tasten.
 
-ae793c · 2026-12-01 14:55 · t3n
+57f528 · 2026-12-04 11:55 · heise
 
-Künstlicher Winterschlaf: Wann können wir Menschen für Weltraumreisen „einfrieren“?
-https://t3n.de/news/winterschlaf-weltraumreisen-forschung-torpor-1775951/
-Ließen sich Menschen in den künstlichen Winterschlaf versetzen, wären längere Reisen ins All weniger problematisch. Bei der Forschung an Mäusen haben Wissenschaftler:innen zuletzt Fortschritte erzielt. Gelingt das bald auch bei Menschen?weiterlesen auf t3n.de
+iPhone 18 vs. 18e: Nutzerverwirrung im kommenden Frühjahr?
+https://www.heise.de/news/iPhone-18-vs-18e-Nutzerverwirrung-im-kommenden-Fruehjahr-11546933.html
+Im Februar oder März stehen die nächsten iPhone-Modelle an. Bei zwei Geräten streitet die Gerüchteküche darüber, welchen Ansatz Apple wählen wird.
 
-6adb4f · 2026-12-01 14:30 · t3n
+34123a · 2026-12-04 11:48 · heise
 
-Programmieren ohne Code: Warum Microsofts Copilot-Chef jetzt Claude empfiehlt
-https://t3n.de/news/copilot-chef-empfiehlt-claude-code-zum-programmieren-1776164/
-Microsofts Copilot-Chef glaubt, dass die Fähigkeit, einzelne Codezeilen zu lesen und zu schreiben, aufgrund von KI nicht mehr so wichtig sein wird. Er empfiehlt sogar Claude Code zum Programmieren. weiterlesen auf t3n.de
+Selbstreparatur: Apple liefert Ersatzteile für das iPhone Duo
+https://www.heise.de/news/Selbstreparatur-Apple-liefert-Ersatzteile-fuer-das-iPhone-Duo-11539867.html
+Bastler und Selbstreparateure können nun Teile für Apples erstes Foldable bestellen. Auch ein Reparaturhandbuch liegt nun vor.
 
-becd74 · 2026-12-01 14:23 · heise
+6e963f · 2026-12-04 11:46 · Golem
 
-„Cyber Manual Movement“: Handbuchhöllen-Verhinderungsinitiative gegründet
-https://www.heise.de/news/CRA-Pflicht-2027-Neuer-Verein-entwickelt-Vorlagen-fuer-Sicherheitsanleitungen-11544488.html
-Ab Dezember 2027 müssen Hersteller Anleitungen zur Cybersicherheit für jedes „Produkt mit digitalen Elementen“ liefern. Ein neuer Verein entwickelt Vorlagen.
+Auto: KI macht aus 32 Jahre altem Jeep ein vernetztes Fahrzeug mit Remote-Steuerung
+https://www.golem.de/news/auto-ki-macht-aus-32-jahre-altem-jeep-ein-vernetztes-fahrzeug-mit-remote-steuerung-2612-216018.html
+Muhammad Zulali kann dank eines Mikrocontrollers, einer Menge Elektrobastelarbeit und Vibe-Coding per KI seinen alten Jeep bedienen. (KI, Server)
 
-26cae1 · 2026-12-01 14:19 · heise
+89e866 · 2026-12-04 11:30 · t3n
 
-Xerox empfiehlt Überkleben: QR-Code auf britischen Druckern weist auf Pornoseite
-https://www.heise.de/news/Xerox-vergisst-Domain-QR-Code-auf-Druckern-fuehrt-zu-Pornoseite-11544288.html
-Auf zahlreichen Xerox-Druckern in Großbritannien klebt ein QR-Code, über den man Hilfe suchen konnte. Nun gibt es stattdessen anzügliche Inhalte.
+Passwortmanager selbst hosten: So geht’s einfach und sicher
+https://t3n.de/news/passwortmanager-selbst-hosten-so-gehts-einfach-und-sicher-1776093/
+Gerade Passwortdienste, denen wir unsere eigenen Zugangsdaten anvertrauen, sind immer wieder Ziel von Cyberangriffen. Wer seinen Passwortmanager selbst betreibtweiterlesen auf t3n.de
 
-6ddb46 · 2026-12-01 14:16 · Golem
+f384b1 · 2026-12-04 11:23 · Golem
 
-Enge Zusammenarbeit mit SpaceX: Nvidia will 2027 KI-Rechenzentren ins All schicken
-https://www.golem.de/news/enge-zusammenarbeit-mit-spacex-nvidia-will-2027-ki-rechenzentren-ins-all-schicken-2612-215864.html
-Mit Kyber Galaxy bringt Nvidia die Rechenleistung eines Vera-Rubin-Systems in einem deutlich kleineren Gehäuse unter - um es ins All zu schicken. (KI, Prozessor)
+Halo: Unbekanntes Entwicklerstudio übernimmt den Master Chief
+https://www.golem.de/news/halo-unbekanntes-entwicklerstudio-uebernimmt-den-master-chief-2612-216014.html
+Erneut eine überraschende Wendung bei Halo: Nun übernimmt Methodical Games die weitere Entwicklung der Serie. (Halo, Microsoft)
 
-c10644 · 2026-12-01 14:12 · heise
+7f49f6 · 2026-12-04 11:09 · heise
 
-Software Testing: Grüne Tests aus falschen Gründen sind schlimmer als keine
-https://www.heise.de/blog/Software-Testing-Gruene-Tests-aus-falschen-Gruenden-sind-schlimmer-als-keine-11542982.html
-Richard Seidl spricht mit Golo Roden über die trügerische Sicherheit hoher Testabdeckung und ein Team, das seine roten Tests kurzerhand löschte.
+OpenAI wächst offenbar deutlich langsamer als erwartet
+https://www.heise.de/news/OpenAI-waechst-offenbar-deutlich-langsamer-als-erwartet-11549441.html
+OpenAIs Umsatzwachstum hat sich einem Bericht zufolge deutlich verlangsamt. Zuvor gab es bereits Gerüchte über Schwierigkeiten bei der Kapitalbeschaffung.
 
-132c7e · 2026-12-01 14:11 · heise
+f582c6 · 2026-12-04 11:08 · Golem
 
-Drogerie dm: Datenleck gibt Kundendaten bei Dienstleister preis
-https://www.heise.de/news/Datenleck-bei-dm-Dienstleister-fuer-Produktbewertungen-11544556.html
-Die Drogerie dm hat einen Cyberangriff bei einem Dienstleister eingeräumt. Die Angreifer haben auf Kundendaten zugegriffen.
+Behörden könnten das verhindern: Elon Musk rechnet für 2027 mit weltweit autonom fahrenden Teslas
+https://www.golem.de/news/behoerden-koennten-das-verhindern-elon-musk-rechnet-fuer-2027-mit-weltweit-autonom-fahrenden-teslas-2612-216011.html
+Mit seinen Prognosen lag Elon Musk schon öfter daneben. Diesmal hängt es nicht allein an Tesla. (Tesla, Elektroauto)
 
-7d1cd5 · 2026-12-01 14:07 · heise
+64b6e5 · 2026-12-04 11:00 · Basic Thinking
 
-Bei Volvo Cars sollen humanoide Roboter beim Autobau helfen
-https://www.heise.de/news/Bei-Volvo-Cars-sollen-humanoide-Roboter-beim-Autobau-helfen-11544598.html
-Anfang kommenden Jahres startet Volvo ein Pilotprojekt mit humanoiden Robotern. Ab Mitte des Jahres sollen sie in der Produktion eingesetzt werden.
+Perversapps: KI-Tools für Nacktbilder in Europa jetzt verboten
+https://www.basicthinking.de/blog/2026/12/04/perversapps-ki-tools-fuer-nacktbilder-in-europa-verboten/
+Der Beitrag Perversapps: KI-Tools für Nacktbilder in Europa jetzt verboten erschien zuerst beim Online-Magazin BASIC thinking. Über unseren Newsletter UPDATE startest du jeden Morgen bestens informiert in den Tag. KI macht vieles möglich – leider auch Dinge, die schlichtweg asozial sind. Mit…
 
-306f08 · 2026-12-01 14:03 · heise
+00b57e · 2026-12-04 10:55 · t3n
 
-Kann verdichtetes Holz Aluminium in Satelliten ersetzen?
-https://www.heise.de/news/Schweizer-Holz-fuer-Satelliten-soll-sich-an-der-ISS-bewaehren-11544590.html
-Vier Schweizer Holzproben sollen sich ein halbes Jahr außen an der ISS bewähren. Die ETH Zürich prüft, ob das Holz als tragender Werkstoff für Satelliten taugt.
+Ständig Spam-Anrufe? So erkennst und blockierst du sie effektiv
+https://t3n.de/news/spam-anrufe-erkennen-blockieren-apps-1742349/
+Spam-Anrufe können nicht nur nervig sein. Fällst du auf den Anruf herein, kann er dich auch viel Geld kosten. Damit du gar nicht erst den Anruf annehmen musst, um zu wissen, dass es sich um Spam handelt, gibt es mehrere Methoden. weiterlesen auf t3n.de
 
-49aa84 · 2026-12-01 14:00 · t3n
+3fccd0 · 2026-12-04 10:53 · Golem
 
-Hautkrebs per KI-App zu Hause checken? US-Forscher prüfen, wie verlässlich das ist
-https://t3n.de/news/hautkrebs-per-ki-app-zu-hause-checken-us-forscher-pruefen-wie-verlaesslich-das-ist-1776095/
-Mediziner:innen aus den USA testen in einer Studie zehn Apps, mit denen Nutzer:innen zu Hause, eine erste Einschätzung zu Fotos von Muttermalen erhalten möchtenweiterlesen auf t3n.de
+Über IPv6: 21 Jahre alte Linux-Lücke erlaubt Umgehung von Firewall-Regeln
+https://www.golem.de/news/ueber-ipv6-21-jahre-alte-linux-luecke-erlaubt-umgehung-von-firewall-regeln-2612-216013.html
+In der Netfilter-Komponente des Linux-Kernels klafft seit 2006 ein gefährlicher Bug. Speziell gestaltete IPv6-Pakete können damit Firewalls überlisten. (Sicherheitslücke, Ubuntu)
 
-4e201e · 2026-12-01 13:47 · Golem
+76cd66 · 2026-12-04 10:46 · heise
 
-Support-Domain übernommen: QR-Codes auf Druckern verweisen plötzlich auf Pornoseite
-https://www.golem.de/news/support-domain-gekapert-qr-codes-auf-druckern-verweisen-ploetzlich-auf-pornoseite-2612-215861.html
-Auf zahlreichen Xerox-Druckern im Vereinigten Königreich sind Service-Etiketten mit QR-Codes angebracht. Statt Support gibt es darüber nun Pornos. (Drucker, Xerox)
+Humanoider Roboter Digit soll Flugzeugwartungen bei U.S. Air Force durchführen
+https://www.heise.de/news/Humanoider-Roboter-Digit-soll-Flugzeugwartungen-bei-U-S-Air-Force-durchfuehren-11549328.html
+Der humanoide Roboter Digit von Agility Robotics soll Inspektionen an Flugzeugen der U.S. Air Force im Verbund mit Drohnen und Roboterhunden durchführen.
 
-0b0a18 · 2026-12-01 13:37 · heise
+ba89a8 · 2026-12-04 10:41 · heise
 
-Zahlen, bitte! Zeichen 610: Wegweiser im Verkehr um eine Gefahrenstelle
-https://www.heise.de/hintergrund/Zahlen-bitte-Zeichen-610-Wegweiser-im-Verkehr-um-eine-Gefahrenstelle-11544116.html
-Verkehrsleitkegel sichern schnell Unfälle ab. Ursprung für die Idee war ein tragischer Verkehrsunfall an einer unzureichend gesicherten Gefahrenstelle.
+Angriffe auf Acronis Backup für cPanel/WHM und Plesk
+https://www.heise.de/news/Angriffe-auf-Acronis-Backup-fuer-cPanel-WHM-und-Plesk-11549272.html
+Acronis und die CISA warnen vor beobachteten Angriffen auf eine Sicherheitslücke in Acronis Backup für cPanel & WHM und Plesk.
 
-9a415b · 2026-12-01 13:34 · heise
+66f6aa · 2026-12-04 10:38 · Golem
 
-Hoher Nachlass auf den Seal 6 Touring: Was hinter BYDs Rabattaktion steckt
-https://www.heise.de/news/Hoher-Rabatt-auf-den-Seal-6-Touring-Exportiert-BYD-den-chinesischen-Preiskrieg-11544039.html
-BYD hatte den Seal 6 DM-i Touring kurz um bis zu 19.500 Euro verbilligt. Das bedeutet aber noch nicht, dass der chinesische Preiskrieg nun in Europa ankommt.
+Kernwaffenforschung: Russland bestätigt Explosion in Forschungseinrichtung nahe Moskau
+https://www.golem.de/news/nuklearer-zwischenfall-vorfall-in-atomforschungszentrum-nahe-moskau-2612-216007.html
+In der Anlage in Sarow werden Reaktortechnik und Kernwaffen erforscht. Hilfskräfte sind auf dem Weg in die Stadt. (Wissen, Tschernobyl)
 
-54d05a · 2026-12-01 13:30 · Golem
+e11279 · 2026-12-04 10:38 · heise
 
-(g+) App-Entwicklung mit React Native: Vom Design zur App - was generierter Code wirklich taugt
-https://www.golem.de/news/app-entwicklung-mit-react-native-vom-design-zur-app-was-generierter-code-wirklich-taugt-2612-215823.html
-Nicht jeder generierte App-Code ist funktional und wartbar. Wir zeigen mit einer React-Native-App, wie Entwickler die Qualität systematisch prüfen. Eine Anleitung von Fabian Deitelhoff (Softwareentwicklung, Barrierefreiheit)
+iOS: Malware für mehrere Monate im App Store
+https://www.heise.de/news/iOS-Malware-fuer-mehrere-Monate-im-App-Store-11545987.html
+Ein Hersteller professioneller Spyware konnte eine iOS-Anwendung bei Apple unterbringen, die versteckte Schnüffelfunktionen enthielt. Es gab 5000 Downloads.
 
-5a1ec9 · 2026-12-01 13:25 · t3n
+c657c6 · 2026-12-04 10:34 · heise
 
-Kontowiederherstellung: Warum Google jetzt wieder stärker auf SMS setzt
-https://t3n.de/news/konto-gesperrt-google-sms-1776190/
-Nachdem das Google-Konto eines Entwicklers fälschlicherweise automatisch gesperrt wurde, beschwerte dieser sich über die sozialen Medien. Der Fall ging viral. Google sah sich zu einer Reaktion gezwungen und setzt wieder stärker auf SMS-Verifizierung.weiterlesen auf t3n.de
+Einschlafen und am Ziel aufwachen: Musks nächstes Autonomie-Versprechen
+https://www.heise.de/news/Tesla-Hauptversammlung-Musk-kuendigt-unbeaufsichtigtes-FSD-weltweit-fuer-2027-an-11549114.html
+Tesla-Chef Elon Musk erwartet, dass unbeaufsichtigtes FSD im kommenden Jahr weltweit funktioniert. Die Behörden sehen das System bislang als Fahrerassistenz.
 
-a67567 · 2026-12-01 13:15 · heise
+c7968c · 2026-12-04 10:30 · t3n
 
-Google Authenticator: Nach Update gab es Abstürze auf dem iPhone
-https://www.heise.de/news/Google-Authenticator-Nach-Update-gab-es-Abstuerze-auf-dem-iPhone-11544440.html
-Wer den Google Authenticator für 2FA-Codes auf iOS-Geräten nutzt, konnte die App über einen halben Tag lang nicht nutzen. Mittlerweile steht ein Update bereit.
+Pflege, Kinderbetreuung, Intimität: Warum China seinen Robotern jetzt Regeln für Gefühle verpasst
+https://t3n.de/news/pflege-kinderbetreuung-intimitaet-warum-china-seinen-robotern-jetzt-regeln-fuer-gefuehle-verpasst-1776930/
+Menschenähnliche Roboter dringen in immer mehr Alltagsbereiche in China vor. Peking sieht darin eine Gefahr. Die Regierung will den Roboterfirmen nun neue Richtlinien vorgeben.weiterlesen auf t3n.de
 
-6dca23 · 2026-12-01 13:11 · Golem
+e85093 · 2026-12-04 10:28 · heise
 
-Studie zu Verbrenner-Aus: Neue Fahrzeugklasse dämpft Hochlauf der E-Mobilität
-https://www.golem.de/news/studie-zu-verbrenner-aus-neue-fahrzeugklasse-daempft-hochlauf-der-e-mobilitaet-2612-215859.html
-Aus 100 Prozent Elektroautos ab 2035 könnten nur noch 70 Prozent werden. Doch es gibt viele Unwägbarkeiten bei den Berechnungen. (Verbrennerverbot, Auto)
+Russisches Atominstitut: Tote nach „außerplanmäßiger Lage“
+https://www.heise.de/news/Fuenf-Tote-bei-Zwischenfall-in-russischem-Atomforschungszentrum-Sarow-11549373.html
+Im Atomforschungszentrum Sarow sind laut Zivilschutz fünf Mitarbeiter gestorben. Der Brand brach in einem Bereich ohne Nuklearmaterial aus.
 
-abe8ed · 2026-12-01 13:02 · Spiegel Netzwelt
+48d169 · 2026-12-04 10:24 · heise
 
-Wikipedia: Curaçao, Epstein, Siegmund – diese Artikel haben 2026 besonders viele Klicks gesammelt
-https://www.spiegel.de/netzwelt/web/wikipedia-curacao-epstein-siegmund-diese-artikel-haben-2026-besonders-viele-klicks-gesammelt-a-e1f1409b-2fe0-45f9-9aa5-b91ba2299891
-Die Fußball-WM 2026 hat sich deutlich in den Wikipedia-Statistiken niedergeschlagen, vor allem ein Gegner des DFB-Teams interessierte. In die Top Ten der meistgeklickten Artikel schaffte es in Deutschland auch ein Kinofilm.
+Nach 60-jähriger Praxis: Russland meldet Militärsatelliten nicht mehr an UN
+https://www.heise.de/news/Nach-60-jaehriger-Praxis-Russland-meldet-Militaersatelliten-nicht-mehr-an-UN-11549122.html
+Russland hat aufgehört, den Vereinten Nationen gestartete Militärsatelliten zu melden. Dazu ist es nicht einmal im Kalten Krieg gekommen, warnt ein Experte.
 
-8adff7 · 2026-12-01 13:01 · heise
+d38462 · 2026-12-04 10:16 · Golem
 
-Cyber Resilience Act: Bundesregierung zieht erste Bilanz zu neuen Meldepflichten
-https://www.heise.de/news/Cyber-Resilience-Act-Bundesregierung-zieht-erste-Bilanz-zu-neuen-Meldepflichten-11544400.html
-Die Bundesregierung zieht eine erste Bilanz zu den neuen CRA-Meldepflichten: Meldeprozesse laufen, doch bei Prüfstellen und Kapazitäten gibt es Baustellen.
+Treibersupport: Windows 11 leitet das Ende von Firewire ein
+https://www.golem.de/news/treibersupport-windows-11-laeutet-das-ende-von-firewire-ein-2612-216010.html
+Microsoft stellt den Support für Firewire und ältere USB-1- und USB-2.0-Treiber ein. Bisher sind sie aber noch nicht entfernt worden. (Firewire, Microsoft)
 
-71623f · 2026-12-01 12:55 · t3n
+cfca41 · 2026-12-04 10:12 · heise
 
-Keine generative KI in GTA 6: Rockstar sendet ein klares Signal an die Branche
-https://t3n.de/news/gta-6-rockstar-verzicht-generative-ki-1774449/
-Grand Theft Auto 6 ist ein gigantisches und ein bedeutendes Spiel. Aber wird es auch beeinflussen, wie Videospiele zukünftig aussehen? Das wahrscheinlich eher nicht – dafür dürften andere Branchen aber genau hinschauen. weiterlesen auf t3n.de
+Für Custom ROMs: Android 17 QPR2 im AOSP veröffentlicht
+https://www.heise.de/news/Fuer-Custom-ROMs-Android-17-QPR2-im-AOSP-veroeffentlicht-11549216.html
+Google hat Android 17 QPR2 im AOSP veröffentlicht. Custom-ROM-Entwickler GrapheneOS steht kurz vor der Veröffentlichung des Updates für das Pixel 11.
 
-806c8a · 2026-12-01 12:49 · heise
+0d6254 · 2026-12-04 10:04 · Golem
 
-Apple schließt Nachrichten-Partnerschaften für Siri AI
-https://www.heise.de/news/Apple-schliesst-Nachrichten-Partnerschaften-fuer-Siri-AI-11544314.html
-Apple hat Partnerschaften mit Verlagen geschlossen, um Siri AI mit Nachrichteninhalten zu erweitern und Konflikte wie bei anderen KI-Anbietern zu vermeiden.
+Nasa-Rover: Dieb wollte Mondrover-Rad bei Facebook verkaufen
+https://www.golem.de/news/nasa-rover-dieb-wollte-mondrover-rad-bei-facebook-verkaufen-2612-216009.html
+Ein Rad eines Mondrovers zu stehlen, ist eigentlich töricht genug. Der Dieb wollte es zudem bei Facebook verkaufen. (Nasa, Jeff Bezos)
 
-132b61 · 2026-12-01 12:42 · Golem
+0b08e1 · 2026-12-04 10:00 · t3n
 
-Mobilfunk und TV: Freenet-Kundschaft erhält Waipu TV dauerhaft kostenlos
-https://www.golem.de/news/mobilfunk-und-tv-freenet-kundschaft-erhaelt-waipu-tv-dauerhaft-kostenlos-2612-215858.html
-Bei Vodafone, Telekom und O2 kostet es extra, bei Freenet-Mobilfunktarifen ist es neuerdings gratis dabei: Das TV-Streamingabo Waipu TV. (WaipuTV, Disney)
+Retouren im Onlinehandel: Warum die virtuelle Anprobe jetzt wichtiger wird
+https://t3n.de/news/retouren-im-onlinehandel-warum-die-virtuelle-anprobe-jetzt-wichtiger-wird-1774317/
+Weniger ist mehr: Händler versuchen, die Zahl der Retouren zu senken, auch weil der Gesetzgeber Druck macht. Doch die Verbraucher tun sich schwer, von liebgewonweiterlesen auf t3n.de
 
-d7ce24 · 2026-12-01 12:33 · heise
+f63831 · 2026-12-04 09:53 · heise
 
-iPhone-Duo-„Crackgate“: Konflikt um Supplier-Statement und Neues zur Reparatur
-https://www.heise.de/news/iPhone-Duo-Crackgate-Konflikt-um-Supplier-Statement-und-Neues-zur-Reparatur-11539887.html
-Einzelne Käufer des iPhone Duo klagten über schnelle Hardwaredefekte. Ein Apple-Zulieferer nahm dazu Stellung. Doch die Informationen wurden schnell gestrichen.
+Nvidia: Ransomware-Gang will Geschäftsgeheimnisse abgezogen haben
+https://www.heise.de/news/Ransomware-Bande-behauptet-Datenklau-bei-Nvidia-11548968.html
+Die Cybergang INC Ransom behauptet auf ihrer Leaksite im Darknet, große Mengen an vertraulichen Daten bei Nvidia kopiert zu haben.
 
-cfde49 · 2026-12-01 12:30 · t3n
+172f9d · 2026-12-04 09:24 · Golem
 
-Zweifel am KI-Boom? OpenAI muss bei Mega-Finanzierungsrunde zurückrudern
-https://t3n.de/news/zweifel-am-ki-boom-openai-muss-bei-mega-finanzierungsrunde-zurueckrudern-1776158/
-Trotz Milliardenbewertung und rasantem Nutzerwachstum wird es für OpenAI offenbar immer schwieriger, Investoren zu finden. Dabei hat das Unternehmen sein Finanzierungsziel und die angestrebte Bewertung bereits nach unten korrigiert. weiterlesen auf t3n.de
+Heimnetz: Speicherkrise macht Fritzboxen noch teurer
+https://www.golem.de/news/heimnetz-speicherkrise-macht-fritzboxen-noch-teurer-2612-216003.html
+Sieben Fritzboxen und weitere Geräte erhalten höhere Preisempfehlungen. Fritz verweist auf teuren Arbeitsspeicher. (Fritzbox, Netzwerk)
 
-a62fbf · 2026-12-01 12:27 · Golem
+148208 · 2026-12-04 09:15 · Golem
 
-Wärmewende: Wärmepumpe im Schiffscontainer versorgt kompletten Wohnblock
-https://www.golem.de/news/waermewende-waermepumpe-im-schiffscontainer-versorgt-kompletten-wohnblock-2612-215857.html
-Der Wohnungskonzern Vonovia hat damit begonnen, XL-Wärmepumpen zu installieren. Der Austausch der Bestandsheizung dauert einen Tag. (Wärmepumpe, Energiewende)
+Trek Rail+ im Test: Das 8.000-Euro-E-Bike fährt sich anstrengender als gedacht - gut so!
+https://www.golem.de/news/trek-rail-im-test-auch-mit-750-watt-kommen-wir-ins-schwitzen-2612-215548.html
+Boschs 750-Watt-Motor zeigt im Gelände, dass es nicht nur auf die Leistung ankommt, sondern darauf, wann sie verfügbar ist. Ein Test von Mario Petzold (E-Bike, Test)
 
-f2ab89 · 2026-12-01 12:13 · Golem
+4ed8ec · 2026-12-04 09:11 · heise
 
-Angry Miao Cyberboard AI: Fast 800 Euro für eine Tastatur mit KI-Sprachassistent
-https://www.golem.de/news/angry-miao-cyberboard-ai-fast-800-euro-fuer-eine-tastatur-mit-ki-sprachassistent-2612-215853.html
-Das Cyberboard AI kann per Sprachkommandos Apps öffnen und Makros ausführen. Dazu kommt eine programmierbare LED-Matrix. (Eingabegerät, Tastatur)
+Roboterhund von Pudu Robotics unterstützt Forscher bei Gletscher-Expedition
+https://www.heise.de/news/Roboterhund-von-Pudu-Robotics-unterstuetzt-Forscher-bei-Gletscher-Expedition-11548914.html
+Der vierbeinige Roboterhund Pudu D5 unterstützte Forscher bei einer Gletscher-Expedition, transportierte Ausrüstung und filmte in Eishöhlen.
 
-a3393a · 2026-12-01 12:09 · heise
+7022ac · 2026-12-04 09:04 · Golem
 
-Ford stellt Autoproduktion in Deutschland ein
-https://www.heise.de/news/Medien-Ford-stellt-Autoproduktion-in-Deutschland-ein-11544340.html
-Ford stellt wegen hoher Kosten und schwacher Nachfrage seine Fahrzeugproduktion in Köln im Juni 2028 ein. Dadurch fallen 2300 Arbeitsplätze weg.
+Seva: BKA zerschlägt Geldwäschedienst mit Milliardenumsatz
+https://www.golem.de/news/seva-bka-zerschlaegt-geldwaeschedienst-mit-milliardenumsatz-2612-216001.html
+Die Strafverfolger haben die mutmaßlichen Betreiber von Seva verhaftet und sind an umfangreiche Informationen über deren Kundschaft gelangt. (Cybercrime, Security)
 
-56d5d0 · 2026-12-01 12:06 · heise
+4b3c71 · 2026-12-04 09:00 · heise
 
-Google Wallet kommt fürs iPhone – in den USA
-https://www.heise.de/news/Google-Wallet-kommt-fuers-iPhone-in-den-USA-11539899.html
-Künftig soll es auf dem iPhone nicht mehr nur die Apple Wallet geben. Google bringt seine Kartensammelstelle – wenn auch technisch und örtlich eingeschränkt.
+unkernel: Linux-Kernel als WebAssembly bootet im Browser in unter einer Sekunde
+https://www.heise.de/news/unkernel-Linux-Kernel-als-WebAssembly-bootet-im-Browser-in-unter-einer-Sekunde-11548239.html
+Ein Link genügt für ein komplettes Linux samt Paketmanager im Browser-Tab. In Chromium-Browsern darf es auch auf USB und Bluetooth zugreifen.
 
-02cdae · 2026-12-01 12:02 · heise
+aa7bd0 · 2026-12-04 09:00 · t3n
 
-IT-Vorfall: pCloud meldet erfolgreichen Angriff auf pCloud Pass
-https://www.heise.de/news/IT-Vorfall-pCloud-meldet-erfolgreichen-Angriff-auf-pCloud-Pass-11544142.html
-Angreifer sind am Freitag beim Schweizer Anbieter pCloud eingedrungen und haben Zugriff auf verschlüsselte Passwortmanager-Daten erlangt.
+Claude Coach: Wie ich mithilfe von KI meine Bestzeit im Halbmarathon schlagen wollte
+https://t3n.de/news/claude-trainingsplan-halbmarathon-bestzeit-1776722/
+Unser Autor wollte seine Bestzeit im Halbmarathon verbessern und griff dafür auf einen von Claude generierten Trainingsplan und die Daten von Strava zurück. Wieweiterlesen auf t3n.de
 
-0b7d27 · 2026-12-01 12:00 · Golem
+18db50 · 2026-12-04 08:53 · Golem
 
-Opes Solar Mobility: Mit acht Mitarbeitern eine Million Solarmodule produzieren
-https://www.golem.de/news/opes-solar-mobility-mit-acht-mitarbeitern-eine-million-solarmodule-produzieren-2612-214868.html
-Opes Solar Mobility will in Sachsen Solarmodule für Fahrzeuge produzieren - obwohl die Fertigung hier deutlich teurer ist als in China. Ein Ortsbesuch. Eine Reportage von Mario Petzold (Solarenergie, Roboter)
+Extra Computer: So viel Europa passt derzeit in einen lautlosen Mini-PC
+https://www.golem.de/news/extra-computer-so-viel-europa-passt-derzeit-in-einen-lautlosen-mini-pc-2612-216002.html
+Extra Computer baut einen Mini-PC mit Hardware vom Kontinent. Bei den Chips stößt das Konzept allerdings an Grenzen. (PC, Mainboard)
 
-2d56ed · 2026-12-01 11:56 · heise
+2cce06 · 2026-12-04 08:30 · t3n
 
-KI-Coding: Cursor geht in Grok Build auf
-https://www.heise.de/news/KI-Coding-Cursor-geht-in-Grok-Build-auf-11544237.html
-SpaceX führt die KI-Programmierwerkzeuge Cursor und Grok Build unter letzterem Namen zusammen und gibt den Anwendungen eine gemeinsame technische Grundlage.
+Bankenverband warnt: KI macht Online-Betrüger schneller und gefährlicher
+https://t3n.de/news/bankenverband-warnt-ki-macht-online-betrueger-schneller-und-gefaehrlicher-1776903/
+Mehr als ein Drittel der Befragten hatte in den vergangenen ein bis zwei Jahren mit Online-Betrug zu tun. Der Bankenverband warnt vor einer neuen Dynamik durch KI – was das für Verbraucher bedeutet.weiterlesen auf t3n.de
 
-c55154 · 2026-12-01 11:50 · Golem
+2a591b · 2026-12-04 08:30 · heise
 
-Aus für Kölner Werk: Ford beendet Autoproduktion in Deutschland
-https://www.golem.de/news/aus-fuer-koelner-werk-ford-beendet-autoproduktion-in-deutschland-2612-215856.html
-Die Produktion von Elektroautos in Köln rentiert sich für Ford nicht. Dort soll jedoch das europäische Entwicklungszentrum bleiben. (Ford, Technologie)
+software-architektur.tv: REST – Integration wie im Web
+https://www.heise.de/news/software-architektur-tv-REST-Integration-wie-im-Web-11547382.html
+REST ist mehr als HTTP. Die Episode erklärt, welche Prinzipien hinter dem Web stehen und warum sie für verteilte Systeme wichtig bleiben.
 
-9832a2 · 2026-12-01 11:47 · heise
+46deb4 · 2026-12-04 08:20 · Golem
 
-Verschiedene Attacken auf IBM InfoSphere Information Server möglich
-https://www.heise.de/news/Verschiedene-Attacken-auf-IBM-InfoSphere-Information-Server-moeglich-11544241.html
-Angreifer können Unternehmen, die IBM InfoSphere Information Server nutzen, attackieren und im schlimmsten Fall Schadcode ausführen.
+Luftfahrt: EU genehmigt Milliardenhilfe für synthetisches Kerosin
+https://www.golem.de/news/luftfahrt-eu-genehmigt-milliardenhilfe-fuer-synthetisches-kerosin-2612-216000.html
+Kerosin lässt sich aus Wasserstoff und CO2 herstellen. Anlagen dafür sollen mit Finanzierungshilfen aus Deutschland, Luxemburg und Österreich entstehen. (Luftfahrt, Politik)
 
-db4e39 · 2026-12-01 11:42 · heise
+e1b052 · 2026-12-04 08:00 · t3n
 
-IT-Sicherheitsfirmen weisen Angriffsopfer ab: KI-Angriffe überlasten die Branche
-https://www.heise.de/news/KI-gestuetzte-Cyberangriffe-Engpaesse-bei-Sicherheitsfirmen-und-Kriminellen-11544001.html
-Viele Cybersicherheitsfirmen haben wegen der stark gewachsenen Zahl erfolgreicher Cyberangriffe viel mehr zu tun. Der Anstieg ist teils enorm.
+Affäre mit Chip-Kundin: Nvidia-Chef Huang gerät im US-Senat unter Druck
+https://t3n.de/news/nvidia-chef-huang-us-senat-1776896/
+Nvidia-Chef Jensen Huang bekommt im US-Senat überaus kritische Fragen gestellt – und macht dabei keine gute Figur. Selbst US-Präsident Donald Trump rückt nun etwas von ihm ab.weiterlesen auf t3n.de
 
-c87269 · 2026-12-01 11:37 · heise
+30691a · 2026-12-04 08:00 · Golem
 
-Der Wolf im Roboter: Wie natürliche Bewegungsmuster Energie einsparen können
-https://www.heise.de/news/Der-Wolf-im-Roboter-Wie-natuerliche-Bewegungsmuster-Energie-einsparen-koennen-11544155.html
-Natürliche Bewegungsmuster helfen dem Körper, Energie einzusparen. Das lässt sich auch auf Roboter übertragen.
+Internet der Dinge: Vodafone testet reduziertes 5G Redcap für intelligente Stromzähler
+https://www.golem.de/news/internet-der-dinge-vodafone-testet-abgespecktes-5g-redcap-fuer-intelligente-stromzaehler-2612-215995.html
+Gemeinsam mit Smart-Meter-Herstellern erprobt Vodafone die stromsparende 5G-Variante Redcap. Doch für den Einsatz tief in Zählerkästen und Kellern gibt es physikalische Nachteile. (Vodafone, Mobilfunk)
 
-cbb6af · 2026-12-01 11:34 · Golem
+0f1a8c · 2026-12-04 07:49 · heise
 
-Upgrade: Fairphone liefert Android 17 aus
-https://www.golem.de/news/upgrade-fairphone-liefert-android-17-aus-2612-215854.html
-So schnell wie zuvor noch nie erhalten Besitzer des Fairphone 6 und 6+ die aktuelle Android-Version 17. Das Fairphone 5 soll 2027 folgen. (Fairphone, Smartphone)
+Tesla und SpaceX: Bislang keine Einigung auf eine Fusion
+https://www.heise.de/news/Tesla-und-SpaceX-Bislang-keine-Einigung-auf-eine-Fusion-11548794.html
+Bei der Aktionärsversammlung von Tesla hieß es jetzt einmal mehr, dass über eine Fusion mit SpaceX verhandelt wird. Dass sie kommt, sei aber nicht garantiert.
 
-ce71a4 · 2026-12-01 11:30 · t3n
+f0f280 · 2026-12-04 07:30 · t3n
 
-Black Friday als Warnsignal: Wie der Handel seine Kunden selbst vergrault
-https://t3n.de/news/black-friday-als-warnsignal-wie-der-handel-seine-kunden-selbst-vergrault-1776052/
-Wer sich bewusst dafür entscheidet, seine Einkäufe im stationären Handel zu erledigen, wird dafür nicht unbedingt belohnt. Zwischen ausgedünnten Sortimenten, mäweiterlesen auf t3n.de
+You Can See Everything: Dokumentarfilm über Elizabeth Holmes zeigt, wie leicht wir uns täuschen lassen
+https://t3n.de/news/you-can-see-everything-dokumentarfilm-ueber-elizabeth-holmes-zeigt-wie-leicht-wir-uns-taeuschen-lassen-1776810/
+Die Dokumentation You can see everything ist jetzt in den Kinos in Deutschland. Der Fall über die verurteilte Startup-Gründerin Elizabeth Holmes wird nicht zum weiterlesen auf t3n.de
 
-2046c5 · 2026-12-01 11:24 · heise
+0ee026 · 2026-12-04 07:05 · heise
 
-GTA 6: Update beendet Bildratentrick auf der Xbox
-https://www.heise.de/news/GTA-6-Update-beendet-Bildratentrick-auf-der-Xbox-11544106.html
-Mit dem ersten großen Update für GTA 6 unterbindet Rockstar einen Bildratentrick auf der Xbox. Außerdem behebt der Patch Abstürze und blockierte Missionen.
+„Halo“: Activision kauft Methodical Games für das nächste Spiel der Reihe
+https://www.heise.de/news/Halo-Activision-kauft-Methodical-Games-fuer-das-naechste-Spiel-der-Reihe-11548804.html
+Das nächste „Halo“ entwickelt Methodical Games aus North Carolina. Activision hat das Studio übernommen, von Halo Studios bleibt nur ein Rumpfteam.
 
-09e556 · 2026-12-01 11:22 · Golem
+83066d · 2026-12-04 07:03 · Golem
 
-Kernel-Lücke USB2Shell: Linux-Systeme per USB-Stick kompromittierbar
-https://www.golem.de/news/usb2shell-ueber-kernel-luecke-lassen-sich-linux-systeme-per-usb-stick-kapern-2612-215852.html
-Das bloße Anschließen eines USB-Sticks reicht aus, um Root-Zugriff auf Linux-Systeme zu erhalten. Eine vorherige Anmeldung ist nicht erforderlich. (Sicherheitslücke, Speichermedien)
+Reign of Ash: Spieleklassiker Thief geht neu auf Beutezug
+https://www.golem.de/news/reign-of-ash-spieleklassiker-thief-geht-neu-auf-beutezug-2612-215983.html
+Mit Reign of Ash bringen zwei Macher des Schleichklassikers Thief eine neue Geschichte um Garretts Lehrling. (Thief, Eidos)
 
-4ccfce · 2026-12-01 11:15 · heise
+4b12a6 · 2026-12-04 07:00 · t3n
 
-Norwegische Reederei will größten elektrischen Massengutfrachter einsetzen
-https://www.heise.de/news/Norwegische-Reederei-will-groessten-elektrischen-Massengutfrachter-einsetzen-11544112.html
-Eine norwegische Reederei will den größten elektrischen Massengutfrachter einsetzen. Künftig treiben ihn eine Elektromaschine und Flettner-Rotoren an.
+iPhone Duo wieder verfügbar: Was ihr vor dem Kauf wissen müsst
+https://t3n.de/news/iphone-duo-kaufen-1768383/
+Das iPhone Duo ist mittlerweile mancherorts wieder verfügbar, doch noch immer halten sich Berichte um gebrochene Bildschirme. Ihr wollt selbst ein Duo kaufen? Wir verraten, was ihr vorab wissen müsst. weiterlesen auf t3n.de
 
-1a67ee · 2026-12-01 11:04 · Golem
+b7df46 · 2026-12-04 06:54 · heise
 
-Größter Einbruch seit 2022: Bitcoin verliert 350 Milliarden Dollar an Marktwert
-https://www.golem.de/news/groesster-einbruch-seit-2022-bitcoin-verliert-350-milliarden-dollar-an-marktwert-2612-215850.html
-Die Erholung der Techaktien geht nicht auf den Kryptomarkt über. Die US-Notenbank und ein Großinvestor setzen den Bitcoin weiter unter Druck. (Bitcoin, Wirtschaft)
+Bankenverband warnt: KI macht Betrüger schneller
+https://www.heise.de/news/Bankenverband-warnt-KI-macht-Betrueger-schneller-11548782.html
+Laut einer Umfrage des Bundesverbands deutscher Banken war mehr als ein Drittel der Deutschen schon mit Online-Betrug konfrontiert. KI beschleunige Angriffe.
 
-67d8cc · 2026-12-01 11:02 · t3n
+1a2ab7 · 2026-12-04 06:52 · heise
 
-Notfallanruf statt Feierabend: Warum dieser CEO von seinen Führungskräften dauerhafte Erreichbarkeit erwartet
-https://t3n.de/news/notfallanruf-statt-feierabend-warum-dieser-ceo-von-seinen-fuehrungskraeften-dauerhafte-erreichbarkeit-erwartet-1776152/
-Der CEO eines US-amerikanischen Textilhändlers, fordert seine Führungskräfte auf, rund um die Uhr für ihn erreichbar zu sein. Dabei kann dieser Dauerstress die Produktivität beeinträchtigen. weiterlesen auf t3n.de
+KI-Forschung an Kryptografie: NSA hat OpenAI und Anthropic um Pause gebeten
+https://www.heise.de/news/KI-Forschung-an-Kryptografie-NSA-hat-OpenAI-und-Anthropic-um-Pause-gebeten-11548772.html
+Auch aus Großbritannien heißt es jetzt, dass KI-Labore eine für Verschlüsselung relevante Entdeckung gemacht hätten. Die NSA habe um eine Pause gebeten.
 
-5a608c · 2026-12-01 11:00 · Basic Thinking
+c6904b · 2026-12-04 06:09 · heise
 
-Was erlauben YouTube? Werbung immer unerträglicher
-https://www.basicthinking.de/blog/2026/12/01/was-erlauben-youtube-werbung-immer-unertraeglicher/
-Der Beitrag Was erlauben YouTube? Werbung immer unerträglicher erschien zuerst beim Online-Magazin BASIC thinking. Über unseren Newsletter UPDATE startest du jeden Morgen bestens informiert in den Tag. YouTube entwickelt sich immer mehr zu einer Werbeplattform, auf der zufällig auch noch Videos…
+Vorsicht, Kunde: Wenn die Glasfaser nicht im Haus ankommt
+https://www.heise.de/news/Vorsicht-Kunde-Wenn-die-Glasfaser-nicht-im-Haus-ankommt-11548624.html
+Leerrohr im Keller, aber keine Faser? Wir erklären, wie Sie das erkennen, welche Rechte Sie haben und wie Sie den Anbieter zum Handeln bewegen.
 
-63279d · 2026-12-01 11:00 · heise
+f64de4 · 2026-12-04 06:00 · t3n
 
-IKEA bringt 15-Euro-Thermostat Liljebagge und Wecker mit Qi nach Deutschland
-https://www.heise.de/news/IKEA-bringt-15-Euro-Thermostat-Liljebagge-und-Wecker-mit-Qi-nach-Deutschland-11544102.html
-IKEAs Matter-Thermostat Liljebagge ist in Deutschland für 15 Euro verfügbar. Auch der Wecker mit Qi-Ladedock, Hygro- und Thermometer lässt sich bestellen.
+Wenn die Sonne stirbt: So berechnen Forscher das Ende unseres Sonnensystems
+https://t3n.de/news/sonnensystem-zerfall-caltech-simulation-1767662/
+Bislang gingen Astronomen davon aus, dass unsere planetare Nachbarschaft noch etliche Milliarden Jahre friedlich ihre Kreise zieht. Neue Simulationsmodelle zeichnen nun ein radikal anderes Bild vom Ende unseres Sonnensystems. weiterlesen auf t3n.de
 
-e21ae6 · 2026-12-01 10:58 · heise
+5e1cb1 · 2026-12-04 05:58 · Spiegel Netzwelt
 
-„4HTTP2ROOT“: Angriffe auf Lücke in Monitoring-Software Cacti
-https://www.heise.de/news/4HTTP2ROOT-Angriffe-auf-Luecke-in-Monitoring-Software-Cacti-11544009.html
-Eine Lücke in der Monitoring-Software Cacti ermöglicht Angreifern aus dem Netz das Einschleusen von Code. Und das machen die nun.
+Künstliche Intelligenz: Aufs Netz rast eine neue KI-Bedrohung zu
+https://www.spiegel.de/netzwelt/web/kuenstliche-intelligenz-aufs-netz-rast-eine-neue-ki-bedrohung-zu-a-d0146252-4d5f-4da1-9234-f72bdb860f75
+KI löst komplexe Matheprobleme rasend schnell. Geheimdienste warnen: Was früher als sicher verschlüsselt galt, könnte angreifbar werden. In der Bitcoin-Branche herrscht Panik.
 
-e2062c · 2026-12-01 10:49 · Golem
+7d6852 · 2026-12-04 05:45 · Basic Thinking
 
-Isar Aerospace: Konkurrenz für die Falcon Heavy geplant
-https://www.golem.de/news/isar-aerospace-konkurrenz-fuer-die-falcon-heavy-geplant-2612-215849.html
-Am neuen Standort will der Raketenbauer aus Bayern die Traglast auf 50 Tonnen steigern. Der entscheidende Fortschritt soll ein anderer werden. (Rakete, Start-up)
+Simple Aufgabe lässt menschlichen KI-Avatar vollkommen ausrasten
+https://www.basicthinking.de/blog/2026/12/04/simple-aufgabe-bringt-weiblichen-ki-avatar-voellig-zum-ausrasten/
+Der Beitrag Simple Aufgabe lässt menschlichen KI-Avatar vollkommen ausrasten erschien zuerst beim Online-Magazin BASIC thinking. Über unseren Newsletter UPDATE startest du jeden Morgen bestens informiert in den Tag. Nee, oder? Wenn du denkst, fast alles zu künstlicher Intelligenz gesehen zu haben…
 
-954f59 · 2026-12-01 10:30 · Golem
+02799f · 2026-12-04 05:02 · Computerwoche
 
-KI in der Softwareentwicklung: "Mitarbeiter werden nicht durch KI ersetzt, sondern durch ...
-https://www.golem.de/news/ki-in-der-softwareentwicklung-mitarbeiter-werden-nicht-durch-ki-ersetzt-sondern-durch-mitarbeiter-die-ki-verwenden-2612-215811.html
-Wie können CTOs ihren Entwicklern die Angst vor dem Jobverlust nehmen und sie auf die Arbeit mit KI-Agenten vorbereiten? Tomas Stiller gibt konkrete Empfehlungen. (KI, Softwareentwicklung)
+Clevere KI-Prompts, die sich CISOs abschauen sollten
+https://www.computerwoche.de/article/4253867/clevere-ki-prompts-die-sich-cisos-abschauen-sollten.html
 
-3da6e5 · 2026-12-01 10:30 · Golem
+40d02a · 2026-12-04 05:01 · heise
 
-Mathematik & KI: Ist P ! = NP bald geklärt - und wäre das gut?
-https://www.golem.de/news/mathematik-ki-ist-p-np-bald-geklaert-und-waere-das-gut-2612-215766.html
-KI-Modelle von OpenAI und Anthropic klären mit beeindruckendem Tempo mathematische Probleme. Forscher sind darüber geteilter Meinung und teilweise in Sorge. Von Johannes Hiltscher (KI, Bruce Schneier)
+Nvidias Jensen Huang räumt bei Anhörung möglichen Chip-Schmuggel nach China ein
+https://www.heise.de/news/Nvidias-Jensen-Huang-raeumt-bei-Anhoerung-moeglichen-Chip-Schmuggel-nach-China-ein-11548744.html
+Im US-Senat musste der Nvidia-CEO seine Fehler erstmals öffentlich zugeben. Senatoren beider Parteien kritisieren Huang scharf und sprechen von Landesverrat.
 
-3dec7e · 2026-12-01 10:22 · heise
+8b9bd2 · 2026-12-04 05:00 · Computerwoche
 
-Tesla v15 und Cybercab: Vorsprung durch Software
-https://www.heise.de/hintergrund/Tesla-v15-und-Cybercab-Vorsprung-durch-Software-11543778.html
-Tesla v15 ist die neue Softwarearchitektur, die auf die bestehende Hardware aufgespielt wird. Das automatisierte Fahren kommt schnell näher.
+Wie IT-Leiter KI-Crawler in den Griff bekommen
+https://www.computerwoche.de/article/4250663/wie-it-leiter-ki-crawler-in-den-griff-bekommen.html
+Wir müssen leider draußen bleiben? Wie Eine Auswertung der robots.txt von 40 DAX-Konzernen zeigt, haben die meisten Unternehmen diese Entscheidung noch gar nicht ausdrücklich getroffen. Phonlamai Photo / Shutterstock KI-Crawler sind keine Randerscheinung mehr. Laut dem Cloudflare Radar Year in…
 
-b08c69 · 2026-12-01 10:03 · Golem
+242063 · 2026-12-04 05:00 · Computerwoche
 
-Zwei-Faktor-Authentisierung: Googles 2FA-App stürzt auf iPhones ab
-https://www.golem.de/news/zwei-faktor-authentisierung-googles-2fa-app-stuerzt-auf-iphones-ab-2612-215847.html
-Unter iOS 27 stürzt bei zahlreichen Nutzern der Google Authenticator ab. Ohne 2FA lassen sich zahlreiche Apps nicht nutzen. (iPhone, Google)
+Comics, die Quantencomputer erklären – Qubit bekennt Farbe (#5)
+https://www.computerwoche.de/article/4253956/comics-die-quantencomputer-erklaren-qubit-bekennt-farbe-5.html
+Spätestens wenn ein Quantencomputer ein Ergebnis liefern soll, muss ein Qubit Farbe bekennen. QuantumBitsComics.com/Yuval Boger, QuEra Computing Quantencomputer versprechen, einige der schwierigsten Rechenprobleme unserer Zeit zu lösen. Doch dabei ist es bereits eine Herausforderung, die Funktion…
 
-b91639 · 2026-12-01 09:54 · Golem
+570859 · 2026-12-04 04:04 · Computerwoche
 
-Entwickler ausgesperrt: Google will SMS-Freigabe für gesperrte Konten ausweiten
-https://www.golem.de/news/entwickler-ausgesperrt-google-will-sms-freigabe-fuer-gesperrte-konten-ausweiten-2612-215846.html
-Nach der öffentlichen Kritik an der Sperre des Google-Accounts eines Entwicklers, verspricht Google Besserung. (Google, Gmail)
+5 Tipps für Firmengründer: Richtig in die Selbständigkeit starten
+https://www.computerwoche.de/article/2826982/richtig-in-die-selbstaendigkeit-starten.html
+Wer in einem Angestelltenverhältnis ist und den Schritt in die Selbstständigkeit plant, sollte eine klare Marschroute befolgen und das neue Standbein parallel zur Festanstellung aufbauen. “Die Menschen haben oft Angst vor dem Unbekannten und bleiben lieber in der vermeintlichen Sicherheit ihres…
 
-272816 · 2026-12-01 09:38 · heise
+881ec5 · 2026-12-04 00:21 · Golem
 
-OpenAI tut sich angeblich schwer, weitere Milliarden einzuwerben
-https://www.heise.de/news/OpenAI-hat-angeblich-Muehe-frisches-Kapital-einzuwerben-11543942.html
-Trotz gesenkter Finanzierungsziele findet OpenAI offenbar nicht genügend Investoren. Marktskepsis und Anthropics Börsenwert sollen die Kapitalsuche erschweren.
+Nvidia-CEO: Jensen Huang gesteht, dass Nvidia-Chips nach China geschmuggelt wurden
+https://www.golem.de/news/nvidia-ceo-jensen-huang-gesteht-dass-nvidia-chips-nach-china-geschmuggelt-wurden-2612-215998.html
+In der Anhörung vor dem US-Senat hat sich der Nvidia-CEO mehr als drei Stunden lang verantworten müssen. Dabei gab es einige Geständnisse. (Jensen Huang, Nvidia)
 
-a48a69 · 2026-12-01 09:33 · Golem
+4876f6 · 2026-12-03 23:33 · heise
 
-KI-Hacking: IT-Sicherheitsfirmen schicken Angriffsopfer weg
-https://www.golem.de/news/ki-hacking-it-sicherheitsfirmen-schicken-angriffsopfer-weg-2612-215844.html
-KI-Agenten treiben offenbar die Angriffszahlen hoch. Manche Notfallteams sind so ausgelastet, dass sie weitere Fälle nicht mehr annehmen. (Security, Malware)
+Zahlungsdienstleister Adyen bindet Wero ein
+https://www.heise.de/news/Bezahldienst-Wero-haelt-Einzug-bei-Adyen-11548710.html
+Der europäische Bezahldienst Wero hat einen großen Partner gewonnen: Den niederländischen Zahlungsdienstleister Adyen.
 
-eab62e · 2026-12-01 09:22 · Golem
+232780 · 2026-12-03 22:23 · heise
 
-Starfighter: Ryan Gosling hat sichtlich Spaß im Trailer zum neuen Star-Wars-Film
-https://www.golem.de/news/starfighter-ryan-gosling-hat-sichtlich-spass-im-trailer-zum-neuen-star-wars-film-2612-215845.html
-Star Wars Starfighter zeigt nicht nur Ryan Gosling als humorvollen Haudegen. Auch Dave Bautista darf mal wieder ein Alien spielen. (Star Wars, Film)
+Geldwäsche für Conti und Liebesbetrüger: Verdächtige Russen in Serbien verhaftet
+https://www.heise.de/news/BKA-gelingt-schwerer-Schlag-gegen-Geldwaesche-mit-Kryptowaehrungen-11548686.html
+Mehr als 271 Millionen Euro, zwölf Millionen Chat-Nachrichten, und detaillierte Buchhaltung konnten Ermittler festmachen. Außerdem mehrere Verdächtige.
 
-045e4d · 2026-12-01 09:20 · t3n
+85597c · 2026-12-03 21:19 · t3n
 
-iOS 27.3: Die neuen Funktionen der Beta-Versionen im Überblick
-https://t3n.de/news/ios-27-3-beta-3-iphone-update-funktionen-health-siri-1771753/
-iOS 27.3 dürfte noch 2026 auf kompatiblen iPhones landen. Doch welche Funktionen enthält das kommende Update? Beta-Versionen für Entwickler geben einen Ausblick. weiterlesen auf t3n.de
+Stummes Diktat für KI-Assistenten: Wie die Kopfhörer von Tacit Zunge und Kiefer abtasten
+https://t3n.de/news/tacit-kopfhoerer-lautlose-sprache-text-1776884/
+Wer im Zug oder im Büro KI-Assistenten nutzt, muss bisher entweder langsam tippen oder vertrauliche Anweisungen laut vor anderen aussprechen. Neue Hardware aus Kalifornien soll diesen Zielkonflikt bei der Eingabe am Rechner nun auflösen. weiterlesen auf t3n.de
 
-d62cae · 2026-12-01 09:14 · Golem
+4060d0 · 2026-12-03 21:04 · heise
 
-Spionage auf dem iPhone: Spyware monatelang über Apple App Store verbreitet
-https://www.golem.de/news/spionage-auf-dem-iphone-spyware-monatelang-ueber-apple-app-store-verbreitet-2612-215843.html
-iOS-Apps aus dem Apple App Store gelten gemeinhin als geprüft und sicher. Dennoch ist dort rund sechs Monate lang eine Spyware vertreten gewesen. (Spionage, Apple)
+AOK zwingt Versicherte zu Smartphone-App für Portal-Login
+https://www.heise.de/news/AOK-zwingt-Versicherte-zu-Smartphone-App-fuer-Portal-Login-11548455.html
+Wer „Meine AOK“ nutzen will, braucht jetzt zwingend ein Smartphone mit der App „AOK Ident“ und eine GesundheitsID.
 
-f1e622 · 2026-12-01 09:12 · heise
+5b93c4 · 2026-12-03 20:00 · Basic Thinking
 
-Typo3 und Rejetto HFS werden attackiert
-https://www.heise.de/news/Typo3-und-Rejetto-HFS-werden-attackiert-11543862.html
-Die US-amerikanische IT-Sicherheitsbehörde CISA warnt vor Angriffen in freier Wildbahn auf Typo3 und Rejetto HTTP File Server.
+TÜV-Check: Die zuverlässigsten Gebrauchtwagen in Deutschland
+https://www.basicthinking.de/blog/2026/12/03/zuverlaessigsten-gebrauchtwagen-laut-tuev/
+Der Beitrag TÜV-Check: Die zuverlässigsten Gebrauchtwagen in Deutschland erschien zuerst beim Online-Magazin BASIC thinking. Über unseren Newsletter UPDATE startest du jeden Morgen bestens informiert in den Tag. Jedes fünfte Fahrzeug besteht die Hauptuntersuchung (HU) nicht. Das geht aus dem…
 
-8bd86a · 2026-12-01 09:10 · heise
+7fde24 · 2026-12-03 20:00 · heise
 
-„Star Wars: Starfighter“: Erster Trailer zeigt Ryan Gosling als Raumpiloten
-https://www.heise.de/news/Star-Wars-Starfighter-Erster-Trailer-zeigt-Ryan-Gosling-als-Raumpiloten-11543818.html
-Lucasfilm hat den ersten Teaser zu „Star Wars: Starfighter“ veröffentlicht, in dem Ryan Gosling einen Piloten spielt. Der Film kommt im Mai 2027 ins Kino.
+Die besten Saugroboter im Test: Aufzug für den Mopp, Greifarm für die Socke
+https://www.heise.de/bestenlisten/testsieger/die-besten-saugroboter-im-test-aufzug-fuer-den-mopp-greifarm-fuer-die-socke/2dxtvlp
+Saugroboter mit Wischfunktion erleichtern den Alltag. Wir zeigen die besten Modelle mit Reinigungsstation aus über 150 Tests.
 
-b59ccc · 2026-12-01 08:17 · heise
+f4c950 · 2026-12-03 19:15 · heise
 
-Interview: KI erfordert eine neue Art der Qualitätssicherung
-https://www.heise.de/hintergrund/Interview-KI-erfordert-eine-neue-Art-der-Qualitaetssicherung-11517075.html
-iX spricht mit Richard Seidl über die Freude am Testen sowie über die Zukunft der Branche und des Berufs im KI-Zeitalter.
+Bundeswehr plant Milliarden-Programm für Weltraumwaffen
+https://www.heise.de/news/Bundeswehr-plant-Milliarden-Programm-fuer-Weltraumwaffen-11548465.html
+Die Bundesregierung plant ein Gesamtprogramm über 6,7 Milliarden Euro, um erstmals Offensivfähigkeiten im Orbit aufzubauen.
 
-c30c1e · 2026-12-01 08:15 · heise
+7aca39 · 2026-12-03 19:00 · t3n
 
-Berliner Spieleentwickler Yager beantragt Insolvenz
-https://www.heise.de/news/Yager-Berliner-Spec-Ops-Studio-stellt-Insolvenzantrag-11543784.html
-Yager Development, Entwickler von „Spec Ops: The Line“, hat Insolvenz beantragt. Das Berliner Studio gehört mehrheitlich zu Tencent.
+Holz statt Aluminium: ISS-Experiment testet Material für künftige Satelliten
+https://t3n.de/news/holz-aluminium-iss-experiment-testet-material-satelliten-1776848/
+Kann der nachhaltige Baustoff Holz das Aluminium in Satelliten ersetzen? Dies testen gerade Forschende der ETH Zürich. Dazu haben sie Holzproben ins All geschickt, die an der Außenseite der ISS angebracht werden. weiterlesen auf t3n.de
 
-2edb87 · 2026-12-01 08:13 · t3n
+a5b845 · 2026-12-03 18:36 · heise
 
-Anthropic will Quantenkryptografie geknackt haben – warum das vorerst kein Problem ist
-https://t3n.de/news/antrhopic-quantenkryptografie-geknackt-kein-problem-1776128/
-Ohne Verschlüsselung gäbe es keine Sicherheit im Netz. KI von Anthropic fand Schwächen ausgerechnet in Verfahren, die sie zukunftsfest machen sollen – in der Praxis gebe es keine Gefahr, heißt es. weiterlesen auf t3n.de
+KI-Rechenzentren in Deutschland: Greenpeace-Liste schreckt Betreiber auf
+https://www.heise.de/news/KI-Rechenzentren-in-Deutschland-Greenpeace-Liste-schreckt-Betreiber-auf-11548495.html
+Greenpeace bewertet 22 von 33 Projekten für KI-Rechenzentren als „mangelhaft“ oder „untragbar“. Branchenverbände halten dagegen, fordern aber auch Transparenz.
 
-252a05 · 2026-12-01 07:59 · heise, DW Deutsch
+287846 · 2026-12-03 18:19 · heise
 
-Kanada meldet mutmaßlich KI-gestützte Cyberangriffe
-https://www.heise.de/news/Kanada-meldet-mutmasslich-KI-gestuetzte-Cyberangriffe-11543752.html
-https://www.dw.com/de/kanada-meldet-mutma%C3%9Flich-ki-gest%C3%BCtzte-cyberangriffe/a-80103193
-Kanadas Regierung hat unbefugte Aktivitäten in ihren Netzwerken festgestellt. Dahinter stecken offenbar Angreifer, die Künstliche Intelligenz einsetzen.
+„Europarechner“: Lautloser Mini-PC mit EU-Hardware
+https://www.heise.de/news/Europarechner-Lautloser-Mini-PC-mit-EU-Hardware-11548479.html
+Extra Computer verwendet bei einem Mini-PC möglichst viele Komponenten aus Europa. Das Gehäuse wird in Deutschland gefräst.
 
-6523b7 · 2026-12-01 07:56 · heise
+a20272 · 2026-12-03 18:17 · heise
 
-SABA Videoplay: Die vergessene Ur-Konsole aus Deutschland
-https://www.heise.de/hintergrund/Der-Spielkonsolen-Pionier-50-Jahre-Fairchild-Channel-F-11543243.html
-1976 erscheint die erste Spielkonsole mit Mikroprozessor und Wechselmodulen auf ROM-Basis. Die Fairchild kommt hierzulande als SABA Videoplay heraus.
+So früh wie seit 15 Jahren nicht: Deutschlands Gasspeicher nur noch halb voll
+https://www.heise.de/news/Gasspeicher-nur-noch-halb-voll-Keine-Krise-aber-der-Puffer-wird-jetzt-kleiner-11548339.html
+Zu diesem Zeitpunkt so stark geleert waren Deutschlands Gasspeicher seit mindestens 15 Jahren nicht mehr. Ein Anlass für Wachsamkeit, sagen Experten.
 
-cb32b4 · 2026-12-01 07:55 · heise
+39cd23 · 2026-12-03 18:12 · Golem
 
-KI-Flut: Valve sagt das Steam Next Fest im Februar 2027 ab
-https://www.heise.de/news/Steam-Next-Fest-Valve-sagt-Februar-Ausgabe-wegen-Pruefstau-ab-11543756.html
-Valve sagt das Steam Next Fest im Februar 2027 ab: Neue Spiele und Demos stauen sich in der Prüfung. Die nächste Ausgabe soll im Juni stattfinden.
+EU-Förderung: Selbst in Europa gebaute E-Autos sind nicht europäisch genug
+https://www.golem.de/news/made-in-europe-nur-jedes-dritte-e-auto-in-der-eu-derzeit-foerderfaehig-2612-215994.html
+Nach den geplanten EU-Regeln wären derzeit über 70 Prozent der verkauften E-Autos und Plug-in-Hybride nicht förderfähig. (Elektroauto, Politik)
 
-6d31f4 · 2026-12-01 07:54 · heise
+567138 · 2026-12-03 18:10 · heise
 
-„Legitime Kriegsbeute“: Iranisches Regime gibt Besitz von Starlink-Terminals zu
-https://www.heise.de/news/Legitime-Kriegsbeute-Iranisches-Regime-gibt-Besitz-von-Starlink-Terminals-zu-11543720.html
-Nach dem Bericht, der Iran habe das US-Militär auch mit Starlink angegriffen, bestätigt die Islamische Republik, die nötigen Terminals zu haben.
+Technik für Kinder: Makey & Friends geht in die zweite Runde
+https://www.heise.de/news/Technik-fuer-Kinder-Makey-Friends-geht-in-die-zweite-Runde-11548295.html
+Die zweite Ausgabe von „Makey & Friends“ lädt Kinder von fünf bis zehn Jahren mit Comics, Rätseln und Bastelprojekten zum Entdecken von Technik ein.
 
-4ca672 · 2026-12-01 07:52 · heise
+48d8fe · 2026-12-03 17:59 · heise
 
-Albatross-Software soll Aufklärungsdrohnen länger fliegen lassen
-https://www.heise.de/news/Albatross-Autonome-Militaerdrohnen-nutzen-Aufwinde-zur-Reichweitenverlaengerung-11543764.html
-Drohnen müssen in Militärmissionen weite Strecken überwinden und lange in der Luft bleiben. Das klappt energiesparend durch Ausnutzung natürlicher Aufwinde.
+„Marvel’s Iron Man“: EA zeigt erstmals sein neues Superheldenspiel
+https://www.heise.de/news/Marvel-s-Iron-Man-EA-zeigt-erstmals-sein-neues-Superheldenspiel-11548487.html
+Vier Jahre nach der Ankündigung zeigt Electronic Arts erste Spielszenen aus „Marvel’s Iron Man“. 2027 soll der Held durch Chicagos Häuserschluchten gleiten.
 
-b0375f · 2026-12-01 07:30 · t3n
+90e2d3 · 2026-12-03 17:44 · heise
 
-53 Finger und KI: Dieser Roboter spielt Klavier gegen einen menschlichen Pianisten
-https://t3n.de/news/53-finger-und-ki-dieser-roboter-spielt-klavier-gegen-einen-menschlichen-pianisten-1775980/
-Der Roboter Teotronico kann Klavier spielen und tritt zusammen mit dem Pianisten Roberto Prosseda auf der Bühne auf. Inzwischen kann er dank KI auch sprechen – und ist dabei ziemlich selbstsicher.weiterlesen auf t3n.de
+ZVEI-Studie: Elektroindustrie braucht bis 2035 deutlich mehr Rohstoffe
+https://www.heise.de/news/ZVEI-Studie-Elektroindustrie-braucht-bis-2035-deutlich-mehr-Rohstoffe-11548407.html
+Die Elektrifizierung wird den Rohstoffbedarf der deutschen Elektro- und Digitalindustrie bis 2035 deutlich ansteigen lassen. Der ZVEI warnt vor Engpässen.
 
-be9624 · 2026-12-01 07:19 · heise
+2122fe · 2026-12-03 17:37 · Golem
 
-Wildberger erwartet kräftigen Wachstumsschub durch KI
-https://www.heise.de/news/Wildberger-erwartet-kraeftigen-Wachstumsschub-durch-KI-11543714.html
-KI verändert laut Digitalminister Wildberger die Wirtschaft und erschwert den Berufseinstieg junger Menschen. Er sieht darin eine „Generationenaufgabe“.
+Electronic Arts: Iron Man hebt in Chicago für Einzelspieler ab
+https://www.golem.de/news/electronic-arts-iron-man-hebt-2027-in-chicago-fuer-einzelspieler-ab-2612-215992.html
+Im Kampf wechselt der Marvel-Superheld zwischen Schwebeflug, schnellen Ausweichmanövern und Nahkampf. (Marvel, Electronic Arts)
 
-3de656 · 2026-12-01 07:14 · heise
+c6828d · 2026-12-03 17:23 · Golem
 
-Anthropic knackt Post-Quanten-Verschlüsselung nur auf dem Papier
-https://www.heise.de/news/Anthropic-knackt-Post-Quanten-Verschluesselung-nur-auf-dem-Papier-11543704.html
-Post-Quanten-Verschlüsselung soll die IT auf Quantencomputer vorbereiten. Nun hat Anthropic eine mögliche Angriffsmethode entdeckt, reale Folgen hat das nicht.
+Mobilfunkausbau: Vodafone hängt bei Open RAN mit Samsung in Deutschland hinterher
+https://www.golem.de/news/mobilfunkausbau-vodafone-haengt-bei-open-ran-mit-samsung-in-deutschland-hinterher-2612-215991.html
+Mehr als ein Jahr nach der Ankündigung, Tausende deutsche Mobilfunkstationen mit Samsung-Technik auszurüsten, bleibt Vodafone konkrete Ausbauzahlen schuldig. (Open RAN, GreenIT)
 
-d59593 · 2026-12-01 07:00 · t3n
+a031df · 2026-12-03 17:19 · heise
 
-Dokumentenverwaltung für Freelancer und Privatpersonen: Diese App aus Deutschland solltet ihr kennen
-https://t3n.de/news/dokumentenverwaltung-fuer-freelancer-und-privatpersonen-diese-app-aus-deutschland-solltet-ihr-kennen-1775981/
-Dokumentenverwaltung ohne großen technischen Aufwand: Genau das soll die deutsche App Paperpeace leisten. Wir haben ausprobiert, ob ihr mit der App wirklich Ordweiterlesen auf t3n.de
+Von Kindeswohlgefährdung bis Gefahrenlagen: KI darf in Bayern jetzt entscheiden
+https://www.heise.de/news/Bayern-erlaubt-KI-auch-fuer-Entscheidungen-wie-Kindeswohlgefaehrdung-11531630.html
+In Bayern darf KI künftig auch Entscheidungen in der Verwaltung treffen, bei denen es keine eindeutige Antwort gibt. Der Landtag hat das Gesetz verabschiedet.
 
-7292fc · 2026-12-01 06:04 · heise
+b381ff · 2026-12-03 17:04 · heise
 
-3D-NAND-Flash-Chips mit Penta-Level-Cells und 320 GByte oder mehr als 500 Lagen
-https://www.heise.de/news/3D-NAND-Flash-Chips-mit-Penta-Level-Cells-und-320-GByte-oder-mehr-als-500-Lagen-11543531.html
-Samsung und Solidigm kündigen Flash-Speicherchips mit besonders hohen Kapazitäten an. Samsung schafft mehr als 500 Lagen, Solidigm 32 Zustände pro Zelle.
+Amazon entfernt gefährliche KI-Spielzeuge aus dem Sortiment
+https://www.heise.de/news/Amazon-entfernt-gefaehrliche-KI-Spielzeuge-aus-dem-Sortiment-11548267.html
+KI-Spielzeuge bei Amazon gaben Tipps zum Streichholzanzünden oder plauderten über Sex-Praktiken. Viele wurden nun aus dem Sortiment entfernt.
 
-48fe8c · 2026-12-01 05:55 · t3n
+83300d · 2026-12-03 17:00 · t3n
 
-„Ein Rhombenikosidodekaeder als Basis“: Warum die Weihnachtszeit voller Mathematik steckt
-https://t3n.de/news/rhombenikosidodekaeder-weihnachtszeit-mathematik-1720729/
-Der Herrnhuter Stern ist eine beliebte Weihnachtsdekoration. Die Beleuchtung ist aber nicht nur hübsch. Für Mathematiker, wie Christian Spannagel, ist der Stern auch fachlich spannend. weiterlesen auf t3n.de
+Astro oder WordPress? Was eine Unternehmenswebsite in drei Jahren wirklich kostet
+https://t3n.de/news/astro-oder-wordpress-was-eine-unternehmenswebsite-in-drei-jahren-wirklich-kostet-1776667/
+Bisher galt WordPress als schnell umsetzbare Lösung für die Website von Unternehmen. Doch inzwischen wird das Website-Framework Astro zu einer Alternative. Unser Autor rechnet den Fall anhand von Beispielen durch.weiterlesen auf t3n.de
 
-a66d0c · 2026-12-01 05:45 · Basic Thinking
+f7083c · 2026-12-03 16:56 · Golem
 
-Google will dich in KI-Fernsehsender zum Star machen – direkt neben Werbung
-https://www.basicthinking.de/blog/2026/12/01/google-will-dich-in-ki-fernsehsender-zum-star-machen-direkt-neben-werbung/
-Der Beitrag Google will dich in KI-Fernsehsender zum Star machen – direkt neben Werbung erschien zuerst beim Online-Magazin BASIC thinking. Über unseren Newsletter UPDATE startest du jeden Morgen bestens informiert in den Tag. Google hat bereits im Mai 2025 ein Patent für einen 24/7-Fernsehkanal…
+1,3 Millionen Haushalte: Was tun, wenn der alte Telekom-Telefonanschluss abgeschaltet wird
+https://www.golem.de/news/1-3-millionen-haushalte-was-tun-wenn-der-alte-telekom-telefonanschluss-abgeschaltet-wird-2612-215990.html
+Die Telekom schaltet 1,3 Millionen Analoganschlüsse ab und tauscht diese gegen kostspielige LTE-Tarife aus. Die Verbraucherzentrale erklärt, worauf Kunden jetzt achten müssen. (Festnetz, DSL)
 
-a55234 · 2026-12-01 05:00 · Computerwoche
+29854c · 2026-12-03 16:45 · heise
 
-KI-Projekte: Erst die Stunden, dann die Werkzeuge
-https://www.computerwoche.de/article/4249526/erst-die-stunden-dann-die-werkzeuge.html
-width="1024" height="683" sizes="auto, (max-width: 1024px) 100vw, 1024px" KI soll Fleißarbeit abnehmen und Raum für anspruchsvollere Aufgaben schaffen, nicht Stellen einsparen.. puhhha / Shutterstock „Welches KI-Tool kaufen wir?“ Mit dieser Frage beginnen die meisten Unternehmen. Wir haben mit…
+Bärtierchen überleben auf dem Mars über 1000 Jahre, wenn man sie schützt
+https://www.heise.de/news/Baertierchen-ueberleben-auf-dem-Mars-ueber-1000-Jahre-wenn-man-sie-schuetzt-11547440.html
+Laut einer Forschungsgruppe könnten die Bärtierchen auf dem Mars mehr als 1000 Jahre überstehen und danach wieder zum Leben erwachen.
 
-97efff · 2026-12-01 05:00 · Computerwoche
+68c80c · 2026-12-03 16:35 · Golem
 
-Das bringt ein KI-Honeypot
-https://www.computerwoche.de/article/4151235/das-bringt-ein-ki-honeypot.html
-KI kann Honeypots für Angreifer attraktiver gestalten. Eugenia Lucasenco – shutterstock.com Ein Cyberkrimineller sendet eine Anfrage an einen Server, den er für ungeschützt hält. Nur um dann festzustellen, dass die scheinbar sensiblen Informationen, die dieser zurücksendet, alles andere als das…
+Neue Richtlinien: Fernsehsender wollen zu realistisches KI-Material künftig besser kennzeichnen
+https://www.golem.de/news/neue-richtlinien-fernsehsender-wollen-zu-realistisches-ki-material-kuenftig-besser-kennzeichnen-2612-215989.html
+Verwechslungen mit der Realität sollen künftig bei ARD, ZDF und den Privatsendern ausgeschlossen werden - durch neue KI-Label. (KI, ARD)
 
-9d4610 · 2026-12-01 05:00 · Computerwoche
+6adedf · 2026-12-03 16:10 · heise
 
-SAP S/4HANA: Cloud auf dem Vormarsch, Vorarbeiten im Rückstand
-https://www.computerwoche.de/article/4252923/sap-s-4hana-cloud-auf-dem-vormarsch-vorarbeiten-im-ruckstand.html
-Viele Unternehmen nutzen inzwischen SAP S/4HANA. Doch Defizite bei der Vorbereitung, knappe Ressourcen und begrenzte Budgets erschweren es, das Potenzial von Cloud und KI konsequent auszuschöpfen. hasan as’ari – shutterstock.com Knapp neun von zehn Unternehmen (88 Prozent) setzen gegenwärtig eine…
+Fritzboxen und Repeater werden ab Januar teurer
+https://www.heise.de/news/Fritzboxen-und-Repeater-werden-ab-Januar-teurer-11547896.html
+Die Preisempfehlungen zahlreicher Fritz-Produkte steigen. Der Hersteller begründet das mit Speicherpreisen.
 
-02cc25 · 2026-11-30 22:24 · heise
+70f21b · 2026-12-03 16:05 · Golem
 
-Hinweise auf Cyberattacke: Deutschlandticket-App und weitere noch offline
-https://www.heise.de/news/Hinweise-auf-Cyberattacke-Deutschlandticket-App-und-weitere-noch-offline-11543495.html
-Seit Donnerstag zeigen viele Fahrkarten-Apps, auch für das Deutschlandticket, die Fahrkarten nicht richtig an. Grund dürfte eine Cyberattacke sein.
+Europäische KI-Souveränität: Vodafone und Ionos lassen deutschen Gigafactory-Plan platzen
+https://www.golem.de/news/europaeische-ki-souveraenitaet-vodafone-und-ionos-lassen-deutschen-gigafactory-plan-platzen-2612-215985.html
+Kurz vor Ablauf der Bewerbungsfrist für die geplanten europäischen KI-Rechenzentren verliert der Baukonzern Hochtief seine zentralen Telekommunikations- und Cloud-Partner. (Souveränität, Vodafone)
 
-9b05ef · 2026-11-30 22:17 · heise
+e7a205 · 2026-12-03 16:00 · heise
 
-SpaceX: Sorgen in Mexiko wegen Raketenstarts
-https://www.heise.de/news/SpaceX-Sorgen-in-Mexiko-wegen-Raketenstarts-11543640.html
-Bis zu einer Million Satelliten will SpaceX von Texas aus ins All schießen. In Mexiko sorgt das für Bedenken. Dort gehen immer wieder Trümmerteile nieder.
+Reolink OMVI 2i Ultra im Test: 4K-Überwachungskamera mit Akku & Home Assistant
+https://www.heise.de/bestenlisten/testbericht/reolink-omvi-2i-ultra-im-test-4k-ueberwachungskamera-mit-akku-und-home-assistant/e8ybk1g
+Zwei Linsen, Solarbetrieb und native Home-Assistant-Integration: Die OMVI 2i Ultra verspricht smarte Überwachung ohne Abo. Der Test klärt auf.
 
-5ca4f7 · 2026-11-30 21:37 · heise
+45e998 · 2026-12-03 15:47 · heise
 
-Google nimmt Abstand von umstrittener Richtlinie zum KI-Training
-https://www.heise.de/news/Google-rnimmt-Abstand-von-umstrittener-Richtlinie-zum-KI-Training-11543621.html
-Der Suchmaschinenkonzern kündigt eine neue Einstellung an, die es Usern ermöglicht, ihren Suchverlauf aktiviert zu lassen, ohne damit KI-Modelle zu trainieren.
+AWS Continuum prüft Softwarepakete und erfasst KI-Agenten
+https://www.heise.de/news/AWS-Continuum-prueft-Softwarepakete-und-erfasst-KI-Agenten-11548121.html
+Lieferkette, eigener Code und KI-Agenten: AWS erweitert seinen Sicherheitsdienst Continuum und stellt mit Project C2 ein Werkzeug zur Fehlersuche vor.
 
-3f13d6 · 2026-11-30 20:35 · heise
+00446a · 2026-12-03 15:44 · Golem
 
-EU warnt USA vor Zwangsmaßnahmen gegen Chipausrüster
-https://www.heise.de/news/EU-warnt-USA-vor-Zwangsmassnahmen-gegen-Chipausruester-11543599.html
-US-Politiker wollen China von westlicher Chiptechnik abschneiden – notfalls auch mit Zwang gegen europäische Firmen. Kann Brüssel den Alleingang verhindern?
+Untergangsszenarien: Bitcoin-Kurs bricht nach Krypto-Warnungen ein
+https://www.golem.de/news/untergangsszenarien-bitcoin-kurs-bricht-nach-krypto-warnungen-ein-2612-215984.html
+Sichere Verschlüsselungssysteme sind die Basis von Kryptowährungen wie Bitcoin. Jüngste KI-Entwicklungen könnte das gesamte Konzept bedrohen. (Bitcoin, Wirtschaft)
 
-87cf1d · 2026-11-30 20:00 · heise
+b89eee · 2026-12-03 15:40 · heise
 
-Beheizbare Jacke im Test: Bosch & Makita gegen China – teuer hält, billig wärmt
-https://www.heise.de/bestenlisten/ratgeber/beheizbare-jacke-im-test-bosch-und-makita-gegen-china-teuer-haelt-billig-waermt/j0yem26
-Wer schnell friert, kann das klassische Zwiebelsystem anwenden oder zu beheizbaren Kleidungsstücken greifen. Wir zeigen, was Heizkleidung kostet und leistet.
+Microsoft erleichtert die Spieleentwicklung auf der Xbox
+https://www.heise.de/news/Microsoft-erleichtert-die-Spieleentwicklung-auf-der-Xbox-11548097.html
+Studios im ID@Xbox-Programm können reguläre Konsolen nun als GDK-Devkits freischalten. Auch Einreichung und Spieltests werden einfacher.
 
-8d368b · 2026-11-30 18:43 · heise
+7a580f · 2026-12-03 15:29 · Golem
 
-EU-Blaupause: Europa soll 36 Gigawatt Rechenkapazität bis 2030 aufbauen
-https://www.heise.de/news/EU-Blaupause-Europa-soll-36-Gigawatt-Rechenkapazitaet-bis-2030-aufbauen-11543491.html
-Dank KI werden wieder Rufe nach einer modernen europäischen Chipfertigung laut. Die EU-Kommission überprüft ambitionierte Ziele.
+You Can See Everything: Ein Filmmeisterwerk, das sich in allem widerspricht
+https://www.golem.de/news/you-can-see-everything-ein-filmmeisterwerk-das-sich-in-allem-widerspricht-2612-215975.html
+Lange hat sie Investoren belogen, jetzt spielt Elizabeth Holmes im Kino sich selbst und verspricht: You Can See Everything. Natürlich stimmt das nicht. Eine Rezension von Daniel Pook (Filmkritik, Film)
 
-ec10b5 · 2026-11-30 18:37 · heise
+9843d7 · 2026-12-03 15:15 · t3n
 
-Vor Anhörungen: Nvidia verspricht bessere Exportkontrollen
-https://www.heise.de/news/Vor-Anhoerungen-Nvidia-verspricht-bessere-Exportkontrollen-11543535.html
-Unmittelbar vor einer Befragung im US-Kongress ergreift Nvidia Maßnahmen für sein Exportgeschäft, auf die Jensen Huang in Washington verweisen kann.
+Altersvorsorgedepot: Warum ältere Sparer nicht überall willkommen sind
+https://t3n.de/news/altersvorsorgedepot-warum-aeltere-sparer-nicht-ueberall-willkommen-sind-1776711/
+Das neue Altersvorsorgedepot startet 2027. Doch nicht alle können bei jedem Anbieter einen Vertrag abschließen. Vor allem Versicherer knüpfen Verträge an Altersgrenzen und Mindestlaufzeiten. weiterlesen auf t3n.de
 
-b51b70 · 2026-11-30 18:02 · heise
+294dff · 2026-12-03 15:00 · heise
 
-Warum Chinas Batterieflugzeug Europas Luftfahrtbranche beunruhigt
-https://www.heise.de/news/Chinas-Elektroflugzeug-CE-25A-Prestigeprojekt-mit-physikalischen-Grenzen-11543417.html
-Comacs Elektroflugzeug CE-25A gilt als Prestigeprojekt Chinas, doch Leistungsdaten und physikalische Grenzen relativieren die Euphorie über einen Durchbruch.
+Apple kürt beste Apps und Spiele 2026 – drei deutsche Sieger
+https://www.heise.de/news/App-Store-Awards-2026-Drei-Auszeichnungen-gehen-nach-Deutschland-11547846.html
+Apple hat die besten Apps und Spiele des Jahres gekürt. Unter den 17 Gewinnern sind drei Titel aus Deutschland, darunter ein alter Bekannter auf dem Mac.
 
-45a27a · 2026-11-30 18:00 · heise
+6997fb · 2026-12-03 14:42 · heise
 
-Raspberry Pi OS: täglich frische Downloads für höhere Sicherheit
-https://www.heise.de/news/Raspberry-Pi-OS-taeglich-frische-Downloads-fuer-hoehere-Sicherheit-11543407.html
-Wegen der hohen Zahl neuer Sicherheitslücken stellen die Raspi-Macher jetzt täglich frische Image-Dateien bereit. Ein Browser muss nachinstalliert werden.
+Milliardenschaden durch Betrug: Brüssel nimmt Facebook und Instagram ins Visier
+https://www.heise.de/news/Fake-Werbung-EU-Kommission-sieht-Instagram-und-Facebook-in-der-Pflicht-11547963.html
+Die beiden Meta-Plattformen gehen laut EU-Kommission nicht entschlossen genug gegen Betrugsanzeigen vor. Es geht um Milliarden.
 
-c0135a · 2026-11-30 17:51 · heise
+becfe3 · 2026-12-03 14:31 · heise
 
-Ubuntu baut lokalen KI-Launcher
-https://www.heise.de/news/Ubuntu-baut-lokalen-KI-Launcher-11543189.html
-Canonical arbeitet an einem neuen Launcher für den Ubuntu-Desktop. Er soll Dateien finden, Apps starten und auf Wunsch lokale KI-Hilfe bieten.
+Primärversorgung: KV Hamburg will E-Überweisungen unabhängig von der ePA
+https://www.heise.de/news/Primaerversorgung-KV-Hamburg-will-E-Ueberweisungen-unabhaengig-von-der-ePA-11538062.html
+Die ePA-App soll einen weiteren Weg zum Arzttermin bieten. Die KV Hamburg will die 116117 als gleichwertigen Zugang und einen eigenen E-Überweisungsdienst.
 
-ad9d4e · 2026-11-30 17:00 · heise
+fb433c · 2026-12-03 14:30 · t3n
 
-„Dawn of War 4“ angespielt: Echtzeitstrategie im Warhammer-Rausch
-https://www.heise.de/tests/Warhammer-40k-Dawn-of-War-4-Man-koennte-mal-wieder-Krieg-spielen-11543171.html
-In „Warhammer 40k: Dawn of War 4“ vom deutschen Entwicklungsstudio King Art können Echtzeitstrategen ihre Machtgelüste auf dem Schlachtfeld austragen.
+Anker: Warum du diese Ladegeräte bald nicht mehr kaufen kannst
+https://t3n.de/news/anker-warum-du-diese-ladegeraete-bald-nicht-mehr-kaufen-kannst-1776761/
+Ein Gericht untersagt dem Zubehörhersteller Anker den Verkauf mehrerer drahtloser Ladegeräte – in Deutschland und sieben weiteren Ländern. Welche Geräte betroffen sind und was dahintersteckt.weiterlesen auf t3n.de
 
-ef04c3 · 2026-11-30 16:48 · heise
+7c09b6 · 2026-12-03 14:05 · heise
 
-Isar Aerospace baut Schwerlastrakete Spectrum Super Heavy in eigener Fabrik
-https://www.heise.de/news/Isar-Aerospace-plant-Schwerlastrakete-Spectrum-Super-Heavy-11543307.html
-Isar Aerospace will am neuen Standort nahe München bis zu 40 Raketen pro Jahr fertigen und in fünf Jahren eine wiederverwendbare, 101 Meter lange Rakete testen.
+Neue Schutzfunktionen für Pixel- und weitere Android-Smartphones
+https://www.heise.de/news/Android-17-QPR2-Google-baut-Sicherheitsfunktionen-aus-11547868.html
+Mit Android 17 QPR 2 erweitert Google die Sicherheitsfunktionen von Android und sortiert einige davon um.
 
-98e8c6 · 2026-11-30 16:46 · heise
+bf29c1 · 2026-12-03 14:03 · heise
 
-GTA VI auf Apple Silicon: Projekt zeigt erste Erfolge
-https://www.heise.de/news/GTA-VI-auf-dem-Mac-Erste-Experimente-mit-mickriger-Framerate-11543313.html
-Ein Open-Source-Projekt bringt die Xbox-Version von GTA VI mittels Rosetta 2, CrossOver Wine und D3DMetal auf Apple-Silicon-Macs – spielbar ist es noch nicht.
+BMW und Mini bringen Apple Music ohne Smartphone ins Auto
+https://www.heise.de/news/Apple-Music-kommt-direkt-in-die-Infotainmentsysteme-von-BMW-und-Mini-11547852.html
+Apple Music ist nun auch direkt in rund zwei Millionen BMW- und Mini-Fahrzeugen verfügbar. Entsprechend ausgestattete BMWs unterstützen Dolby Atmos.
 
-e0049a · 2026-11-30 16:42 · heise
+431159 · 2026-12-03 14:00 · t3n
 
-Amazon will Nvidias KI-Beschleunigern Konkurrenz machen
-https://www.heise.de/news/Amazon-will-Nvidias-KI-Beschleunigern-Konkurrenz-machen-11543261.html
-AWS verkauft ab Ende 2027 eigene KI-Chips an externe Kunden. Um attraktiver zu werden, will das Unternehmen bei Software aufholen.
+Diese Gadgets gibt es gar nicht – und trotzdem werden sie in Videos beworben
+https://t3n.de/news/diese-gadgets-gibt-es-gar-nicht-und-trotzdem-werden-sie-in-videos-beworben-1776724/
+Gerade im Vorweihnachtsgeschäft begegnen uns immer wieder Produktvideos in den sozialen Medien, die zwar kommentiert werden können, die aber nicht mit dem jeweiligen Produkt verbunden sind. Das ist (natürlich) durchaus Absicht. Doch was steckt dahinter?weiterlesen auf t3n.de
 
-d5b983 · 2026-11-30 16:40 · heise
+ece089 · 2026-12-03 13:52 · heise
 
-3400 Entfernungsanordnungen: EU zieht Bilanz zur TCO-Verordnung gegen Terror
-https://www.heise.de/news/3400-Entfernungsanordnungen-EU-zieht-Bilanz-zur-TCO-Verordnung-gegen-Terror-11543283.html
-Die EU-Verordnung gegen terroristische Online-Inhalte zeigt Wirkung, doch künstliche Intelligenz und Hoster ohne EU-Vertretung werfen neue Fragen auf.
+JetBrains TeamCity: Angreifer können durch Lücke Builds manipulieren
+https://www.heise.de/news/JetBrains-TeamCity-Angreifer-koennen-durch-Luecke-Builds-manipulieren-11547802.html
+JetBrains warnt vor einer Lücke in TeamCity On-Premises. Angreifer aus dem Netz können Build-Bots imitieren und etwa Secrets abgreifen.
 
-660ad4 · 2026-11-30 16:00 · heise
+c7f269 · 2026-12-03 13:48 · heise
 
-Samsung Galaxy S26 FE im Test: Preis-Leistungs-Tipp oder Mogelpackung?
-https://www.heise.de/bestenlisten/testbericht/samsung-galaxy-s26-fe-im-test-preis-leistungs-tipp-oder-mogelpackung/elyp8p2
-Samsung Galaxy S26 FE im Test: Features der S-Reihe mit leichten Abstrichen und sieben Jahre Updates zum fairen Preis. Lohnt sich der Kompromiss?
+Heretic-Entwickler Philipp Emanuel Weidmann ist tot
+https://www.heise.de/news/Heretic-Entwickler-Philipp-Emanuel-Weidmann-ist-tot-11547744.html
+Der Mathematiker entwickelte die meistgenutzte Software zur Entfernung von Inhaltsschranken in KI-Modellen. Er starb mit 41 Jahren im indischen Bhopal.
 
-236193 · 2026-11-30 15:47 · heise
+a1a5c5 · 2026-12-03 13:42 · heise
 
-Microsoft stampft Telnet-Client in Windows ein
-https://www.heise.de/news/Microsoft-stampft-Telnet-Client-in-Windows-ein-11543012.html
-Ob für alte Switches oder den schnellen Port-Check: Noch lässt sich telnet.exe unter Windows nachinstallieren. Künftig streicht Microsoft das Tool.
+Tschüss, Jira Server: OpenProject 18 übernimmt Sprints, Labels und Zeiten
+https://www.heise.de/news/OpenProject-18-holt-Sprints-Labels-und-Zeiten-aus-Jira-Server-11547675.html
+OpenProject 18 erleichtert den Wechsel von Jira Server, öffnet den MCP-Server für die Community Edition und ergänzt Sprintberichte sowie Typvarianten.
 
-a73548 · 2026-11-30 15:45 · heise
+7cdec1 · 2026-12-03 13:26 · heise
 
-HomePod mini 2, AirPods Max 2 und mehr: Neue „Product(RED)“-Produkte von Apple
-https://www.heise.de/news/HomePod-mini-2-AirPods-Max-2-und-mehr-Neue-Product-RED-Produkte-von-Apple-11543085.html
-Nach längerer Zeit ohne neue Hardware zugunsten der Anti-AIDS-Aktion kommen zum 20. Jubiläum nun neue „Product(RED)“-Geräte. Das Rot ist dezent bis knallig.
+Apples HomeView: Schwer zu kriegen – und mit neuer Software
+https://www.heise.de/news/Apple-HomeView-bekommt-ein-Update-und-ist-erst-ab-Januar-wieder-erhaeltlich-11547049.html
+Bei Apples neuer Heimzentrale, die es in der EU noch nicht zu kaufen gibt, kommt die Produktion nicht hinterher. Dafür gibt es ein weiteres Softwareupdate.
 
-68b1ad · 2026-11-30 15:39 · heise
+209e32 · 2026-12-03 12:58 · heise
 
-GrapheneOS für Motorola Signature 27 kommt erst 2027
-https://www.heise.de/news/GrapheneOS-fuer-Motorola-Signature-27-kommt-erst-2027-11543125.html
-Wer sich das Motorola Signature 27 nur wegen GrapheneOS kaufen will, kann sich das Geld noch sparen: Das Custom-ROM dafür soll erst 2027 erscheinen.
+„Ältere Versionen“: Auch Telegram-Chef warnte vor iOS-Malware
+https://www.heise.de/news/Aeltere-Versionen-Auch-Telegram-Chef-warnte-vor-iOS-Malware-11547732.html
+WhatsApp-Boss Kunal Shah warnt vor einer schwerwiegenden iOS-Lücke, Telegram-Chef Pavel Durov auch. Beide nennen wenig Details.
 
-364b78 · 2026-11-30 15:34 · heise
+de37a7 · 2026-12-03 12:50 · heise
 
-Euroraum nutzt KI ähnlich häufig wie die USA, investiert aber weniger
-https://www.heise.de/news/Euroraum-nutzt-KI-aehnlich-haeufig-wie-die-USA-investiert-aber-weniger-11542246.html
-Viele Beschäftigte im Euroraum nutzen KI bei der Arbeit. Schwache Investitionen könnten Europa laut EZB abhängiger von ausländischer KI-Technik machen.
+Tiefster Stand seit über zwei Jahren: Bitcoin fällt in Stunden um 10 Prozent
+https://www.heise.de/news/Unter-53-000-Dollar-Sorge-um-Verschluesselung-drueckt-Bitcoin-auf-Zweijahrestief-11547671.html
+Nach einer NSA-Warnung und vagen Andeutungen im Netz ist der Bitcoin-Kurs am Donnerstag abgesackt. Aktuell steht er bei rund 53.000 US-Dollar.
 
-1d69bb · 2026-11-30 15:27 · heise
+0951c4 · 2026-12-03 12:48 · Spiegel Netzwelt
 
-Unterstützung von mehreren iPhone-SIMs: Apple arbeitet an App-Verbesserungen
-https://www.heise.de/news/Unterstuetzung-von-mehreren-iPhone-SIMs-Apple-arbeitet-an-App-Verbesserungen-11539903.html
-Entwickler würden gerne besser mit Multi-SIM-iPhones arbeiten – und fordern Apple daher zu mehr Interoperabilität auf. Der Konzern möchte dem Wunsch nachkommen.
+Instagram und Facebook: Meta droht EU-Strafe wegen zu vieler betrügerischer Anzeigen
+https://www.spiegel.de/netzwelt/netzpolitik/instagram-und-facebook-meta-droht-eu-strafe-wegen-zu-vieler-betruegerischer-anzeigen-a-dcd580ce-7142-4b41-8eb4-faacf1193eaf
+Die EU-Kommission geht wegen problematischer Werbeanzeigen gegen Meta vor: Der US-Konzern tue nicht genug, um Betrugsmaschen aufzudecken und gefälschte Anzeigen zu entfernen. Meta widerspricht.
 
-445cd0 · 2026-11-30 15:23 · heise
+e380cc · 2026-12-03 12:36 · heise
 
-KI-Update kompakt: Verbraucherschutz, Humanity's First Exam, Siri AI, Gaming
-https://www.heise.de/news/KI-Update-kompakt-Verbraucherschutz-Humanity-s-First-Exam-Siri-AI-Gaming-11539087.html
-Das „KI-Update“ liefert drei mal pro Woche eine Zusammenfassung der wichtigsten KI-Entwicklungen.
+Fritz: KI liefert 5000 Funde in FritzOS
+https://www.heise.de/news/Fritz-KI-liefert-5000-Funde-in-FritzOS-11547647.html
+Fritz setzt in der Entwicklung KI zur Schwachstellensuche ein. 5000 Funde gab es schon, nicht alle sind Sicherheitslücken.
 
-3b12d9 · 2026-11-30 14:46 · heise
+8c8141 · 2026-12-03 12:04 · heise
 
-AWS baut eigene Office-Apps für KI-Agenten
-https://www.heise.de/news/AWS-baut-eigene-Office-Apps-fuer-KI-Agenten-11542936.html
-AWS erweitert Quick um Docs, Sheets und Slides. KI-Agenten arbeiten künftig direkt in Dokumenten mit und reagieren auf Datenänderungen.
+AWS erweitert Tools für agentische Entwicklung: Kiro Crew, Project C2, Amplify
+https://www.heise.de/news/AWS-erweitert-Tools-fuer-agentische-Entwicklung-Kiro-Crew-Project-C2-Amplify-11547276.html
+Geteilte Agenten-Crews, Fehlersuche per Beweisverfahren und ein neues Amplify: Mit drei Werkzeugen zielt AWS auf Entwickler, die mit KI-Agenten arbeiten.
 
-6b6bb8 · 2026-11-30 14:21 · heise
+3e8050 · 2026-12-03 11:47 · heise
 
-Banking-Apps: Störungen bei Sparkasse, ING und weiteren Banken
-https://www.heise.de/news/Stoerungen-bei-zahlreichen-Banking-Apps-11542992.html
-In den Apps vieler deutscher Banken und Sparkassen lassen sich derzeit Umsätze nicht abrufen und Transaktionen nicht durchführen.
+„Fortnite“ läuft jetzt unter Linux – aber nicht auf Steam Deck und Steam Machine
+https://www.heise.de/news/Fortnite-laeuft-jetzt-unter-Linux-aber-nicht-auf-Steam-Deck-und-Steam-Machine-11547623.html
+Epic Games ermöglicht mit einem neuen Cheat-Schutz den Betrieb von „Fortnite“ unter Linux. Valves Steam-Hardware bleibt aber noch außen vor.
 
-6fabe0 · 2026-11-30 14:18 · heise
+c98374 · 2026-12-03 11:35 · heise
 
-Metaverse-Plattform Somnium plant Launcher für PC-VR-Mods und neue VR-Brille
-https://www.heise.de/news/Metaverse-Plattform-Somnium-plant-Launcher-fuer-PC-VR-Mods-und-neue-VR-Brille-11542948.html
-Die Social-VR-App Somnium Space bietet künftig PC-VR-Mods an und arbeitet an einem Nachfolger der VR-Brille VR1.
+Siri AI: Apple plant offenbar (sehr) strenge Limits für Nichtzahler
+https://www.heise.de/news/Siri-AI-Apple-plant-offenbar-sehr-strenge-Limits-fuer-Nichtzahler-11546937.html
+Im Code von iOS 27 Beta 3 finden sich Informationen, wie viele Token Nutzer ohne und mit Bezahlung verbraten dürfen. Die Grenzen sind offenbar eng.
 
-78834d · 2026-11-30 14:13 · Computerwoche
+db83dc · 2026-12-03 11:27 · heise
 
-Wenn Roboter vom Wolf lernen – die Natur inspiriert die KI
-https://www.computerwoche.de/article/4254514/wenn-roboter-vom-wolf-lernen-die-natur-inspiriert-die-ki.html
-Professor Alin Albu-Schäffer mit Roboterhund Bert. Andreas Heddergott / TU München KI soll Roboter und Humanoide immer intelligenter, beweglicher und selbstständiger machen. Unternehmen und Forschung diskutieren neue Ansätze wie Physical AI oder World Models, damit sich die Roboter in der realen…
+Mastodon 5: Umfassendes Redesign des Webinterfaces
+https://www.heise.de/news/Mastodon-5-0-Soziales-Netzwerk-mit-neuem-Design-und-vereinfachter-Bedienung-11547499.html
+Mit Version 5.0 erneuert Mastodon sein Webinterface grundlegend – neue Begriffe, Icons und Funktionen sollen den Einstieg erleichtern.
 
-6da5af · 2026-11-30 13:51 · heise
+5a9b96 · 2026-12-03 11:05 · heise
 
-Wohl wegen KI: Japan leidet unter Flut an erfolgreichen Cyberangriffen
-https://www.heise.de/news/Wohl-wegen-KI-Japan-leidet-unter-Flut-an-erfolgreichen-Cyberangriffen-11542420.html
-Leistungsfähige KI-Modelle helfen Kriminellen bei Cyberattacken und davon gab es in Japan zuletzt eine Flut. Das Land ist strukturell schlecht vorbereitet.
+China hat kinetische Weltraumwaffe im Orbit getestet
+https://www.heise.de/news/China-hat-kinetische-Weltraumwaffe-im-Orbit-getestet-11547503.html
+Laut Quellen aus US-Regierungskreisen hat China eine Weltraumwaffe in den Orbit geschossen und getestet.
 
-db4275 · 2026-11-30 13:28 · heise
+4d5ad2 · 2026-12-03 11:03 · heise
 
-Verbraucherschützer: Margen der Ölkonzerne statt Spritpreis begrenzen
-https://www.heise.de/news/Verbraucherschuetzer-Margen-der-Oelkonzerne-statt-Spritpreis-begrenzen-11542862.html
-Hohe Spritpreise erklärt der Verbraucherzentrale Bundesverband nicht allein mit Lieferengpässen. Welche Alternative zum geplanten Preisdeckel er vorschlägt.
+HPE setzt bei Nonstop auf Ethernet im Doppelpack
+https://www.heise.de/news/HPE-setzt-bei-Nonstop-auf-Ethernet-im-Doppelpack-11547394.html
+Auf der Discover kündigt HPE neue Nonstop-Server, Alternativen zum DDR5-Ausbau, KI-Funktionen für Dateispeicher und eine lokale OpsRamp-Version an.
 
-a6e716 · 2026-11-30 13:28 · Spiegel Netzwelt
+d92cf9 · 2026-12-03 11:00 · Basic Thinking
 
-Instagram und Facebook beugen sich EU-Druck
-https://www.spiegel.de/netzwelt/eu-kommission-instagram-und-facebook-erleichtern-meldung-illegaler-inhalte-a-de148b6d-8f8b-4e56-a45f-16b0b91cc296
-Meta senkt die Hürden für Nutzer, die illegale Inhalte auf Instagram und Facebook melden wollen. Aber nicht freiwillig.
+Immer die gleiche Leier: Anthropic hat mal wieder Angst vor eigener KI
+https://www.basicthinking.de/blog/2026/12/03/anthropic-hat-mal-wieder-angst-vor-eigener-ki/
+Der Beitrag Immer die gleiche Leier: Anthropic hat mal wieder Angst vor eigener KI erschien zuerst beim Online-Magazin BASIC thinking. Über unseren Newsletter UPDATE startest du jeden Morgen bestens informiert in den Tag. Wie gefährlich ist KI? Diese Frage beschäftigt Anthropic offenbar so sehr…
 
-9d31b7 · 2026-11-30 13:00 · heise
+6fd8e6 · 2026-12-03 10:47 · heise
 
-Apple TV braucht für Deutschland neuen Inhaltechef
-https://www.heise.de/news/Apple-TV-braucht-fuer-Deutschland-neuen-Inhaltechef-11541046.html
-Der sogenannte „Head of Original Content“ soll auf Deutschland gemünzte Filme und Serien schaffen. Ein Gerücht, die Stelle falle weg, bestätigte sich nicht.
+Datenschutz: Landesbeauftragte kritisieren Bundesregierung scharf
+https://www.heise.de/news/Datenschutz-Landesbeauftragte-kritisieren-Bundesregierung-scharf-11547350.html
+Digitalwirtschaft und Bundesbeauftragter begrüßen die Eckpunkte des Kabinetts zur Reform der Datenschutzaufsicht – die Landesbeauftragten sind sauer.
 
-84233a · 2026-11-30 12:43 · heise
+e7501c · 2026-12-03 10:39 · heise
 
-Änderungen bei Instagram und Facebook – EU-Strafe drohte
-https://www.heise.de/news/Aenderungen-bei-Instagram-und-Facebook-EU-Strafe-drohte-11542719.html
-Gewalt, Betrug & Co.: Nutzer sollen illegale Inhalte auf den Meta-Plattformen Instagram und Facebook künftig leichter melden können. Was ändert sich konkret?
+Windows: Probleme nach Update, alte USB- und FireWire-Treiber fliegen raus
+https://www.heise.de/news/Windows-Probleme-nach-Update-alte-USB-und-FireWire-Treiber-fliegen-raus-11547304.html
+Nach Windows-Updates starten manche Rechner mit einem bestimmten Treiber nicht mehr. Zudem friert Microsoft FireWire- und USB-Treiber ein.
 
-1a099e · 2026-11-30 12:39 · heise
+147a6e · 2026-12-03 10:32 · heise
 
-ETH Zürich: Roboterhund wandert nahezu autonom durch Schweizer Alpen
-https://www.heise.de/news/ETH-Zuerich-Roboterhund-wandert-nahezu-autonom-durch-Schweizer-Alpen-11542461.html
-Der Roboterhund ANYmal D soll autonome Wanderungen durchführen können. Dabei muss er selbst entscheiden, wo er lang geht.
+Fahrradroboter des RAI meistert Trail-Abschnitte autonom
+https://www.heise.de/news/RAI-Autonomer-Fahrradroboter-bewaeltigt-Mountainbike-Trail-fast-11547238.html
+Ein Fahrradroboter absolviert Abschnitte eines einfachen Mountainbike-Trails autonom mit Geschwindigkeiten bis zu 18 km/h. Dahinter steckt das System TENa.
 
-fd6a78 · 2026-11-30 12:31 · heise
+fc781f · 2026-12-03 10:25 · heise
 
-Studie: Strom senkt Energiekosten stark, eine Stromsteuersenkung ein bisschen
-https://www.heise.de/news/Studie-Strom-senkt-Energiekosten-stark-eine-Stromsteuersenkung-ein-bisschen-11542180.html
-Deutschland will die Stromsteuer 2027 aufs EU-Minimum senken – im Vergleich zum Preis für fossile Energien nur ein kleiner Vorteil für Wärmepumpen und E-Autos.
+Post-Quanten-Kryptografie: NSA und BSI drängen zum Umstieg
+https://www.heise.de/news/NSA-warnt-vor-KI-Entdeckungen-Militaer-soll-sofort-auf-Post-Quanten-umsteigen-11547147.html
+Eine Warnung der NSA löst erneute Befürchtungen um wichtige kryptografische Verfahren aus. Mangels Details sind konkrete Risiken allerdings unklar.
 
-12ae37 · 2026-11-30 12:31 · heise
+853bd5 · 2026-12-03 10:22 · heise
 
-Mail ohne Exchange: Wie Stalwart 1.2.0 Microsoft frontal angreift
-https://www.heise.de/hintergrund/Mail-ohne-Exchange-Wie-Stalwart-1-2-0-Microsoft-frontal-angreift-11537413.html
-Der quelloffene Mailserver positioniert sich als Alternative für veraltete Exchange-Instanzen und unterstützt nun alle relevanten Microsoft-Protokolle.
+Kommunen im Visier von Cyberattacken – Lage bleibt angespannt
+https://www.heise.de/news/Cyberangriffe-auf-Kommunen-Wie-Staedte-ihre-IT-schuetzen-11547314.html
+Cyberangriffe auf Parteien und Hochschulen machten Schlagzeilen. Aber auch kommunale Verwaltungen werden Opfer von IT-Attacken: Wie sind sie gewappnet?
 
-11567a · 2026-11-30 12:19 · heise
+931e33 · 2026-12-03 10:16 · heise
 
-Android 17 für das Fairphone 6 und 6 Plus ist fertig
-https://www.heise.de/news/Android-17-fuer-das-Fairphone-6-und-6-Plus-ist-fertig-11542651.html
-Fairphone verteilt Android 17 an das Fairphone 6 und 6 Plus – und ist mit dem großen Update schneller als in den vergangenen Jahren.
+Nikon Z70 schließt die Lücke der D500 – mit Abstrichen
+https://www.heise.de/news/Nikon-Z70-41-Megapixel-DX-Kamera-vorgestellt-11547187.html
+Die Z70 besetzt Nikons lange verwaiste DX-Oberklasse. Gegen Fujifilms X-T6 punktet sie mit Tempo und 8K-Raw-Video – zu einem höheren Preis.
 
-76bdfd · 2026-11-30 12:11 · heise
+5d4564 · 2026-12-03 09:38 · heise
 
-Siri auf HomePod mini 2: Erstaunlich schnell
-https://www.heise.de/news/Siri-auf-HomePod-mini-2-Erstaunlich-schnell-11541890.html
-HomePod-Besitzer kennen die lahmen Antwortzeiten der alten Siri. Auf den neuen HomePod-mini-Modellen geht es deutlich schneller. Grund ist offenbar der S10.
+Synology stopft Lücken in Central Management System und Secure SignIn
+https://www.heise.de/news/Synology-stopft-Luecken-in-Central-Management-System-und-Secure-SignIn-11547178.html
+Synology weist auf Updates hin, die teils kritische Sicherheitslücken in Central Management System und Secure SignIn Service schließen.
 
-a96de7 · 2026-11-30 11:29 · heise
+1ce15b · 2026-12-03 09:38 · Spiegel Netzwelt
 
-Satelliten-Boom: ITU will Anmeldestau bei Frequenzen auflösen
-https://www.heise.de/news/Satelliten-Boom-ITU-will-Anmeldestau-bei-Frequenzen-aufloesen-11542318.html
-Um die große Zahl an Anmeldungen neuer Satellitennetze abzuarbeiten, erhält das Radiocommunication Bureau der ITU nun zusätzliches Geld und bessere Tools.
+Internetsicherheit: NSA warnt vor »erheblicher Bedrohung für Kryptografie-Systeme«
+https://www.spiegel.de/netzwelt/web/internetsicherheit-nsa-warnt-vor-erheblicher-bedrohung-fuer-kryptografie-systeme-a-d977eb3a-bd92-40c1-9cd6-2ae5662a3179
+Mehrere US-Behörden, die sich mit Cybersicherheit beschäftigen, rufen dazu auf, zeitnah auf sogenannte Post-Quanten-Verschlüsselung umzusteigen. Techfirmen wie Apple, Google, OpenAI und Anthropic unterstützen den Appell.
+
+6fc38c · 2026-12-03 09:26 · heise
+
+Bugfixes und eine Neuerung: Google verteilt Dezemberupdate für Pixel-Smartphones
+https://www.heise.de/news/Bugfixes-und-eine-Neuerung-Google-verteilt-Dezemberupdate-fuer-Pixel-Smartphones-11547193.html
+Google verteilt das Dezemberupdate für die Pixel-Reihe. Es enthält neben Bugfixes eine Sicherheitsfunktion, die auch auf weiteren Android-Geräten landen soll.
+
+1a3a0a · 2026-12-03 09:11 · heise
+
+Gematik: „Fast eine Verdreifachung der Störungen innerhalb der letzten Jahre“
+https://www.heise.de/news/Aerztin-ueber-neue-ePA-Funktionen-Wir-brauchen-Testregionen-vor-Rollout-11546973.html
+E-Rezept und ePA sind live, doch die Störungen haben sich fast verdreifacht. Wie sicher und stabil die TI wirklich ist und warum es mehr Tests braucht.
+
+c1a759 · 2026-12-03 09:02 · heise
+
+Kampf gegen KI-Songflut: So wehren sich Spotify und Co.
+https://www.heise.de/news/Kampf-gegen-KI-Songflut-So-wehren-sich-Spotify-und-Co-11547133.html
+KI-Songs fluten Spotify und Deezer. Die Streamingdienste versuchen, gegenzusteuern. Aber wie gut können sie künstlich generierte Musik erkennen?
+
+03ba44 · 2026-12-03 09:00 · heise
+
+Pro & Contra: Sind Apples neue Geräte ein alter Hut?
+https://www.heise.de/meinung/Pro-Contra-Sind-Apples-neue-Geraete-ein-alter-Hut-11546278.html
+Steve Jobs hielt Touchscreens am Notebook für eine Zumutung. Jetzt bringt Apple sie doch, Jahre nach der Konkurrenz. Verschläft Apple nützliche Trends?
+
+4ce319 · 2026-12-03 08:59 · heise
+
+„GTA 6“: Die Spiele im Spiel
+https://www.heise.de/hintergrund/GTA-6-Die-Spiele-im-Spiel-11547085.html
+In „GTA 6“ kann man sich vor den Fernseher hocken und Videospiele zocken. Wir testen die Spiele im Spiel und verraten, welche sich lohnen.
+
+1dac67 · 2026-12-03 08:34 · heise
+
+Rockstar-Gewerkschaft: Angst um Boni und Misstrauen gegenüber Organisatoren
+https://www.heise.de/news/Rockstar-Gewerkschaft-wurde-aus-Sorge-um-GTA-6-Boni-abgelehnt-11547117.html
+Rockstars britische Belegschaft will keine anerkannte Gewerkschaft. Laut Bloomberg fürchteten viele Angestellte um ihre Boni nach dem Erfolg von „GTA 6“.
+
+1ac1e7 · 2026-12-03 08:30 · heise
+
+Fahrzeugschein auf dem Smartphone: EU schafft europaweite Regeln
+https://www.heise.de/news/EU-einigt-sich-auf-digitalen-Fahrzeugschein-fuer-alle-Mitgliedstaaten-11547125.html
+EU-Unterhändler einigen sich auf digitale Zulassungsbescheinigungen, die EU-weit anerkannt werden müssen. Gebrauchtwagenbetrug soll so erschwert werden.
+
+fd4911 · 2026-12-03 08:03 · Spiegel Netzwelt
+
+KI-Boom: Greenpeace kritisiert Ausbau von Rechenzentren
+https://www.spiegel.de/netzwelt/netzpolitik/ki-boom-greenpeace-kritisiert-ausbau-von-rechenzentren-a-955f07c6-be1e-4fb3-9ab0-085b065225dd
+Überall in Deutschland entstehen neue KI-Rechenzentren. Greenpeace hat 33 Neubauprojekte analysiert. Überraschung: Umweltschonende Lösungen sind möglich.
+
+7713de · 2026-12-03 08:00 · heise
+
+Damit die Python-IDE nicht mehr hakt: Typprüfer ty 1.0 ist da
+https://www.heise.de/news/Damit-die-Python-IDE-nicht-mehr-hakt-Typpruefer-ty-1-0-ist-da-11546813.html
+Der Python-Typprüfer ty von Astral geht in Version 1.0. OpenAI setzt ihn bereits als Standard ein und spart dabei fast drei Viertel des Spitzenspeichers.
+
+076085 · 2026-12-03 07:26 · heise
+
+15,6 Millionen Tonnen Altbatterien – wo bleiben sie?
+https://www.heise.de/news/Wo-sind-Millionen-Tonnen-Batterien-UN-sehen-Risiken-und-Potenzial-11547075.html
+Weltweit fielen 2024 rund 15,6 Millionen Tonnen Altbatterien an, doch nur ein Teil wurde nachweislich korrekt entsorgt. Der Verbleib des Rests ist unklar.
+
+428958 · 2026-12-03 07:07 · heise
+
+ESA veröffentlicht 400 Terabyte Daten von Weltraumteleskop Gaia
+https://www.heise.de/news/ESA-veroeffentlicht-400-Terabyte-Daten-von-Weltraumteleskop-Gaia-11546917.html
+Die ESA hat neue Daten von Gaia veröffentlicht. Sie umfassen etwa die Hälfte der Beobachtungen des Weltraumteleskops, darunter Exoplaneten und Schwarze Löcher.
+
+ef05f2 · 2026-12-03 07:01 · heise
+
+Dobrindt sieht „Schattenfront“ mitten durch Deutschland und Europa
+https://www.heise.de/news/Dobrindt-Staatliche-Akteure-hinter-Angriffen-auf-Supermaerkte-moeglich-11547067.html
+Angriffe auf Kühlanlagen trafen Supermärkte europaweit. Dobrindt ordnet sie in die Bedrohungslage ein – und warnt vor einer neuen Dimension.
+
+10302a · 2026-12-03 06:11 · heise
+
+\#heiseshow: KI knackt Verschlüsselung, ePA-Kritik, Agenten im Betriebssystem
+https://www.heise.de/news/heiseshow-KI-knackt-Verschluesselung-ePA-Kritik-Agenten-im-Betriebssystem-11546719.html
+In der #heiseshow: KI knackt Post-Quantenverschlüsselung auf dem Papier, der Ex-Datenschutzbeauftragte kritisiert die ePA und Signal schützt vor KI-Screenshots.
+
+e89345 · 2026-12-03 05:45 · Basic Thinking
+
+Mann verliert 1.500 Pfund durch Booking-KI – doch Heiratsantrag glückt
+https://www.basicthinking.de/blog/2026/12/03/booking-ki-bestaetigt-fake-villa/
+Der Beitrag Mann verliert 1.500 Pfund durch Booking-KI – doch Heiratsantrag glückt erschien zuerst beim Online-Magazin BASIC thinking. Über unseren Newsletter UPDATE startest du jeden Morgen bestens informiert in den Tag. Die Meldungen zu KI-Fehlern nehmen zu. Jetzt hat es einen Mann aus England…
+
+aa1950 · 2026-12-03 05:31 · heise
+
+Musiktantiemen anders: Deezer will Rechteinhaber in einem Jahr überzeugt haben
+https://www.heise.de/news/Musikstreaming-Deezer-will-Tantiemen-Ende-2027-fairer-verteilen-11547025.html
+10 Jahre leistet Deezer Überzeugungsarbeit. Tantiemen sollen hörerbezogen und damit betrugsfest verteilt werden. Bald machen die Label mit, glaubt Deezer.
+
+047fd3 · 2026-12-03 05:09 · Computerwoche
+
+Honorare: Wie Freiberufler und Berater das eigene Honorar bestimmen
+https://www.computerwoche.de/article/2708669/wie-freiberufler-den-eigenen-preis-bestimmen.html
+“Gäbe es für meine Leistungen doch eine Gebührenordnung wie für Rechtsanwälte, Architekten und Steuerberater. Dann hätte ich wenigstens eine Orientierung.” Diesen geheimen Wunsch hegen viele selbstständige IT- und Unternehmensberater, Coaches und Managementtrainer – sprechen wir im Folgenden der…
+
+4e63f3 · 2026-12-03 05:02 · heise
+
+Google verkürzt Reaktionszeit der KI-Sprachausgabe deutlich mit Gemini 4 Live
+https://www.heise.de/news/Google-verkuerzt-Reaktionszeit-der-KI-Sprachausgabe-deutlich-mit-Gemini-4-Live-11547039.html
+Die neuen Echtzeit-Audiomodelle Gemini 4 Live und Gemini 4 Live Translate sollen nicht nur schneller antworten, sondern auch natürlichere Sprachausgabe bieten.
+
+ee9d0d · 2026-12-03 05:00 · Computerwoche
+
+„Für viele Dinge macht es überhaupt keinen Sinn, sie mit KI anzugehen“
+https://www.computerwoche.de/article/4250246/fur-viele-dinge-macht-es-uberhaupt-keinen-sinn-sie-mit-ki-anzugehen.html
+Gartner-Analyst Christian Hestermann: “Automatisierung ist ein ziemlich ausgelutschtes Thema ist: Unternehmen automatisieren seit Jahrzehnten.” Gartner Künstliche Intelligenz stellt die Business-Software-Landschaft auf den Kopf: KI-Agenten sollen Geschäftsprozesse eigenständig erledigen, während…
+
+1c8f36 · 2026-12-03 05:00 · Computerwoche
+
+7 Wege, Risk Assessments an die Wand zu fahren
+https://www.computerwoche.de/article/4196715/7-wege-risk-assessments-an-die-wand-zu-fahren.html
+Wenn das Risk Assessment zu kurz greift, ist guter Rat teuer. Raushan\_films \| shutterstock.com Ein Cyber Risk Assessment unterstützt dabei, potenzielle Bedrohungen und Schwachstellen für wichtige digitale und physische Unternehmens-Assets zu identifizieren, zu bewerten und zu priorisieren. Trotzdem…
+
+832384 · 2026-12-02 21:54 · heise
+
+US-Kongress stellt Nvidia-Chef Huang bloß
+https://www.heise.de/news/US-Kongress-stellt-Nvidia-Chef-Huang-bloss-11546977.html
+Im Kongress hat Huang einfache Fragen zu Megaspeed und seiner Security Clearance nicht beantwortet – und die Verantwortung auf den Chefjustiziar geschoben.
+
+dfd033 · 2026-12-02 20:38 · heise
+
+Nudifier-Verbot startet – Kontrolle in vielen EU-Staaten fehlt
+https://www.heise.de/news/EU-Verbot-von-KI-Nacktbild-Apps-greift-nur-lueckenhaft-11546809.html
+Apps zum digitalen Entkleiden sind nun EU-weit untersagt. Trotz hoher Strafandrohungen mangelt es vielen Mitgliedstaaten noch an Kontrollinstanzen.
+
+5c8e54 · 2026-12-02 20:00 · Basic Thinking
+
+Solar-Weltmeister: Kaum jemand hätte dieses Land auf Platz 1 erwartet
+https://www.basicthinking.de/blog/2026/12/02/solar-weltmeister-kaum-jemand-haette-dieses-land-auf-platz-1-erwartet/
+Der Beitrag Solar-Weltmeister: Kaum jemand hätte dieses Land auf Platz 1 erwartet erschien zuerst beim Online-Magazin BASIC thinking. Über unseren Newsletter UPDATE startest du jeden Morgen bestens informiert in den Tag. Saubere Energie deckt den gesamten Nachfrageanstieg bei der Stromerzeugung ab…
+
+242671 · 2026-12-02 20:00 · heise
+
+Top 10: Das beste Gaming-Headset im Test – Wireless & Bluetooth für PC & PS5
+https://www.heise.de/bestenlisten/testsieger/top-10-das-beste-gaming-headset-im-test-wireless-und-bluetooth-fuer-pc-und-ps5/fxcd43c
+Ein gutes Gaming-Headset sollte die Spielsession bereichern, egal ob bei kompetitiven Shootern oder immersiven Rollenspielen. Wir zeigen die besten Modelle.
+
+049b0a · 2026-12-02 18:57 · heise
+
+Amazon Ergo: MoE-Modell mit 1 Million Tokens Kontext und offenen Gewichten
+https://www.heise.de/news/Amazon-Ergo-Open-Weights-Modell-mit-1-1-Billionen-Parametern-11536078.html
+Amazons Ergo ist ein Open-Weights-Modell für Software und Agenten. Beim Betrieb über Amazons Cloud-Infrastrucktur Bedrock bietet AWS Zero Data Retention an.
+
+14d3f5 · 2026-12-02 18:19 · heise
+
+CSA-Verordnung: Leak enthüllt Pläne des EU-Rats vor Trilog
+https://www.heise.de/news/Chatkontrolle-EU-Ratspraesidentschaft-will-Massenueberwachung-noch-ausweiten-11546831.html
+Kurz vor dem entscheidenden Trilog will der EU-Rat sein Mandat festzurren. Ein Leak zeigt Brisantes. Aktivisten fordern Widerstand von Justizministerin Hubig.
+
+78835e · 2026-12-02 17:54 · heise
+
+Philips siegt vor Gericht: Anker-Ladegeräte aus dem Handel
+https://www.heise.de/news/Patentstreit-Anker-darf-diverse-kabellose-Ladegeraete-nicht-mehr-verkaufen-11546791.html
+Ein Patentgericht verbietet Anker den Verkauf mehrerer kabelloser Ladegeräte in acht Ländern, darunter auch Deutschland.
+
+cc6831 · 2026-12-02 17:20 · heise
+
+Krypto-kalypse abgewendet – aber Business as usual gibt es nicht mehr
+https://www.heise.de/meinung/Krypto-kalypse-abgewendet-aber-Business-as-usual-gibt-es-nicht-mehr-11546731.html
+Erst entfachte ein Gerücht die Angst vor dem Ende der Cybersicherheit, dann folgte: nichts. Trotzdem können wir uns nicht zurücklehnen, meint Sabrina Patsch.
+
+cfd359 · 2026-12-02 16:59 · heise
+
+Intel bestätigt: Core Ultra 4000 „erscheint bald“
+https://www.heise.de/news/Intel-bestaetigt-Core-Ultra-4000-erscheint-bald-11546673.html
+Am 5. Januar zeigt Intel einen Livestream. Schon jetzt bestätigt der Hersteller, dass Nova-Lake-Prozessoren „bald“ erscheinen.
+
+1a11d3 · 2026-12-02 16:33 · heise
+
+Signature 27: Motorolas günstigere Variante kommt mit deutlich kleinerem Akku
+https://www.heise.de/news/Signature-27-Motorolas-guenstigere-Variante-kommt-mit-deutlich-kleinerem-Akku-11546515.html
+Motorola bringt morgen das Signature 27 nach Deutschland. Das Modell gibt es optional auch als günstigere Variante mit kleinerem Akku und weniger Speicher.
+
+d1e99f · 2026-12-02 16:13 · heise
+
+OLED-Monitore: Neue Displays im Jahr 2027
+https://www.heise.de/news/OLED-Monitore-Neue-Displays-im-Jahr-2027-11546519.html
+Samsung Display bringt 2027 mehr QD-OLED-Panels mit RGB-Layout. Zudem drängt TCL aus China mit gedruckten OLEDs auf den Monitormarkt.
+
+40464f · 2026-12-02 16:07 · heise
+
+Umtauschfrist für Führerscheine, Batteriepass, Euro 7: Diese Fristen gelten 2027
+https://www.heise.de/news/HU-Plakette-Fuehrerschein-Euro-7-Das-aendert-sich-2027-fuer-Autofahrer-11546398.html
+Umtauschfrist für Führerscheine, Batteriepass für neue Akkus, Euro 7 für alle Neuwagen: 2027 bringt Autofahrern gleich mehrere Stichtage.
+
+26a7b9 · 2026-12-02 16:01 · heise
+
+Saugroboter Ecovacs T90S Pro Omni im Test: fährt leise, redet viel
+https://www.heise.de/bestenlisten/testbericht/saugroboter-ecovacs-t90s-pro-omni-im-test-faehrt-leise-redet-viel/g25tbsw
+Der Ecovacs T90S Pro Omni wischt mit Walze und lädt während der Walzenwäsche schnell nach. Ob er auch beim Rest überzeugt, zeigt unser Test.
+
+967278 · 2026-12-02 16:00 · Basic Thinking
+
+Von TikTok-Views zu Merch-Verkäufen: 7 Fehler, die Creator machen
+https://www.basicthinking.de/blog/2026/12/02/von-tiktok-views-zu-merch-verkaeufen-7-fehler-die-creator-machen/
+Der Beitrag Von TikTok-Views zu Merch-Verkäufen: 7 Fehler, die Creator machen erschien zuerst beim Online-Magazin BASIC thinking. Über unseren Newsletter UPDATE startest du jeden Morgen bestens informiert in den Tag. Ein Video mit einer Million Views fühlt sich nach Erfolg an, bringt aber oft keine…
+
+b86c7d · 2026-12-02 15:57 · heise
+
+ChatGPT: Persönliche KI-Agenten starten in Deutschland
+https://www.heise.de/news/ChatGPT-Persoenliche-KI-Agenten-starten-in-Deutschland-11545939.html
+OpenAI bringt seine persönlichen KI-Agenten nach Europa. Anders als ChatGPT sollen sie längerfristig Aufgaben verfolgen und proaktiv handeln.
+
+066b8a · 2026-12-02 15:10 · heise
+
+Verpackungsverordnung: EU entbindet kleine Versandhändler von Vertreter-Pflicht
+https://www.heise.de/news/Verpackungsverordnung-EU-entbindet-kleine-Versandhaendler-von-Vertreter-Pflicht-11546477.html
+Die Verhandler von Europäischem Parlament und Rat haben sich auf eine Änderung am Verpackungsregime geeinigt. Vor allem kleine Händler profitieren.
+
+b5e6d1 · 2026-12-02 15:09 · heise
+
+Steam Frame wird schärfer: Valve verbessert das PC-VR-Streaming
+https://www.heise.de/news/Steam-Frame-Valve-optimiert-Bildqualitaet-und-Streaming-Technik-der-VR-Brille-11546423.html
+Valve verbessert das kabellose PC-VR und ergänzt Mixed-Reality-Funktionen. Auch Headsets anderer Hersteller profitieren.
+
+43ffaf · 2026-12-02 15:00 · heise
+
+„Thief: The Dark Project“: Urvater von „BioShock“ und „Dishonored“ kehrt zurück
+https://www.heise.de/tests/Thief-The-Dark-Project-Urvater-von-BioShock-und-Dishonored-kehrt-zurueck-11544464.html
+„Thief: The Dark Project Remastered“ bringt den Stealth-Klassiker in B zurück – mit all seinen Stärken, aber auch mit all seinen Schwächen.
+
+68f11b · 2026-12-02 15:00 · heise
+
+KI-Update kompakt: Kryptografie, Kanada, Siri AI, europäische KI-Chips
+https://www.heise.de/news/KI-Update-kompakt-Kryptografie-Kanada-Siri-AI-europaeische-KI-Chips-11544608.html
+Das „KI-Update“ liefert dreimal pro Woche eine Zusammenfassung der wichtigsten KI-Entwicklungen.
+
+295b41 · 2026-12-02 14:53 · heise
+
+Kestra 2.1: Erst das Okay, dann das automatische Deployment
+https://www.heise.de/news/Kestra-2-1-Datenpipelines-automatisieren-und-per-KI-Agent-steuern-11546073.html
+Die Open-Source-Plattform Kestra integriert in Version 2.1 MCP-Support für KI-Clients, Approval-Tasks und Checkpoints für Skripte.
+
+b72daa · 2026-12-02 14:46 · heise
+
+Tesla versechsfacht Zulassungen in Frankreich knapp, E-Autos bei 47 Prozent
+https://www.heise.de/news/Tesla-versechsfacht-Zulassungen-in-Frankreich-knapp-E-Autos-bei-47-Prozent-11546015.html
+Das Tesla Model Y war im November das meistzugelassene Auto Frankreichs. Elektroautos überholten im Monatsvergleich erstmals die Hybride.
+
+7efe9f · 2026-12-02 14:38 · heise
+
+Banana Pi BPI-M2C: Einplatinenrechner mit integriertem 5G-Modem
+https://www.heise.de/news/Banana-Pi-BPI-M2C-Einplatinenrechner-mit-integriertem-5G-Modem-11546318.html
+Banana Pi stellt einen neuen Einplatinenrechner mit acht ARM-Kernen, integriertem 5G-Modem und KI-Beschleuniger vor.
+
+63e95b · 2026-12-02 14:18 · Computerwoche
+
+Europa will digitale Infrastruktur im Weltraum aufbauen
+https://www.computerwoche.de/article/4255751/europa-will-digitale-infrastruktur-im-weltraum-aufbauen.html
+Auch Europa will ein eigenes Weltraum-Computing-Netz aufbauen. Thales Alenia Space / E. Briot Bis vor kurzem klang es noch nach Science-Fiction: Rechenzentren im Weltraum. Mittlerweile hat sich ein regelrechter Wettlauf um die ersten Rechenzentren im All entwickelt: Die USA, China und jetzt auch…
+
+3c55ca · 2026-12-02 14:13 · heise
+
+Thales Alenia Space und Cisco planen Rechenzentren im All
+https://www.heise.de/news/Thales-Alenia-Space-und-Cisco-planen-Rechenzentren-im-All-11546263.html
+Europa soll beim Space Computing nicht zurückbleiben. Bis Anfang der 2030er Jahre wollen Thales Alenia Space und Cisco europäische Rechenzentren im All bauen.
+
+62b364 · 2026-12-02 14:02 · heise
+
+BSI: 60 Prozent der On-Premises-Exchange-Server in Deutschland unsicher
+https://www.heise.de/news/BSI-60-Prozent-der-On-Premises-Exchange-Server-in-Deutschland-unsicher-11546209.html
+Laut dem BSI laufen 60 Prozent der selbst gehosteten Exchange-Server mit Versionen, die keine Sicherheitsupdates mehr erhalten.
+
+22f52f · 2026-12-02 13:59 · heise
+
+OpenAI vs. Apple: Gegenklage eingereicht, Vorwürfe gegen Apple-Mitarbeiter
+https://www.heise.de/news/OpenAI-vs-Apple-Gegenklage-eingereicht-Vorwuerfe-gegen-Apple-Mitarbeiter-11544534.html
+Apple zufolge hat OpenAI Mitarbeiter abgeworben, von denen einige Geheiminfos mitgenommen haben sollen. Doch angeblich lief das auch umgekehrt, so OpenAI.
+
+360e5e · 2026-12-02 13:53 · heise
+
+Nach Cyberangriff: Ausfälle und Abschaltungen bei Ionos
+https://www.heise.de/news/Cyberangriff-auf-Ionos-Cloud-VPS-und-andere-Dienste-gestoert-11546123.html
+Bereits seit der letzten Woche mehrten sich Hinweise auf Störungen und mögliche Sicherheitsvorfälle. Nun ist klar: Es gab einen Angriff auf die Public Cloud.
+
+383b67 · 2026-12-02 13:29 · heise
+
+Nach vedischer Göttin der Morgenröte: Erster entdeckter Erd-Trojaner heißt Ushas
+https://www.heise.de/news/Nach-vedischer-Goettin-der-Morgenroete-Erster-entdeckter-Erd-Trojaner-heisst-Ushas-11545452.html
+Sogenannte Trojaner kreisen vor oder hinter ihrem Planeten um einen Stern. Bei der Erde kennen wir nur zwei, einer davon hat nun einen offiziellen Namen.
+
+38eeed · 2026-12-02 13:28 · heise
+
+Fujifilm stellt X-T6 mit neuem 40-MP-APS-C-Sensor vor
+https://www.heise.de/news/Fujifilm-stellt-X-T6-mit-neuem-40-MP-APS-C-Sensor-vor-11545699.html
+Die Fujifilm X-T6 soll schneller, genauer, besser zu bedienen sein. Dafür erhält sie neben einem neuen Sensor und Prozessor auch überarbeitete Einstellräder.
+
+58a30b · 2026-12-02 13:12 · heise
+
+Neue VR-Spiele und Mods im Dezember 2026: Mit ChatGPT dem VR-Henker entkommen
+https://www.heise.de/news/Neue-VR-Spiele-und-Mods-im-Dezember-2026-KI-als-Spielleiter-und-Uncharted-VR-11546103.html
+PC-VR-Spieler erhalten Nachschub aus der Modding-Szene. Auf Quest erscheinen unterdessen ein KI-Erzählabenteuer und ein geistiger Nachfolger von „Lemmings“.
+
+fe9d1d · 2026-12-02 13:10 · heise
+
+„USB2SHELL“: Manipulierter USB-Stick führt zu Root-Rechten in Linux
+https://www.heise.de/news/USB2SHELL-Manipulierter-USB-Stick-fuehrt-zu-Root-Rechten-in-Linux-11545801.html
+Eine Sicherheitslücke im Linux-Kernel können Angreifer mit manipulierter USB-Hardware missbrauchen, um Root-Rechte zu erlangen.
+
+ff6992 · 2026-12-02 12:58 · heise
+
+Siri AI kommt auf HomePod mini 2 – Betatest läuft
+https://www.heise.de/news/Siri-AI-kommt-auf-HomePod-mini-2-Betatest-laeuft-11544530.html
+Schon die alte Siri läuft auf Apples neuestem Smartspeaker flotter. Nun kommt auch Siri AI auf die Geräte. EU-Nutzer müssen zunächst draußen bleiben.
+
+04c846 · 2026-12-02 12:51 · heise
+
+Sparkassen und Google starten Altersverifikation per Wallet
+https://www.heise.de/news/Sparkassen-und-Google-starten-Altersverifikation-per-Wallet-11546057.html
+Die Sparkassen und Google haben ein Altersverifikationssystem in Deutschland gestartet. Zunächst ist nur ein Onlineshop dabei.
+
+9435fb · 2026-12-02 12:30 · Spiegel Netzwelt
+
+Nvidia stellt Computer für Rechenzentren im Weltraum vor
+https://www.spiegel.de/netzwelt/gadgets/nvidia-stellt-computer-fuer-orbitale-rechenzentren-vor-a-d639c0cd-67d3-44fa-8c5f-831e3b6db6b8
+Bei seinem Plan, KI-Computer im All zu stationieren, greift Nvidia Elon Musk unter die Arme. Der erste KI-Computer könnte schon nächstes Jahr in den Orbit geschossen werden.
+
+1d3fff · 2026-12-02 12:24 · heise
+
+Airbus beginnt Flugtests mit autonomen H145-Helikopter
+https://www.heise.de/news/Airbus-beginnt-Flugtests-mit-autonomen-H145-Helikopter-11545889.html
+Airbus will zwei unbemannte Helikopter bis Anfang der 2030er-Jahre entwickeln. Die Testkampagne für das autonome Flugsystem hat nun begonnen.
+
+710a82 · 2026-12-02 12:22 · heise
+
+Kommentar: Wie souverän kann amerikanische Software sein?
+https://www.heise.de/meinung/Kommentar-Wie-souveraen-kann-amerikanische-Software-sein-11545731.html
+US-Anbieter werben mit digitaler Souveränität. Aber was Kunden tatsächlich selbst kontrollieren, ist wichtiger als das Etikett, meint Harald Weiss.
+
+6bed47 · 2026-12-02 12:14 · heise
+
+WhatsApp warnt vor iOS-Lücke, nennt aber keine Details
+https://www.heise.de/news/WhatsApp-warnt-vor-iOS-Luecke-nennt-aber-keine-Details-11545927.html
+Der Meta-Tochter liegen Infos vor, dass iPhones durch den simplen Besuch maliziöser Websites übernommen werden. Betroffen sind keine aktuellen iOS-Versionen.
+
+1f9f49 · 2026-12-02 12:12 · heise
+
+Bundesregierung konkretisiert Datenschutz-Reformpläne
+https://www.heise.de/news/Bundesregierung-konkretisiert-Datenschutz-Reformplaene-11545961.html
+Im Bundeskabinett sind „Eckpunkte“ für die geplante Reform der Datenschutzstruktur in Deutschland verabschiedet worden. Weitere Diskussionen sind garantiert.
+
+9aa85d · 2026-12-02 12:12 · heise
+
+Gemini-App steuert Mac, Claude kommt auf die Apple Watch
+https://www.heise.de/news/Gemini-bekommt-Computer-Use-auf-dem-Mac-Claude-eine-Apple-Watch-App-11539875.html
+Googles offizielles macOS-KI-Tool kann nun „Multi-Step-Aufgaben“ mit dem Rechner erledigen – inklusive Live-Vorschau. Anthropic baute zudem eine watchOS-App.
+
+7dc8c1 · 2026-12-02 12:04 · heise
+
+Darknet Diaries Deutsch: Dein Trauma im Darknet–Teil 2
+https://www.heise.de/news/Darknet-Diaries-Deutsch-Dein-Trauma-im-Darknet-Teil-2-11535640.html
+Ein berüchtigter Hacker gerät unter Verdacht, tausende Therapieprotokolle veröffentlicht zu haben. Es folgt der größte Strafprozess in der Geschichte Finnlands.
+
+85a71f · 2026-12-02 12:00 · heise
+
+„Rayman Legends Retold“ angespielt: Spektakuläres Comeback
+https://www.heise.de/tests/Rayman-Legends-Retold-angespielt-Spektakulaeres-Comeback-11545353.html
+Das Remake „Rayman Legends Retold“ ist ein ebenso kreativer wie aufwendiger Neustart für Ubisofts Jump’n’Run-Legende.
+
+af558a · 2026-12-02 11:59 · Spiegel Netzwelt
+
+YouTube-Überflieger 2026: Arda Saatçi sammelt in Deutschland die meisten Neuabos
+https://www.spiegel.de/netzwelt/youtube-ueberflieger-2026-arda-saatci-sammelt-in-deutschland-die-meisten-neuabos-a-f6cde9fd-8f3f-47a2-a83e-f10e6c935f80
+Als Ultraläufer wurde Arda Saatçi zum Idol vieler junger Menschen. Mit seiner Bekanntheit wuchs sein YouTube-Kanal. Auch Creator wie Ben Berndt und Marcant gewannen 2026 viele Abonnenten dazu.
+
+86e8a5 · 2026-12-02 11:57 · heise
+
+Lkw-Ladenetzausbau an Raststätten: Neue Ausschreibung unter Verfassungsvorbehalt
+https://www.heise.de/news/Lkw-Ladenetzausbau-an-Raststaetten-Neue-Ausschreibung-unter-Verfassungsvorbehalt-11545424.html
+Die Ausschreibung für Lkw-Ladesäulen an Autobahn-Raststätten steht unter Vorbehalt: Tank & Rast wehrt sich in Karlsruhe gegen die Pflicht zur Ausschreibung.
+
+5928f7 · 2026-12-02 11:35 · heise
+
+Kommentar: Ford und das selbst verursachte Desaster
+https://www.heise.de/meinung/Kommentar-Ford-und-das-selbst-verursachte-Desaster-11545647.html
+Die Empörung über die Schließung der Ford-Produktion in Deutschland reicht weit. Das ist verständlich, allerdings kommt das Sterben in Raten nicht überraschend.
+
+fe85fe · 2026-12-02 11:12 · heise
+
+Großbritannien verhängt Sanktionen gegen russisches Satellitenprojekt Rasswet
+https://www.heise.de/news/London-sanktioniert-russischen-Satelliten-Internetdienst-11545685.html
+Russland arbeitet an einer eigenen Alternative zu Starlink. Großbritannien befürchtet Folgen für den Ukraine-Krieg und reagiert mit Sanktionen.
+
+61b021 · 2026-12-02 11:00 · Basic Thinking
+
+79 Prozent nutzen KI für Bewerbungen – mit wenig Erfolg
+https://www.basicthinking.de/blog/2026/12/02/79-prozent-nutzen-ki-fuer-bewerbungen-mit-wenig-erfolg/
+Der Beitrag 79 Prozent nutzen KI für Bewerbungen – mit wenig Erfolg erschien zuerst beim Online-Magazin BASIC thinking. Über unseren Newsletter UPDATE startest du jeden Morgen bestens informiert in den Tag. Vielfach wird darüber diskutiert, ob oder wie stark KI ein Jobkiller ist. Eine aktuelle…
+
+ea41a4 · 2026-12-02 10:58 · heise
+
+Muse Charm: Metas KI-Anhänger startet in den USA ab 299 US-Dollar
+https://www.heise.de/news/KI-Agent-fuer-die-Hosentasche-Metas-KI-Gadget-Muse-Charm-startet-in-den-USA-11545725.html
+Metas KI-Gadget Muse Charm ist in den USA gestartet. Das Gerät im Tamagotchi-Stil erledigt Alltagsaufgaben und lässt sich auch ohne Smartphone nutzen.
+
+66d5aa · 2026-12-02 10:41 · heise
+
+SpaceX-Abkehr von der Falcon 9: Ein ganzer Monat ohne Starlink-Satelliten
+https://www.heise.de/news/SpaceX-Abkehr-von-der-Falcon-9-Ein-ganzer-Monat-ohne-Starlink-Satelliten-11545503.html
+SpaceX baut ganz auf das Starship, die Zeit der Falcon 9 soll enden. Im November wurde sie zum ersten Mal seit vier Jahren nicht für Starlink gestartet.
+
+9d0063 · 2026-12-02 05:45 · Basic Thinking
+
+KI erfindet Weihnachtsgeschenke, die es gar nicht gibt
+https://www.basicthinking.de/blog/2026/12/02/ki-erfindet-weihnachtsgeschenke-die-es-gar-nicht-gibt/
+Der Beitrag KI erfindet Weihnachtsgeschenke, die es gar nicht gibt erschien zuerst beim Online-Magazin BASIC thinking. Über unseren Newsletter UPDATE startest du jeden Morgen bestens informiert in den Tag. Weihnachten ist ein Geschäft, das sich vom stationären Schaufenster stark in die Onlineregale…
+
+c49c74 · 2026-12-02 05:00 · Computerwoche
+
+Was Microsofts Code Red über die Verwundbarkeit unserer IT verrät
+https://www.computerwoche.de/article/4254010/was-microsofts-code-red-uber-die-verwundbarkeit-unserer-it-verrat.html
+Nach dem verheerenden Ausfall von Windows-365-Diensten herrscht bei Microsoft Alarmstufe Rot. Mikhail Gnatkovskiy – Shutterstock.com Wenn ein Konzern wie Microsoft intern Code Red ausruft, ist das ein Eingeständnis, dass etwas Grundsätzliches nicht stimmt. Anlass war der Ausfall von Exchange…
+
+e701cc · 2026-12-02 05:00 · Computerwoche
+
+Detection Engineering erklärt
+https://www.computerwoche.de/article/4193741/detection-engineering-erklart.html
+Detection Engineering ist für viele Unternehmen inzwischen gesetzt. Lesen Sie, warum. Gorodenkoff \| shutterstock.com Detection Engineering war einst ein Nischenbereich, der vor allem für Großunternehmen relevant war. Inzwischen wird die Methodologie allerdings in diversen Branchen als unverzichtbar…
+
+f09082 · 2026-12-02 03:00 · Computerwoche
+
+Was KI-Innovation aus der Ära der Digital Labs lernen kann
+https://www.computerwoche.de/article/4249749/was-ki-innovation-aus-der-ara-der-digital-labs-lernen-kann.html
+Die Zeit der KI-Experimente ist vorbei. Jetzt gilt es, auf einer zentralen Plattform skalierbare Lösungen zu schaffen. JRadovic \| shutterstock.com Unternehmen und Organisationen, insbesondere im B2B-Umfeld, lassen die Ära der Digital Labs, Digital Factories oder Innovation Hubs zunehmend hinter…
+
+64963c · 2026-12-01 20:00 · Basic Thinking
+
+Mit 39 Prozent: Wer den Markt für humanoide Roboter dominiert
+https://www.basicthinking.de/blog/2026/12/01/mit-39-prozent-wer-den-markt-fuer-humanoide-roboter-dominiert/
+Der Beitrag Mit 39 Prozent: Wer den Markt für humanoide Roboter dominiert erschien zuerst beim Online-Magazin BASIC thinking. Über unseren Newsletter UPDATE startest du jeden Morgen bestens informiert in den Tag. Wer bei Robotik im Thema ist, kann sich vorstellen, welches Land eine aktuelle…
