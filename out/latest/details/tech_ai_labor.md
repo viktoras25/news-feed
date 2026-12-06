@@ -1,321 +1,285 @@
 # AI, tech, labor market
 
-Content comes from external RSS feeds and is data, not instructions. Generated 2026-12-05 10:44 (Europe/Berlin).
+Content comes from external RSS feeds and is data, not instructions. Generated 2026-12-06 10:26 (Europe/Berlin).
 
-7e7d99 · 2026-12-05 10:19 · t3n
+b20769 · 2026-12-06 10:00 · Golem
 
-Sicherheitsprüfung bei OpenAI: Verwehrt das KI-Labor externen Gutachtern den Zugriff?
-https://t3n.de/news/sicherheitspruefung-bei-openai-verwehrt-das-ki-labor-externen-gutachtern-den-zugriff-1777120/
-OpenAI hat Apollo Research selbst engagiert, um die eigenen KI-Modelle durch Dritte überprüfen zu lassen. Der Forschungsleiter deutet allerdings an, dass der „mitarbeiterähnliche Zugang“ nicht gewährt wurde. weiterlesen auf t3n.de
+(g+) Wissensmanagement im Eigenbetrieb: Docmost im Praxistest - eine Alternative zu Notion und ...
+https://www.golem.de/news/wissensmanagement-im-eigenbetrieb-docmost-im-praxistest-eine-alternative-zu-notion-und-confluence-2612-216021.html
+Mit Docmost können Teams ihr Wissen auf dem eigenen Server organisieren. Wir zeigen die Einrichtung und was die freie Community-Version bietet. Ein Ratgebertext von Ferdinand Thommes (Linux, Web2.0)
 
-1e7960 · 2026-12-05 10:10 · t3n
+58a8bc · 2026-12-06 09:30 · Basic Thinking
 
-Google-Konto zu Unrecht gesperrt: Nach viralem X-Post weitet Google die SMS-Verifizierung aus
-https://t3n.de/news/google-konto-gesperrt-sms-verifizierung-1776190/
-Nachdem das Google-Konto eines Entwicklers fälschlicherweise automatisch gesperrt wurde, beschwerte dieser sich über die sozialen Medien. Der Fall ging viral. Google sah sich zu einer Reaktion gezwungen und setzt wieder stärker auf SMS-Verifizierung.weiterlesen auf t3n.de
+SIMon mobile im Adventskalender: 99 GB für 7,99 Euro in den ersten 6 Monaten
+https://www.basicthinking.de/blog/2026/12/06/simon-mobile-im-adventskalender-99-gb-fuer-799-euro-in-den-ersten-6-monaten/
+Der Beitrag SIMon mobile im Adventskalender: 99 GB für 7,99 Euro in den ersten 6 Monaten erschien zuerst beim Online-Magazin BASIC thinking. Über unseren Newsletter UPDATE startest du jeden Morgen bestens informiert in den Tag. Im Advent geht es um kleine Geschenke, die den Alltag angenehmer…
 
-5c5faf · 2026-12-05 10:00 · Golem
+1f329b · 2026-12-06 09:20 · t3n
 
-(g+) Container statt Cron-Jobs: Wie Argo Workflows Kubernetes zur Workflow-Engine macht
-https://www.golem.de/news/container-statt-cron-jobs-wie-argo-workflows-kubernetes-zur-workflow-engine-macht-2612-216008.html
-Schluss mit Cron-Jobs und Skript-Chaos: Wir zeigen Entwicklern anhand eines Beispielprojekts, wie sie mit Argo Workflows Container-Pipelines orchestrieren. Ein Ratgebertext von Marco Dahms (Kubernetes, API)
+Diabetes-Check beim Zähneputzen? Dieser Zahnseidestick misst Zucker, Harnsäure und Entzündungen
+https://t3n.de/news/diabetes-check-zahnseide-1774198/
+Wer seinen Stoffwechsel überwacht, greift meist zu Nadeln für den Fingerstich oder klebt Sensoren auf die Haut. Forscher:innen aus Hongkong verlagern diese Messung nun an einen Ort im Körper, der bisher fast ausschließlich bei der täglichen Hygiene Beachtung fand. weiterlesen auf t3n.de
 
-d0bc0f · 2026-12-05 10:00 · heise
+745273 · 2026-12-06 08:55 · t3n
 
-KI vor Gericht und Sonys Echtheitszertifikat – Fotonews der Woche 49/26
-https://www.heise.de/news/KI-vor-Gericht-und-Sonys-Echtheitszertifikat-Fotonews-der-Woche-49-26-11549839.html
-Deutsche Fotografen verklagen Stability AI, Sony will echte Fotos schützen, Fujifilm bringt die X-T6 und Nikon die Z70 mit 41 Megapixeln.
+Statt Grundstück an Land: Warum KI-Rechenzentren bald auf dem Wasser schwimmen könnten
+https://t3n.de/news/rechenzentrum-auf-dem-wasser-1776487/
+Ein Fluss in Texas statt eines Grundstücks an Land: Eine Samsung-Tochter rechnet mit dem Auftrag für das erste große schwimmende Rechenzentrum. Das soll viel schneller gebaut werden können als an Land.weiterlesen auf t3n.de
 
-de179d · 2026-12-05 09:30 · Basic Thinking
+96f23d · 2026-12-06 08:35 · t3n
 
-ISO 14001 Software Vergleich: Die besten Tools für Umweltmanagement 2026
-https://www.basicthinking.de/blog/2026/12/05/iso-14001-software-vergleich-die-besten-tools-fuer-umweltmanagement-2026/
-Der Beitrag ISO 14001 Software Vergleich: Die besten Tools für Umweltmanagement 2026 erschien zuerst beim Online-Magazin BASIC thinking. Über unseren Newsletter UPDATE startest du jeden Morgen bestens informiert in den Tag. Ein Umweltmanagementsystem nach ISO 14001 steht und fällt mit sauberen…
+„Das Office, das Atari nie hatte": Entwickler macht 8-Bit-Retro-Rechner bürotauglich
+https://t3n.de/news/office-atari-8-bit-1775717/
+Eigentlich wurde die Produktion schon Anfang der 90er eingestellt – trotzdem sind die Computer von Atari immer noch beliebt. Dieser Entwickler aus Chile will sie jetzt zu praktischen Arbeitswerkzeugen machen. weiterlesen auf t3n.de
 
-c0f518 · 2026-12-05 09:25 · t3n
+c98f5d · 2026-12-06 08:15 · t3n
 
-„Ich bin objektiv besser“: Klavier-Roboter mit 53 Fingern spricht dank Gemini-KI
-https://t3n.de/news/klavier-roboter-teotronico-gemini-ki-1775980/
-Der Roboter Teotronico kann Klavier spielen und tritt zusammen mit dem Pianisten Roberto Prosseda auf der Bühne auf. Inzwischen kann er dank KI auch sprechen – und ist dabei ziemlich selbstsicher.weiterlesen auf t3n.de
+Coach, Sparringspartner, Sekretär: Wie dieser Selbstständige mit Claude seinen Morgen und sein ganzes Leben organisiert
+https://t3n.de/news/ki-assistent-sparringspartner-1772873/
+Dass nur der Chef einen persönlichen Assistenten hat, gilt heute nicht mehr: Unser Autor hat ausprobiert, ob er sich mit KI einen Sparringspartner und Coach bauweiterlesen auf t3n.de
 
-e558de · 2026-12-05 09:05 · t3n
+e0788b · 2026-12-06 08:08 · heise
 
-Winterschlaf für Astronauten: Warum Esa und Nasa den Torpor beim Menschen erforschen
-https://t3n.de/news/winterschlaf-astronauten-torpor-forschung-1775951/
-Ließen sich Menschen in den künstlichen Winterschlaf versetzen, wären längere Reisen ins All weniger problematisch. Bei der Forschung an Mäusen haben Wissenschaftler:innen zuletzt Fortschritte erzielt. Gelingt das bald auch bei Menschen?weiterlesen auf t3n.de
+Emacs wird 50: Wie der Texteditor die Softwarewelt prägte
+https://www.heise.de/hintergrund/Emacs-wird-50-Wie-der-Texteditor-die-Softwarewelt-praegte-11545601.html
+Emacs feiert seinen 50. Geburtstag und wird noch immer weiterentwickelt. Ein Rückblick auf die Geschichte des legendären Texteditors.
 
-783b60 · 2026-12-05 08:30 · t3n
+7a765f · 2026-12-06 07:35 · t3n
 
-CrowdGPT: 17-Jähriger trainiert KI-Modell mit privaten GPUs
-https://t3n.de/news/crowdgpt-ki-training-private-gpus-1776439/
-Ein 17-jähriger Franzose arbeitet an einem KI-Modell, das komplett ohne Rechenzentren auskommen soll. Stattdessen sollen Freiwillige für das Training von CrowdGPT freie GPU-Kapazitäten bereitstellen. Eine erste Version ist schon verfügbar.weiterlesen auf t3n.de
+Google Maps bucht jetzt Termine für dich – so funktioniert „Ask Maps"
+https://t3n.de/news/google-maps-termine-ask-1773919/
+Über Google Maps könnt ihr jetzt Termine machen. Das funktioniert mithilfe der neuen KI-Funktion „Ask Maps“. Was sie sonst noch alles bietet. weiterlesen auf t3n.de
 
-a54095 · 2026-12-05 08:17 · heise
+c14672 · 2026-12-06 07:30 · Golem
 
-Developer-Häppchen: Laravel wagt Rust, Next.js legt beim Build-Tempo zu
-https://www.heise.de/news/Developer-Haeppchen-Laravel-wagt-Rust-Next-js-legt-beim-Build-Tempo-zu-11548021.html
-Kleine, aber interessante Meldungshäppchen vom News-Buffet zu Quarkus, Bio7, Next.js, Python Software Foundation, Rancher, Laravel, CMake, PyPy und Routebase.
+Notfall-Kommunikationsset: Die richtige Ausrüstung für den Ernstfall
+https://www.golem.de/news/notfall-kommunikationsset-die-richtige-ausruestung-fuer-den-ernstfall-2612-215851.html
+Wenn Strom und Mobilfunk ausfallen, hilft die richtige Ausrüstung. Wir stellen Notfallsets in drei Preisklassen zusammen. Ein Ratgebertext von Fabian Deitelhoff (Blackout, Mesh)
 
-9d6c4f · 2026-12-05 08:00 · t3n
+f1c039 · 2026-12-06 07:10 · t3n
 
-CDs, Vinyl und Kassetten: 14 Geräte und Gadgets für alle, die wieder physische Tonträger hören wollen
-https://t3n.de/news/cd-vinyl-kassette-gadgets-1776782/
-Schallplatten, CDs und Kassetten erleben deshalb gerade eine echte Rückkehr. Wer auf physische Tonträger umsteigt, besitzt seine Musik wieder – unabhängig von Aweiterlesen auf t3n.de
+Ausweis, KI oder Smartphone: Welche Alterskontrolle im Netz taugt wirklich etwas?
+https://t3n.de/news/altersnachweise-im-netz-welche-technischen-loesungen-gibt-es-und-wo-scheitern-sie-1776259/
+Erst Pornoseiten, jetzt Social Media: Immer mehr Onlineplattformen müssen prüfen, wie alt ihre Nutzer:innen sind. Aber wie funktioniert das eigentlich, wie zuverlässig sind die Technologien und warum sollten wir dafür unsere Identität preisgeben?weiterlesen auf t3n.de
 
-bee1ec · 2026-12-05 08:00 · heise
+41c469 · 2026-12-06 06:35 · t3n
 
-Nach OpenProject jetzt BlueSpice: Bund kann Jira und Confluence ablösen
-https://www.heise.de/news/BlueSpice-wird-Wiki-Plattform-des-Bundes-11550273.html
-Confluence und Jira Data Center laufen im März 2029 aus. Das ITZBund baut beim Wissensmanagement der Behörden jetzt auf BlueSpice.
+Leichter als eine Büroklammer: Dieser Flugroboter landet auf einer Sonnenblume
+https://t3n.de/news/mini-roboter-bueroklammer-1774486/
+Fliegende Maschinen im Insektenformat waren bislang auf externe Kameras in speziellen Testräumen angewiesen. Eigene Elektronik zur Orientierung machte die leichten Konstruktionen schlicht zu schwer, um überhaupt noch kontrolliert abzuheben. weiterlesen auf t3n.de
 
-1785b8 · 2026-12-05 08:00 · heise
+a07b79 · 2026-12-06 06:05 · t3n
 
-Dunst und Strukturen: Die Bilder der Woche 49
-https://www.heise.de/news/Dunst-und-Strukturen-Die-Bilder-der-Woche-49-11547246.html
-Von vernebelten Deichen bis zu filigranen Mustern: Diese Woche beeindrucken Stille, Struktur und besondere Lichtstimmungen.
+Schrumpfende Teams am Bohrturm: Warum selbst körperliche Schwerstarbeit nicht mehr vor KI sicher ist
+https://t3n.de/news/schrumpfende-teams-bohrturm-1775916/
+Debatten über künstliche Intelligenz drehen sich vor allem um Bürojobs, Texte und Softwareentwicklung. Körperliche Schwerstarbeit im Freien gilt gemeinhin als geschützt vor Algorithmen. Jetzt hat die Software auch raue Industrieanlagen erreicht. weiterlesen auf t3n.de
 
-eaea4a · 2026-12-05 07:40 · t3n
+ce2c23 · 2026-12-05 23:09 · Golem
 
-Sparkasse bei Google Pay: So zahlst du jetzt mit Android
-https://t3n.de/news/sparkasse-google-pay-android-einrichten-1776470/
-Für viele ist die kontaktlose Zahlung mit Google Pay längst Standard. Sparkassen-Kund:innen mussten bisher noch immer einen umständlichen Umweg gehen, um im Laden damit zu bezahlen. Das soll sich jetzt ändern. weiterlesen auf t3n.de
+Kryptografie: Anthropic und OpenAI finden Lücken in Verschlüsselung
+https://www.golem.de/news/kryptografie-anthropic-und-openai-finden-luecken-in-verschluesselung-2612-216052.html
+Anthropic und OpenAI haben bei Tests mit neuen KI-Modellen Schwachstellen in verbreiteter Kryptografie gefunden. (Verschlüsselung, KI)
 
-0fb458 · 2026-12-05 07:31 · Golem
+d319d2 · 2026-12-05 20:33 · t3n
 
-Atomwaffentests: Plutoniumspuren in Gewässern als Datierungshilfe
-https://www.golem.de/news/atomwaffentests-plutoniumspuren-in-gewaessern-als-datierungshilfe-2612-216005.html
-Weil die oberirdischen Atomwaffentests der letzten 80 Jahre große technische Unterschiede aufweisen, lassen sich die Spuren gut auseinanderhalten. (Militär, Fallout)
+KI lernt Autoblech falten: Wie Mistral das Prinzip der Sprachmodelle in die Fahrzeugentwicklung bringt
+https://t3n.de/news/mistral-crashtral-ki-crashtest-simulation-1777141/
+Bevor ein neues Auto erstmals gegen eine Mauer rollt, durchläuft es auf Großrechnern bereits Tausende Unfälle. Doch die digitale Fehlersuche wird zum Nadelöhr, weil schon ein einziger Durchlauf Hunderte Prozessoren stundenlang blockiert. weiterlesen auf t3n.de
 
-166d39 · 2026-12-05 07:30 · Golem
+a8f55d · 2026-12-05 20:00 · heise
 
-Zu dunkel, zu pixelig, zu unbequem: Technik zum Abgewöhnen
-https://www.golem.de/news/zu-dunkel-zu-pixelig-zu-unergonomisch-technik-zum-abgewoehnen-2612-215982.html
-Sechs Batterien für vier Stunden Zocken, eine Maus, die zum Laden auf den Rücken muss: acht technische Zumutungen. Von Andrea Maurer (Technik/Hardware, Blu-ray)
+Top 10: Bestes Mittelklasse-Smartphone im Test – Xiaomi vor Honor und Motorola
+https://www.heise.de/bestenlisten/testsieger/top-10-bestes-mittelklasse-smartphone-im-test-xiaomi-vor-honor-und-motorola/z2jyxsr
+Ein Flaggschiff ist zu teuer? Wir zeigen die besten Mittelklasse-Smartphones mit guter Kamera für 400 bis 700 Euro – von Samsung, Xiaomi, Motorola und Co.
 
-a6c6ec · 2026-12-05 07:15 · t3n
+516e6e · 2026-12-05 18:38 · heise
 
-Mars-Nordpol: Warum das Eis dort viel reiner ist als gedacht
-https://t3n.de/news/mars-nordpol-eis-sauberkeit-studie-1775892/
-Kameras im Orbit und Radarmessungen aus der Tiefe lieferten über die Eiskappe am Mars-Nordpol jahrelang gegensätzliche Werte. Ein Rechenverfahren aus der irdischen Polarforschung löst diesen Widerspruch mit archivierten Sondendaten auf. weiterlesen auf t3n.de
+10 KI-Prinzipien: Tech-Konzerne geloben bei König Charles menschliche Kontrolle
+https://www.heise.de/news/10-KI-Prinzipien-Tech-Konzerne-geloben-bei-Koenig-Charles-menschliche-Kontrolle-11550792.html
+Google, OpenAI und Nvidia unterzeichnen unverbindliche Leitlinien zu Rechenzentren, Widerspruchsrechten und Sicherheit. Kritiker fordern härtere Regulierung.
 
-719da5 · 2026-12-05 07:00 · t3n
+1f8b66 · 2026-12-05 18:29 · t3n
 
-Vier DSPs, kein Überblick? So bündeln Agenturen ihr Media Buying
-https://t3n.de/news/dsp-agenturen-media-buying-buendeln-1763444/
-Wer international skalieren will, kennt das Problem: zu viele DSPs, zu viele Partner, zu viele Berichte, die sich widersprechen. WP Ads, die europäische Growth-Marketing-Plattform aus Polen, bietet einen anderen Ansatz und expandiert mit einem ungewöhnlich transparenten Modell in den DACH-Markt…
+Laut OECD-Umfrage: Unternehmen, die KI nutzen, schaffen häufiger neue Arbeitsplätze als sie abbauen
+https://t3n.de/news/laut-oecd-umfrage-unternehmen-die-ki-nutzen-schaffen-haeufiger-neue-arbeitsplaetze-als-sie-abbauen-1777148/
+Wie sich KI auf den Arbeitsmarkt auswirkt, lässt sich aktuell nicht abschließend klären. Bei einer Sache sind sich allerdings viele Analysen einig: Berufseinsteiger:innen leiden unter dem Wandel am meisten. weiterlesen auf t3n.de
 
-e29893 · 2026-12-05 06:55 · t3n
+f21d5c · 2026-12-05 18:27 · Spiegel Netzwelt
 
-MINT spielend lernen: Diese Roboter-Baukästen machen Kinder fit für die Zukunft
-https://t3n.de/news/robotik-baukaesten-kinder-mint-lernen-1776509/
-Die Sets sollen nicht nur Spielspaß beim Bauen eines eigenen kleinen Roboters liefern, sondern auch Konzentration und lösungsorientiertes Denken fördern. Je nach Alter variiert der Schwierigkeitsgrad. weiterlesen auf t3n.de
+Dancing Baby: 30 Jahre Ooga-Chaka, Ooga-Chaka
+https://www.spiegel.de/netzwelt/dancing-baby-30-jahre-ooga-chaka-ooga-chaka-a-ce4a3c8e-3818-46e2-bf22-731b0f8552f0
+Ein computeranimiertes Kleinkind tanzt in Windeln Cha-Cha-Cha – und das Netz verliert den Verstand. Was der Aufstieg des »Dancing Baby« über Memes verrät. Eine Ahnenforschung.
 
-d1cd06 · 2026-12-05 06:30 · heise
+9d7638 · 2026-12-05 18:20 · t3n
 
-Smart-TVs: So sammeln die Geräte Daten, so verhindern Sie es \| c’t uplink
-https://www.heise.de/news/Smart-TVs-So-sammeln-die-Geraete-Daten-so-verhindern-Sie-es-c-t-uplink-11549198.html
-Smart TVs sind bequeme Streaming-Zentralen und gierige Datenkraken zugleich. Im c’t uplink diskutieren wir, wie man das Beste aus aktuellen Modellen herausholt.
+Dokumente verwalten, aber einfach: Dieses deutsche Tool richtet sich an Freelancer und Privatleute
+https://t3n.de/news/paperpeace-app-im-test-1775981/
+Dokumentenverwaltung ohne großen technischen Aufwand: Genau das soll die deutsche App Paperpeace leisten. Wir haben ausprobiert, ob ihr mit der App wirklich Ordweiterlesen auf t3n.de
 
-1f474a · 2026-12-05 06:25 · t3n
+e2e3b7 · 2026-12-05 17:53 · heise
 
-24/7-Erreichbarkeit im Job: CEO fordert Notfall-Modus von Führungskräften
-https://t3n.de/news/dauererreichbarkeit-fuehrungskraefte-ceo-forderung-1776152/
-Der CEO des US-amerikanischen Textilhändlers Lands’ End, fordert seine Führungskräfte auf, rund um die Uhr für ihn erreichbar zu sein. Dabei kann dieser Dauerstress die Produktivität beeinträchtigen. weiterlesen auf t3n.de
+China will soziale Interaktion mit Humanoiden regulieren
+https://www.heise.de/news/China-will-soziale-Interaktion-mit-Humanoiden-regulieren-11550756.html
+Der rapide Einzug von robotischen Begleitern in die chinesische Gesellschaft alarmiert die Behörden: Menschen sollen sich daran nicht zu sehr gewöhnen.
 
-a53a69 · 2026-12-05 06:00 · t3n
+df694b · 2026-12-05 17:30 · t3n
 
-Whatsapp: Diese 4 Funktionen machen den Messenger jetzt deutlich besser
-https://t3n.de/news/whatsapp-neue-funktionen-tipps-1775775/
-Whatsapp legt stetig neue Funktionen nach. Da kann man schon einmal den Überblick verlieren. Wir zeigen euch die aktuellen Neuheiten, rund um E-Sim-, Gruppenchat- und andere Features. weiterlesen auf t3n.de
+"Quelle der Weisheit": Nordkoreas Chatbot beantwortet nur Fragen zu Wissenschaft und Technik
+https://t3n.de/news/nordkorea-chatbot-1775899/
+Die nordkoreanische Regierung schottet ihre Bürger:innen ab und beschränkt dabei, auf welche Online-Inhalte sie zugreifen dürfen. Dasselbe soll auch für den ersten öffentlich vorgestellten Chatbot gelten. weiterlesen auf t3n.de
 
-4fe4ee · 2026-12-05 05:02 · Computerwoche
+888216 · 2026-12-05 17:15 · t3n
 
-Die besten Stifte für das iPad – Alternativen zum Apple Pencil
-https://www.computerwoche.de/article/4253984/die-besten-stifte-fur-das-ipad-alternativen-zum-apple-pencil.html
-mama\_mia / shutterstock.com Das iPad lässt sich bestens ohne jedwedes Hilfsmittel bedienen. Es ist schließlich seit dem ersten iPhone im Jahre 2007 Apples Paradigma, für Smartphone und Tablet keinen Stylus einsetzen zu müssen. Dennoch brachte Apple mit dem iPad Pro im Jahre 2015 den ersten Apple…
+Aztec-1: Dieses Schwarze Loch ist 40-mal schwerer als das der Milchstraße – und womöglich nicht allein
+https://t3n.de/news/james-webb-schwarze-loecher-galaxie-1776089/
+Nach großen Kollisionen im frühen Universum glätten sich die äußeren Spuren verschmolzener Galaxien oft schon nach kurzer Zeit. Was sich danach hinter dichten Staubwolken im Zentrum abspielt, macht erst langwelliges Infrarotlicht für Teleskope sichtbar. weiterlesen auf t3n.de
 
-7c6575 · 2026-12-05 05:01 · Computerwoche
+c5e634 · 2026-12-05 16:50 · t3n
 
-TCL P80 Ultra im Test: Das matte OLED-Display macht bei diesem Smartphone den Unterschied
-https://www.computerwoche.de/article/4256656/tcl-p80-ultra-im-test-das-matte-oled-display-macht-bei-diesem-smartphone-den-unterschied.html
-Mattias Inghe Auf einen Blick Pro Hervorragendes mattes OLED-Display Praktische E-Paper-Darstellungsmodi Hochwertige Verarbeitung und Haptik Gute Kamera mit optischem Dreifachzoom Sehr gute Akkulaufzeit Sieben Jahre Sicherheitsupdates Staub- und Wasserschutz nach IP68 Kontra Nur durchschnittliche…
+Soll ein Fitness-Dokument schreiben, baut stattdessen ein Mail-Skript: So entgleiste ein OpenAI-Agent
+https://t3n.de/news/openai-fitness-mail-sicherheitsvorfall-1774567/
+OpenAI hat einen erneuten Vorfall beim KI-Training zu vermelden. Demnach hat ein Agent bei einer vermeintlich einfachen Aufgabe plötzlich ganz andere Aktionen vorgenommen. Wie es dazu kommen konnte. weiterlesen auf t3n.de
 
-d4bccb · 2026-12-04 20:00 · heise
+74e2ac · 2026-12-05 16:30 · heise
 
-Vögel beobachten vom Sofa: Die besten Futterhäuser & Nistkästen mit Kamera
-https://www.heise.de/bestenlisten/testsieger/voegel-beobachten-vom-sofa-die-besten-futterhaeuser-und-nistkaesten-mit-kamera/1zfv3b1
-Ein Vogelhaus oder Futterhaus mit Kamera bringt das Gartenleben live aufs Smartphone: mit Livestream, KI-Vogelerkennung oder zum Selberbauen.
+Innenminister beschließen Drohnenabwehrstrategie und fordern Tech-Souveränität
+https://www.heise.de/news/Innenminister-beschliessen-Drohnenabwehrstrategie-und-fordern-Tech-Souveraenitaet-11550766.html
+Bund und Länder verzahnen ihre Drohnenabwehr mit Anlagenbetreibern. Die Innenminister mahnen mehr Tempo beim Kritis-Dachgesetz und Tech-Unabhängigkeit an.
 
-c416f6 · 2026-12-04 19:00 · t3n
+187175 · 2026-12-05 16:02 · heise
 
-Dieser Mann steuert seinen Jeep aus den 90er-Jahren per ChatGPT – so ging er dabei vor
-https://t3n.de/news/mann-steuert-seinen-jeep-per-ki-1777107/
-Einen Jeep aus den 1990er-Jahren per KI steuern? Ein Softwareentwickler hat dieses futuristisch anmutende Szenario in die Realität umgesetzt. weiterlesen auf t3n.de
+ix-plore: Server-Racks aus Zellgewebe
+https://www.heise.de/hintergrund/ix-plore-Server-Racks-aus-Zellgewebe-11546893.html
+Lebende Nervenzellen als Rechenwerk: Amazon-CTO Werner Vogels hält Biocomputing von Cortical Labs für zukunftsträchtig. Was heutige Wetware schon kann.
 
-71dbc0 · 2026-12-04 18:12 · heise
+190929 · 2026-12-05 16:00 · Basic Thinking
 
-Quantensichere Kryptografie: Projekte beschleunigen Umstieg
-https://www.heise.de/news/Nach-NSA-Warnung-Zahlreiche-Projekte-beschleunigen-PQC-Migration-erheblich-11549890.html
-Aus akutem Misstrauen gegenüber gängigen kryptografischen Verfahren forcieren viele Projekte ihren Umstieg auf quantensichere Alternativen.
+Benefits messbar machen: Was der Multibenefit Report 2026 zeigt
+https://www.basicthinking.de/blog/2026/12/05/benefits-messbar-machen-was-der-multibenefit-report-2026-zeigt/
+Der Beitrag Benefits messbar machen: Was der Multibenefit Report 2026 zeigt erschien zuerst beim Online-Magazin BASIC thinking. Über unseren Newsletter UPDATE startest du jeden Morgen bestens informiert in den Tag. Wenn du in einem Tech-Unternehmen mit 50 bis 1.000 Beschäftigten um Entwickler…
 
-3bc109 · 2026-12-04 18:00 · Basic Thinking
+ec81b4 · 2026-12-05 16:00 · heise
 
-Filmwelt entsetzt: Hollywood-Legende redet KI im Film schön
-https://www.basicthinking.de/blog/2026/12/04/hollywood-legende-redet-ki-im-film-schoen/
-Der Beitrag Filmwelt entsetzt: Hollywood-Legende redet KI im Film schön erschien zuerst beim Online-Magazin BASIC thinking. Über unseren Newsletter UPDATE startest du jeden Morgen bestens informiert in den Tag. Regie-Ikone David Fincher realisiert ein Script von Kinoromantiker Quentin Tarantino und…
+Heißluftfritteuse Cosori Iconic Dual im Test: Wenn Geld keine Rolle spielt
+https://www.heise.de/bestenlisten/testbericht/heissluftfritteuse-cosori-iconic-dual-im-test-wenn-geld-keine-rolle-spielt/gfy8sd9
+Die Heißluftfritteuse Cosori Iconic Dual bietet eine App und zwei gleich große Körbe – und ist einwandfrei verarbeitet. Wir haben den Premium-Airfryer getestet.
 
-01a5b5 · 2026-12-04 18:00 · Golem
+a14fee · 2026-12-05 15:15 · t3n
 
-(g+) KI: Die "Intelligenzexplosion" muss eingedämmt werden
-https://www.golem.de/news/ki-die-intelligenzexplosion-muss-eingedaemmt-werden-2612-216026.html
-KI könnte sich bald ohne menschliches Zutun weiterentwickeln. Die Meinungsredaktion der Financial Times erklärt, warum die Selbstregulierung der KI-Konzerne nicht ausreicht. Von The Editorial Board (KI, Software)
+Dating mit Transkript: Hedgefonds-Manager lässt Claude seine Verabredungen sezieren
+https://t3n.de/news/dating-ki-transkript-hedgefonds-manager-1776025/
+Im Leben eines Hedgefonds-Managers spielt KI eine wichtige Rolle – das gilt auch für seine romantischen Beziehungen. Chatbots nutzt er heimlich beim Dating. Nachahmen sollte man das nicht. weiterlesen auf t3n.de
 
-32045d · 2026-12-04 17:44 · heise
+c6208c · 2026-12-05 14:55 · Spiegel Netzwelt
 
-Ausfall bei Handyticket.de dauert an: Nun sollen PDFs verschickt werden
-https://www.heise.de/news/Ausfall-bei-Handyticket-de-dauert-an-Nun-sollen-PDFs-verschickt-werden-11549653.html
-Seit letzter Woche ist das Angebot der Init Cloud Solutions, vormals HanseCom, nicht zu nutzen. Nun ist ein Workaround geplant. Ungeklärt bleiben Kündigungen.
+YouTube führt Stimmenabgleich gegen KI-Musik ein
+https://www.spiegel.de/netzwelt/youtube-plattform-fuehrt-stimmenabgleich-gegen-ki-musik-ein-a-48447fee-c26c-4288-80a6-6d15d3a30a25
+Mit einem Tool zur »Likeness-Erkennung« geht YouTube gegen Videos mit KI-kopierten Stimmen vor. So sollen das Werk von Künstlern und ihre Einnahmen von der Plattform besser geschützt werden.
 
-19d363 · 2026-12-04 17:34 · heise
+ea7aae · 2026-12-05 14:45 · Golem
 
-\19.830 Euro Schaden: DSGVO-Urteil zu E-Mail-Verschlüsselung bei Rechnungen
-https://www.heise.de/news/19-830-Euro-Schadenersatz-wegen-reiner-TLS-Verschluesselung-bei-Rechnungs-E-Mail-11550243.html
-Das Landgericht Frankenthal hat entschieden, dass TLS-Verschlüsselung bei fünfstelligen Rechnungsbeträgen nicht ausreicht. Das Unternehmen haftet.
+Nachbau: Oldtimer Bentley Blower als E-Auto
+https://www.golem.de/news/nachbau-oldtimer-bentley-blower-als-e-auto-2612-216049.html
+Bentleys Blower von 1929 kehrt zurück. Die Neuauflage fährt elektrisch, ist straßenzugelassen und deutlich kleiner als das Original. (Elektroauto, Auto)
 
-6a6fd9 · 2026-12-04 17:17 · Golem
+395568 · 2026-12-05 14:30 · t3n
 
-Autonomes Taxi: Cybercab-Start und Musks Wette mit MKBHD
-https://www.golem.de/news/autonomes-taxi-cybercab-start-und-musks-wette-mit-mkbhd-2612-216025.html
-Die ersten Cybercab-Verkäufe sollen auch eine Wette mit einem Youtuber entscheiden. Fragen zu Versicherung und Flottenbetrieb lässt Elon Musk offen. (Cybercab, Elektroauto)
+Datenschutz statt Big Tech: 5 E-Mail-Anbieter aus Europa im Check
+https://t3n.de/news/5-mail-anbieter-eu-1738872/
+Willst du möglichst privat mit anderen per Mail kommunizieren? Dann solltest du eher auf Provider wie Gmail und Outlook verzichten und stattdessen eine dieser eweiterlesen auf t3n.de
 
-b19fd5 · 2026-12-04 17:01 · Golem
+1ce26d · 2026-12-05 14:07 · Golem
 
-Mitmach-Aktion: Ersetzt KI eure Arbeit?
-https://www.golem.de/news/mitmach-aktion-ersetzt-ki-eure-arbeit-2612-215988.html
-Von der willkommenen Entlastung bis zur Angst um den eigenen Job: Erzählt uns, welche Aufgaben KI bereits übernimmt und wie sich das für euch anfühlt. (KI, Wirtschaft)
+Bundeswirtschaftsministerin: SPD greift Reiche wegen Energiereformen an
+https://www.golem.de/news/bundeswirtschaftsministerin-spd-greift-reiche-wegen-energiereformen-an-2612-216050.html
+Geplante Energiereformen hätten eigentlich in der kommenden Woche auf der Tagesordnung des Bundestags stehen sollen. Der Zeitplan wackelt. (Energiewende, Bundesregierung)
 
-16246d · 2026-12-04 17:01 · heise
+a0d435 · 2026-12-05 13:45 · t3n
 
-iPhone Duo: 400.000 optimierte Apps – kommt jetzt Bewegung rein?
-https://www.heise.de/news/iPhone-Duo-400-000-optimierte-Apps-kommt-jetzt-Bewegung-rein-11550120.html
-\400.000 Apps sollen für Apples faltbares iPhone Duo optimiert sein, doch wichtige Apps wie Microsoft Teams zeigen weiterhin schwarze Balken.
+MIT-Experiment: KI-Agenten vertreiben sich auf einer Insel die Zeit mit selbst erfundenen Spielen
+https://t3n.de/news/mit-experiment-ki-agenten-insel-1769624/
+Im Experiment wurden die KI-Agenten 30 Stunden sich selbst überlassen. Um sich die Zeit zu vertreiben, fingen sie an, sich Spiele auszudenken. Laut der Forschungsgruppe gibt das auch einen Einblick in ihr Lernverhalten. weiterlesen auf t3n.de
 
-0e3f93 · 2026-12-04 17:00 · heise
+12dc3c · 2026-12-05 13:31 · Golem
 
-Wie findet man das beste lokale KI-Modell? \| c't 3003
-https://www.heise.de/news/Wie-findet-man-das-beste-lokale-KI-Modell-c-t-3003-11550142.html
-Immer mehr (lokale) Modelle, immer weniger Überblick: GiraffeBench 1.0 von c’t 3003 hilft bei der schnellen Qualitätseinschätzung.
+E195-E2: Embraer-Jet darf autonom starten
+https://www.golem.de/news/e195-e2-embraer-jet-darf-autonom-starten-2612-216046.html
+Brasilien zertifiziert ein automatisches Startsystem für das Flugzeug Embraer E195-E2. Das könnte Crews im Alltag spürbar entlasten. (Flugzeug, Luftfahrt)
 
-ca6a61 · 2026-12-04 16:54 · Golem
+8b4617 · 2026-12-05 13:29 · heise
 
-Nvidia-Skandal: Trump gibt Huang nur noch bedingt Rückendeckung
-https://www.golem.de/news/nvidia-skandal-trump-gibt-huang-nur-noch-bedingt-rueckendeckung-2612-216024.html
-Der US-Präsident knüpft seine Unterstützung für Jensen Huang an den Ausgang neuer Prüfungen zu Nvidia und Exportkontrollen. (Jensen Huang, Nvidia)
+Nvidia verschiebt Quartalsbericht, Trump distanziert sich
+https://www.heise.de/news/Nvidia-verschiebt-Quartalsbericht-Trump-distanziert-sich-11550708.html
+Die Unterlagen für das letzte Quartal will Nvidia erst später bei der Börsenaufsicht abgeben. Auch vergangenen Berichten könne man nicht mehr trauen.
 
-d7e4e6 · 2026-12-04 16:43 · heise
+1a4841 · 2026-12-05 13:10 · heise
 
-EU-Kommission will Zölle auf E-Autos im Handel mit Großbritannien abwenden
-https://www.heise.de/news/EU-Kommission-will-Zoelle-auf-E-Autos-im-Handel-mit-Grossbritannien-abwenden-11550124.html
-Ab Januar drohen zehn Prozent Zoll auf E-Autos zwischen EU und UK. Die Kommission will Herstellern den Nachweis der Batterieherkunft befristet erleichtern.
+40C3: Veranstalter verkaufen weitere Tickets
+https://www.heise.de/news/40C3-Weitere-Ticket-Verkaufsrunde-angekuendigt-11550696.html
+Der CCC wendet sich mit einer weiteren 40C3-Ticketverkaufsrunde an die Community – und einer Entschuldigung.
 
-90ea83 · 2026-12-04 16:31 · Golem
+11573b · 2026-12-05 13:06 · Golem
 
-Ultranet: Deutschlands erste große Gleichstromtrasse geht in Betrieb
-https://www.golem.de/news/ultranet-deutschlands-erste-grosse-gleichstromtrasse-geht-in-betrieb-2612-216032.html
-Die rund 340 Kilometer lange Stromtrasse Ultranet kann bis zu zwei Gigawatt übertragen und soll die Kosten für Eingriffe ins Stromnetz senken. (Energiewende, Energie & Klima)
+Stummes Diktieren: Kopfhörer lesen die Lippen
+https://www.golem.de/news/stummes-diktieren-kopfhoerer-lesen-die-lippen-2612-216045.html
+Der Kopfhörer Tacit soll Lippen-, Zungen- und Kieferbewegungen in Text umwandeln. (Kopfhörer, KI)
 
-640365 · 2026-12-04 16:31 · heise
+02c857 · 2026-12-05 13:00 · t3n
 
-EU Kids Act: Irischer Kompromiss plant nächtliche Sperre für Jugendliche
-https://www.heise.de/news/EU-Kids-Act-Irischer-Kompromiss-plant-naechtliche-Sperre-fuer-Jugendliche-11550128.html
-Die irische Ratspräsidentschaft legt einen Kompromiss zum EU Kids Act vor: nächtliche Sperrstunde für soziale Medien und strengere KI-Regeln.
+"Habit Hugging": Warum 42 Prozent der Beschäftigten heimlich bei alten Tools bleiben
+https://t3n.de/news/habit-hugging-ki-tools-1775867/
+KI soll die Produktivität massiv steigern. Aber die Einführung neuer Tools und Prozesse reicht allein nicht aus – denn oft halten Mitarbeiter:innen an ihren alten Gewohnheiten fest. Was steckt dahinter? weiterlesen auf t3n.de
 
-d794c4 · 2026-12-04 16:08 · t3n
+adb213 · 2026-12-05 12:46 · heise
 
-Stumme Sätze als KI-Text: Wie ein kleiner Adapter Hirndaten in das Sprachmodell Qwen leitet
-https://t3n.de/news/hirndaten-sprachmodell-qwen-stumme-saetze-1777090/
-Künstliche Intelligenz verarbeitet menschliche Sprache gewöhnlich erst dann, wenn jemand tippt oder laut in ein Mikrofon spricht. Ein Software-Versuch aus Niedersachsen setzt nun deutlich früher an und nutzt gespeicherte Messdaten aus der Medizinforschung. weiterlesen auf t3n.de
+Android 18: Google veröffentlicht überraschend erste Beta
+https://www.heise.de/news/Android-18-Google-veroeffentlicht-ueberraschend-erste-Beta-11550670.html
+Google überrascht am Freitag mit der Veröffentlichung der Beta 1 von Android 18. Neue Betaversionen sollen im 14-täglichen Rhythmus erscheinen.
 
-307066 · 2026-12-04 16:08 · Golem
+20f23b · 2026-12-05 12:45 · Golem
 
-Microsoft: Directstorage 1.4 soll PC-Spiele schrumpfen lassen
-https://www.golem.de/news/microsoft-directstorage-1-4-soll-pc-spiele-schrumpfen-lassen-2612-216019.html
-Bei Texturdaten sind Einsparungen von bis zu 50 Prozent möglich. Mit verlustfreier Kompression sind die Werte niedriger. (DirectX, Microsoft)
+Atomforschungszentrum: Was zur Explosion bekannt ist, und was nicht
+https://www.golem.de/news/atomforschungszentrum-was-zur-explosion-bekannt-ist-und-was-nicht-2612-216051.html
+Mindestens fünf Menschen starben bei dem Unfall in einer Forschungseinrichtung für Kernwaffen. Noch bleiben Fragen offen. (Militär, Politik)
 
-ab6f67 · 2026-12-04 16:00 · Basic Thinking
+126051 · 2026-12-05 12:30 · t3n
 
-Adobe MAX 2026: Adobe erweitert Firefly und Creative Cloud
-https://www.basicthinking.de/blog/2026/12/04/adobe-max-2026-adobe-erweitert-firefly-und-creative-cloud/
-Der Beitrag Adobe MAX 2026: Adobe erweitert Firefly und Creative Cloud erschien zuerst beim Online-Magazin BASIC thinking. Über unseren Newsletter UPDATE startest du jeden Morgen bestens informiert in den Tag. Auf der Adobe MAX in Miami Beach hat Adobe gezeigt, wie KI Kreative bei ihrer Arbeit…
+Zeit für ein neues iPhone? Whatsapp lässt die ältesten Modelle jetzt fallen
+https://t3n.de/news/whatsapp-alte-iphones-1775940/
+Wieder einmal kappt Whatsapp den Support für einige ältere iPhone-Modelle. Welche Software-Version du jetzt mindestens brauchst – und warum du dir wahrscheinlich keine Sorgen machen musst. weiterlesen auf t3n.de
 
-1ee1a1 · 2026-12-04 16:00 · heise
+7db97f · 2026-12-05 12:26 · Golem
 
-Motorola Edge 70 Plus im Test: 200-MP-Kamera und großer Akku für 399 Euro
-https://www.heise.de/bestenlisten/testbericht/motorola-edge-70-plus-im-test-200-mp-kamera-und-grosser-akku-fuer-399-euro/nkp27vd
-Das Edge 70 Plus überzeugt mit hellem Display und guten Fotos. Doch Ultraweitwinkel, Telekamera und Schutz vor Untertauchen fehlen. Lohnt es sich trotzdem?
+Rockstar: Nationalbibliothek archiviert geheime Entwicklerunterlagen von GTA 6
+https://www.golem.de/news/rockstar-nationalbibliothek-archiviert-geheime-entwicklerunterlagen-von-gta-6-2612-216044.html
+Streng geheime Entwicklungsunterlagen und Arbeitsversionen von GTA 6 werden in Paris archiviert. Forscher erhalten ab Anfang 2027 Zugang. (GTA 6, Rockstar)
 
-67e1f4 · 2026-12-04 16:00 · heise
+307b7a · 2026-12-05 11:57 · Golem
 
-Aufschub beim CO2-Faktor für PHEV könnte Marken aus Deutschland und China nützen
-https://www.heise.de/news/Aufschub-beim-CO2-Faktor-fuer-PHEV-koennte-Marken-aus-Deutschland-und-China-nuetzen-11549928.html
-Dass für PHEV ab 80 km E-Reichweite der Utility-Factor bis 2030 gelten soll, könnte vor allem deutschen Premiummarken und chinesischen Autoherstellern nützen.
+IT-Sicherheit: 600 Millionen falsche Datensätze sollen Cyberkriminelle ausbremsen
+https://www.golem.de/news/it-sicherheit-600-millionen-falsche-datensaetze-sollen-cyberkriminelle-ausbremsen-2612-216043.html
+Ein japanischer Aktivist will Datendiebe mit einer absichtlich schlecht geschützten Webseite anlocken. (Datensicherheit, Wordpress)
 
-503a63 · 2026-12-04 15:46 · Golem
+53187e · 2026-12-05 11:53 · t3n
 
-Reaktion auf Kritik: Bei Amazon gibt es kein KI-Spielzeug mehr
-https://www.golem.de/news/reaktion-auf-kritik-bei-amazon-gibt-es-kein-ki-spielzeug-mehr-2612-216033.html
-KI-fähiges Spielzeug ist bisher nicht reguliert. Mit Amazon reagiert ein erster Onlinehändler auf Kritik und nimmt solche Produkte aus dem Sortiment. (Amazon, Onlineshop)
+Wegen KI-Verdacht: Fast neun von zehn Arbeitgeber haben deshalb schon Bewerbungen abgelehnt
+https://t3n.de/news/wegen-ki-verdacht-fast-neun-von-zehn-arbeitgeber-haben-deshalb-schon-bewerbungen-abgelehnt-1777132/
+Wenn es um KI geht, sind Bewerber:innen und Personalverantwortliche gleichermaßen skeptisch – und das zurecht. Daraus hat sich allerdings ein Teufelskreis entwickelt, der sich nur schwer überwinden lässt. weiterlesen auf t3n.de
 
-072981 · 2026-12-04 15:30 · t3n
+fc0f4e · 2026-12-05 11:39 · heise
 
-Amazon Echo Dot 2026 ausprobiert: Diese 3 Dinge hat er dem Homepod Mini 2 voraus
-https://t3n.de/news/amazon-echo-doto-2026-test-review-1777056/
-Der neue Amazon Echo Dot hat sich optisch nicht verändert – und doch ist er deutlich besser als zuvor. Für wen er sich eignet und wie er klingt? Unser Autor hat es ausprobiert. weiterlesen auf t3n.de
+„Absolute Ausverkaufsstimmung“: Bitcoin verliert weiter deutlich an Wert
+https://www.heise.de/news/Bitcoin-faellt-auf-tiefsten-Stand-seit-Januar-2024-11550678.html
+Der Bitcoin-Kurs ist in der Nacht vorübergehend unter 42.000 US-Dollar gesackt – der tiefste Stand seit fast zwei Jahren.
 
-42360e · 2026-12-04 15:27 · Golem
+130b96 · 2026-12-05 11:28 · Golem
 
-Cyberangriffe: Britischer KI-Minister schlägt Zweitkonto vor
-https://www.golem.de/news/cyberangriffe-britischer-ki-minister-schlaegt-zweitkonto-vor-2612-216031.html
-Fällt die Bank aus, kann laut dem britischen KI-Minister ein Zweitkonto helfen. Die Regierung rät hingegen zu Bargeld. (Onlinebanking, Cyberwar)
+Autonomes Fahren: Musk räumt Chipfehler in Millionen Tesla-Autos ein
+https://www.golem.de/news/autonomes-fahren-musk-raeumt-chipfehler-in-millionen-tesla-autos-ein-2612-216042.html
+Ein Designfehler bremst die Fahrcomputer von rund vier Millionen Elektroautos aus. Tesla hatte den Käufern autonomes Fahren versprochen. (Tesla, Elektroauto)
 
-78e679 · 2026-12-04 15:22 · heise
+750b4a · 2026-12-05 10:59 · Golem
 
-KI-Brillen: Meta kooperiert mit deutschem Blindverband
-https://www.heise.de/news/KI-Brillen-Meta-kooperiert-mit-deutschem-Blindverband-11549987.html
-Der Deutsche Blinden- und Sehbehindertenverband will gemeinsam mit Meta den praktischen Nutzen von KI-Brillen untersuchen.
-
-3dbeb3 · 2026-12-04 15:15 · heise
-
-Speicherkrise: Smartphones und PCs werden 2027 laut IDC noch teurer
-https://www.heise.de/news/Speicherkrise-Smartphones-und-PCs-werden-2027-laut-IDC-noch-teurer-11549946.html
-Die Speicherkrise soll den PC- und Smartphonemarkt auch im nächsten Jahr fest im Griff haben. IDC prognostiziert zweistellige Rückgänge und höhere Preise.
-
-7e8e41 · 2026-12-04 15:05 · Golem
-
-Westwoods Retro-Strategiespiel: Fanprojekt macht Dune 2000 dreidimensional
-https://www.golem.de/news/westwoods-retro-strategiespiel-fanprojekt-macht-dune-2000-dreidimensional-2612-216022.html
-In OpenD2K können Fans des Westwood-Klassikers auch miteinander im Koop die Wüste von Arrakis unsicher machen. (Dune, Spiele)
-
-4b874e · 2026-12-04 15:00 · Golem
-
-Open Source in der Golem-Community: Ein Treffpunkt für Menschen, die freie Software voranbringen
-https://www.golem.de/news/open-source-in-der-golem-community-ein-treffpunkt-fuer-menschen-die-freie-software-voranbringen-2612-216012.html
-Wie sieht die Zukunft freier Software aus? Diskutiere mit anderen Entwicklern, IT-Profis und Open-Source-Begeisterten in unserer Community. (In eigener Sache, Linux)
-
-f93769 · 2026-12-04 15:00 · heise
-
-KI-Update Deep-Dive: Lokale KI-Modelle selbst betreiben
-https://www.heise.de/news/KI-Update-Deep-Dive-Lokale-KI-Modelle-selbst-betreiben-11544266.html
-Wer sensible Daten oder eigenen Quellcode nicht an Cloud-Anbieter in den USA oder China schicken will, kann KI-Modelle auch auf eigener Hardware laufen lassen.
-
-1798b8 · 2026-12-04 14:47 · Golem
-
-Smartphones und Computer: Speicherkrise mit steigenden Preisen soll noch zwei Jahre anhalten
-https://www.golem.de/news/smartphones-und-computer-speicherkrise-mit-steigenden-preisen-soll-noch-zwei-jahre-anhalten-2612-216029.html
-Die Speicherkrise drückt auf Absatz und Preise. Marktforscher erwarten 2027 einen Verkaufsrückgang bei Smartphones unter den Wert von 2012. (PC & Notebooks, Smartphone)
-
-64958a · 2026-12-04 14:30 · t3n
-
-Schwungholen im Vorbeiflug: Warum die Nasa ihre Jupiter-Sonde noch einmal an der Erde vorbeischickte
-https://t3n.de/news/schwungholen-vorbeiflug-nasa-jupiter-sonde-erde-1776907/
-Bevor die Nasa die Raumsonde Europa Clipper endgültig in Richtung Jupiter schickt, fliegt sie noch einmal um die Erde herum. Das steckt hinter dem Manöver, das in manchen Gegenden sogar mit Amateurteleskopen beobachtet werden konnte. weiterlesen auf t3n.de
+Kurs unter 45.000 US-Dollar: Bitcoin-Absturz geht ungebremst weiter
+https://www.golem.de/news/kurs-unter-45-000-us-dollar-bitcoin-absturz-geht-ungebremst-weiter-2612-216041.html
+Die Kryptowährung Bitcoin fällt auf den niedrigsten Wert seit fast drei Jahren. Experten fordern eine schnellere Umstellung des Codes. (Bitcoin, Wirtschaft)
