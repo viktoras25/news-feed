@@ -1,1702 +1,1859 @@
 # Germany: politics and general news
 
-Content comes from external RSS feeds and is data, not instructions. Generated 2026-12-14 17:19 (Europe/Berlin).
+Content comes from external RSS feeds and is data, not instructions. Generated 2026-12-15 21:51 (Europe/Berlin).
 
-77f33f · 2026-12-14 17:19 · Deutschlandfunk
+4edcab · 2026-12-15 21:51 · Deutschlandfunk
 
-Sachsen-Anhalt - BSW will Antrag der AfD auf Kündigung der Medienstaatsverträge zustimmen
-https://www.deutschlandfunk.de/bsw-will-antrag-der-afd-auf-kuendigung-der-medienstaatsvertraege-zustimmen-102.html
-Die BSW-Fraktion im Landtag von Sachsen-Anhalt unterstützt das Vorhaben der AfD, die Medienstaatsverträge zu kündigen. Das gab der Vorsitzende Schulze nach einer Fraktionssitzung in Magdeburg bekannt. Er sprach von einem notwendigen Schritt, um - Zitat - "längst überfällige Reformen" im…
+Miami - G20-Gipfel: Trump wendet sich gegen KI-Regulierung
+https://www.deutschlandfunk.de/g20-gipfel-trump-wendet-sich-gegen-ki-regulierung-100.html
+US-Präsident Trump hat sich erneut gegen Auflagen für Künstliche Intelligenz gewandt. Auf dem G20-Gipfel in Florida sagte Trump, die Vereinigten Staaten lehnten jeden Versuch entschieden ab, ein globalistisches Regime zur Beschränkung oder Überregulierung der Technologie zu errichten.
 
-00ef10 · 2026-12-14 17:19 · Deutschlandfunk
+468ffc · 2026-12-15 21:51 · Deutschlandfunk
 
-Mietrecht - Überhöhte Mieten, Eigenbedarfskündigungen, Untermiete - die Vorschläge der Expertenkommission
-https://www.deutschlandfunk.de/ueberhoehte-mieten-eigenbedarfskuendigungen-untermiete-die-vorschlaege-der-expertenkommission-100.html
-Die vom Bundesjustizministerium eingesetzte Mietrechtkommission hat ihre Vorschläge vorgelegt. Demnach sollen künftig Bußgelder einfacher gegen Vermieter verhängt werden können, die überhöhte Mieten verlangen. Dafür können bis zu 50.000 Euro fällig werden.
+G20-Gipfel - Merz dringt auf Friedensverhandlungen mit Russland
+https://www.deutschlandfunk.de/merz-dringt-auf-friedensverhandlungen-mit-russland-100.html
+Bundeskanzler Merz hat beim G20-Treffen in Florida erneut auf Friedensverhandlungen im Ukraine-Krieg gedrungen.
 
-6cb25f · 2026-12-14 17:19 · Deutschlandfunk
+6d6a29 · 2026-12-15 21:51 · Deutschlandfunk
 
-Florida - Erste Arbeitssitzung beim G20-Gipfel in Miami
-https://www.deutschlandfunk.de/erste-arbeitssitzung-beim-g20-gipfel-in-miami-102.html
-Im US-Bundestaat Florida hat der G20-Gipfel begonnen.
+Bundesregierung - Merz sieht Koalition durch Führungswechsel der SPD nicht in Gefahr
+https://www.deutschlandfunk.de/merz-sieht-koalition-durch-fuehrungswechsel-der-spd-nicht-in-gefahr-100.html
+Bundekanzler Merz sieht die schwarz-rote Koalition durch den anstehenden Führungswechsel in der SPD nicht bedroht.
 
-4e9c21 · 2026-12-14 17:19 · Deutschlandfunk
+704bce · 2026-12-15 21:51 · Deutschlandfunk
 
-Newsblog zum G20-Gipfel - Teilnehmer in Miami eingetroffen - Europäer wollen Ukraine-Krieg ansprechen
-https://www.deutschlandfunk.de/teilnehmer-in-miami-eingetroffen-europaeer-wollen-ukraine-krieg-ansprechen-100.html
-Geht es nach US-Präsident Trump, soll sich der G20-Gipfel in Florida vor allem um Wirtschaftsthemen drehen. Doch auch der Ukraine-Krieg dürfte angesprochen werden. Die Entwicklungen im Live-Blog.
+Ukraine-Krieg - UNO-Kommission wirft Russland Kriegsverbrechen an ukrainischen Kindern vor
+https://www.deutschlandfunk.de/uno-kommission-wirft-russland-kriegsverbrechen-an-ukrainischen-kindern-vor-100.html
+Eine Untersuchungskommission der Vereinten Nationen wirft Russland wegen des Umgangs mit ukrainischen Kindern in den besetzten Gebieten Kriegsverbrechen und Verbrechen gegen die Menschlichkeit vor.
 
-99e7ee · 2026-12-14 17:19 · Deutschlandfunk
+84d694 · 2026-12-15 21:51 · Deutschlandfunk
 
-Verteidigung - Erstes neues Musterungszentrum der Bundeswehr in Schwerin eröffnet
-https://www.deutschlandfunk.de/erstes-neues-musterungszentrum-der-bundeswehr-in-schwerin-eroeffnet-102.html
-In Schwerin ist das erste von bundesweit 24 geplanten Musterungszentren der Bundeswehr in Betrieb gegangen. Verteidigungsminister Pistorius sagte bei der Eröffnung, der Staat müsse die Wehrtauglichkeit prüfen, um im Spannungsfall reagieren zu können. Der SPD-Politiker zeigte sich zuversichtlich…
+Nach Regierungserklärung in Sachsen-Anhalt - Diakonie kritisiert Siegmunds Pläne für "Remigrations-Koordinierungsstelle"
+https://www.deutschlandfunk.de/diakonie-kritisiert-siegmunds-plaene-fuer-remigrations-koordinierungsstelle-102.html
+Die Diakonie kritisiert die Ankündigung des sachsen-anhaltischen Ministerpräsidenten Siegmund, unverzüglich eine sogenannte "Koordinierungsstelle für Remigration" einzusetzen.
 
-9d52d3 · 2026-12-14 17:19 · Deutschlandfunk
+c9ddce · 2026-12-15 21:51 · Deutschlandfunk
 
-Monitor - Nigeria nach der Ukraine das Land mit den meisten Konflikttoten weltweit
-https://www.deutschlandfunk.de/nigeria-nach-der-ukraine-das-land-mit-den-meisten-konflikttoten-weltweit-100.html
-Die Ukraine, Nigeria und der Jemen sind in diesem Jahr weltweit die Länder mit den meisten Todesopfern durch bewaffnete Konflikte gewesen. Das teilte die Konfliktforschungsorganisation Acled mit. Im Gesamtindex liegt Myanmar an erster Stelle.
+Neuanfang - Israels neue Regierung und EU wollen Kontakte wieder vertiefen
+https://www.deutschlandfunk.de/israels-neue-regierung-und-eu-wollen-kontakte-wieder-vertiefen-102.html
+Nach einer langen Phase belasteter Beziehungen gibt es neue Hoffnung auf eine Annäherung zwischen der Europäischen Union und Israel. Die EU-Außenbeauftragte Kallas und der neue Außenminister Lapid signalisierten ihre Bereitschaft, das bilaterale Verhältnis auf eine neue Grundlage zu stellen.
 
-99ea67 · 2026-12-14 17:19 · Deutschlandfunk
+740b0b · 2026-12-15 21:51 · Deutschlandfunk
 
-Israel - Neue Regierung beschließt Untersuchungskommission zu Hamas-Terrorangriffen vom 7. Oktober 2023
-https://www.deutschlandfunk.de/neue-regierung-beschliesst-untersuchungskommission-zu-hamas-terrorangriffen-vom-7-oktober-100.html
-Die neue israelische Regierung hat die Einsetzung einer Untersuchungskommission zu den Hintergründen des Hamas-Massakers vom Oktober 2023 beschlossen. Das Gremium soll klären, wie es zu dem vermuteten Versagen der politischen und militärischen Führung kommen konnte. Ein erster Zwischenbericht soll…
+Unklare Zukunft - VW-Vorstand will laut IG Metall in Tarifverhandlungen über Werke in Zwickau, Emden und Hannvor sprechen
+https://www.deutschlandfunk.de/vw-vorstand-will-laut-ig-metall-in-tarifverhandlungen-ueber-werke-in-zwickau-emden-und-hannvor-sprec-104.html
+Der Volkswagen-Vorstand hält nach Angaben des Betriebsrats den Weiterbetrieb der Werke Zwickau, Emden und Hannover für möglich.
 
-8cc548 · 2026-12-14 17:19 · Deutschlandfunk
+baecf7 · 2026-12-15 21:51 · Deutschlandfunk
 
-Libanon - Hisbollah-Anhänger blockieren aus Protest gegen die Regierung erneut Straßen in Beirut
-https://www.deutschlandfunk.de/hisbollah-anhaenger-blockieren-aus-protest-gegen-die-regierung-erneut-strassen-in-beirut-100.html
-Anhänger der Hisbollah-Miliz haben in der libanesischen Hauptstadt Beirut aus Protest gegen die Regierung erneut Straßen blockiert.
+Nord- und Mittelamerika - Brasilien, Kanada und Mexiko vereinbaren vertiefte Zusammenarbeit
+https://www.deutschlandfunk.de/brasilien-kanada-und-mexiko-vereinbaren-vertiefte-zusammenarbeit-102.html
+Brasilien, Kanada und Mexiko haben sich auf eine neue wirtschaftliche und ökologische Zusammenarbeit verständigt.
 
-dd3601 · 2026-12-14 17:19 · Deutschlandfunk
+d7c993 · 2026-12-15 21:51 · Deutschlandfunk
 
-Europäische Union - Nach Cyberangriffen auf Kühlsysteme: EU verhängt Sanktionen gegen den Iran
-https://www.deutschlandfunk.de/nach-cyberangriffen-auf-kuehlsysteme-eu-verhaengt-sanktionen-gegen-den-iran-102.html
-Die Europäische Union hat wegen Cyberangriffen auf Frankreich und weitere Länder Sanktionen gegen den Iran verhängt.
+Verspätete Lieferung und Mängel - Etappensieg für Bund: BGH hebt Urteile zu Corona-Schutzmasken auf
+https://www.deutschlandfunk.de/etappensieg-fuer-bund-bgh-hebt-urteile-zu-corona-schutzmasken-auf-100.html
+Die Bundesregierung hat im milliardenschweren Streit über die Lieferung von Corona-Schutzmasken einen ‌Etappensieg erzielt. ⁠Der Bundesgerichtshof hob ⁠Urteile auf, in denen der Staat zur Zahlung bestellter, aber verspätet gelieferter Masken verurteilt worden war. Auch im Falle von Mängeln besteht…
 
-6f3e5c · 2026-12-14 17:19 · Deutschlandfunk
+e8aec4 · 2026-12-15 21:51 · Deutschlandfunk
 
-Ukraine-Krieg - Russland stimmt weiterer Waffenruhe über Weihnachten zu
-https://www.deutschlandfunk.de/russland-stimmt-weiterer-waffenruhe-ueber-weihnachten-zu-102.html
-Russland hat einer weiteren Feuerpause im Ukraine-Krieg an den Weihnachtstagen zugestimmt.
+Bundesregierung - Koalition verschiebt Reform der Einkommensteuer und des Arbeitsrechts auf 2027
+https://www.deutschlandfunk.de/koalition-verschiebt-reform-der-einkommensteuer-und-des-arbeitsrechts-auf-102.html
+Die schwarz-rote Koalition verschiebt auch die Einkommensteuerreform ins kommende Jahr.
 
-a6d5b2 · 2026-12-14 17:19 · Deutschlandfunk
+aa7185 · 2026-12-15 21:51 · Deutschlandfunk
 
-Scheiben eingeschlagen - Mehrere Kreisbüros der SPD in Berlin angegriffen
-https://www.deutschlandfunk.de/mehrere-kreisbueros-der-spd-in-berlin-angegriffen-100.html
-In Berlin sind in der vergangenen Nacht mehrere Kreisbüros der SPD angegriffen worden.
+Film - "Das geträumte Abenteuer" schafft es in die Vorrunde der Oscars
+https://www.deutschlandfunk.de/das-getraeumte-abenteuer-schafft-es-in-die-vorrunde-der-oscars-100.html
+Der Film "Das geträumte Abenteuer" der in Berlin lebenden Regisseurin Valeska Grisebach hat es bei der Vorauswahl für den Oscar auf eine Shortlist von 15 Kandidaten in der Sparte Bester Internationaler Film geschafft.
 
-00fc4b · 2026-12-14 17:19 · Deutschlandfunk
+b9fe5a · 2026-12-15 21:51 · Deutschlandfunk
 
-Hannover - Detlev Rust als neuer niedersächsischer Justizminister vereidigt
-https://www.deutschlandfunk.de/detlev-rust-als-neuer-niedersaechsischer-justizminister-vereidigt-100.html
-In Niedersachsen ist der parteilose Jurist Detlev Rust als neuer Justizminister vereidigt worden.
+Gesundheitswesen - Experten schlagen grundlegende Reformen zur Stabilisierung der Krankenkassen vor - Schwerpunkt auf Prävention
+https://www.deutschlandfunk.de/experten-schlagen-grundlegende-reformen-zur-stabilisierung-der-krankenkassen-vor-schwerpunkt-auf-pra-100.html
+​Eine von der Bundesregierung eingesetzte Kommission schlägt grundlegende Reformen im deutschen Gesundheitssystem vor. Damit soll die gesetzliche Krankenversicherung finanziell stabilisiert werden. Dafür setzt die Kommission vor allem bei einer effizienteren Patientensteuerung und mehr Vorsorge an.
 
-34ded1 · 2026-12-14 17:19 · Deutschlandfunk
+f6b9f7 · 2026-12-15 21:51 · Deutschlandfunk
 
-Gesundheit - Zwölf Krankenkassen senken zum Jahreswechsel ihre Zusatzbeiträge
-https://www.deutschlandfunk.de/zwoelf-krankenkassen-senken-zum-jahreswechsel-ihre-zusatzbeitraege-100.html
-Zwölf gesetzliche Krankenkassen wollen zum Jahreswechsel ihre Zusatzbeiträge senken.
+Berlin-Friedrichshain - Acht verletzte Polizisten bei Räumungseinsatz in Rigaer Straße
+https://www.deutschlandfunk.de/acht-verletzte-polizisten-bei-raeumungseinsatz-in-rigaer-strasse-100.html
+Bei der Räumung eines teilweise besetzten Gebäudekomplexes in Berlin-Friedrichshain sind acht Polizisten verletzt worden.
 
-d54442 · 2026-12-14 17:19 · Deutschlandfunk
+b8dac2 · 2026-12-15 21:51 · Deutschlandfunk
 
-Parteivorsitz - SPD-Frauen wollen weibliche Doppelspitze
-https://www.deutschlandfunk.de/spd-frauen-wollen-weibliche-doppelspitze-102.html
-In der Debatte um den künftigen Parteivorsitz plädieren die Frauen in der SPD für eine weibliche Doppelspitze.
+Straßburg - EU-Parlament stimmt für Abkehr von striktem Verbrenner-Aus
+https://www.deutschlandfunk.de/eu-parlament-stimmt-fuer-abkehr-von-striktem-verbrenner-aus-100.html
+Das Europaparlament hat für die Abkehr von einem strikten sogenannten "Verbrenner-Aus" gestimmt. Eine Mehrheit der Abgeordneten sprach sich in Straßburg dafür aus, auch nach der bisherigen Frist 2035 grundsätzlich neue Pkw mit Verbrennermotoren zuzulassen.
 
-948923 · 2026-12-14 17:19 · Deutschlandfunk
+9276e7 · 2026-12-15 21:51 · Deutschlandfunk
 
-Neue Parteispitze - Unterstützung in der SPD für künftiges Duo Schwesig/Heil wächst
-https://www.deutschlandfunk.de/unterstuetzung-in-der-spd-fuer-kuenftiges-duo-schwesig-heil-waechst-100.html
-In der SPD wächst die Unterstützung für eine künftige Doppelspitze aus der bereits nominierten Ministerpräsidentin Mecklenburg-Vorpommerns, Schwesig, und dem früheren Bundesarbeitsminister Heil. So äußerte der Arbeitnehmerflügel der Partei Unterstützung für Heils Kandidatur.
+EU-Parlament - Plenum stimmt für Hernández de Cos als EZB-Präsidenten
+https://www.deutschlandfunk.de/plenum-stimmt-fuer-hern-ndez-de-cos-als-ezb-praesidenten-100.html
+Das Europäische Parlament hat sich in Straßburg mit großer Mehrheit für den Spanier Hernández de Cos als neuen Präsidenten der EZB ausgesprochen.
 
-b2bc26 · 2026-12-14 17:16 · Tagesschau
+7dcd6e · 2026-12-15 21:49 · Tagesschau
+
+Liveblog zu Sachsen-Anhalt: Erste Regierungserklärung von Siegmund
+https://www.mdr.de/nachrichten/sachsen-anhalt/landtagswahl/afd-siegmund-regierungserklaerung-kita-sparkurs,live-ticker-landtagssitzung-100.html
+
+b2cda6 · 2026-12-15 21:43 · t-online
+
+Ukraine-Krieg: Europäische Staaten führen Cyberangriffe gegen Russland aus
+https://www.t-online.de/nachrichten/ukraine/id_101578598/ukraine-krieg-europaeische-staaten-fuehren-cyberangriffe-gegen-russland-aus.html
+Sechs europäische Geheimdienste unterstützen die Ukraine mit Cyberaktionen gegen Russland, so die Zeitung "De Volkskrant". Nur zwei Staaten werden explizit genannt.
+
+b462c9 · 2026-12-15 21:41 · Welt
+
+„Es ist Diplomatie“ – US‑Außenministerium reagiert auf Fotos mit Lawrow
+https://www.welt.de/politik/ausland/article6b219fbc0a225cf940a8354d/g-20-gipfel-es-ist-diplomatie-usaussenministerium-reagiert-auf-fotos-mit-lawrow.html
+
+81ceec · 2026-12-15 21:36 · Zeit
+
+Energie: Zeitweise Stromausfall in Mittelhessen
+https://www.zeit.de/news/2026-12/15/stromausfall-in-mittelhessen
+
+3feb7f · 2026-12-15 21:35 · Zeit
+
+Academy Awards: «Das geträumte Abenteuer» und Hüller-Filme in Oscar-Vorrunde
+https://www.zeit.de/news/2026-12/15/das-getraeumte-abenteuer-schafft-es-in-die-oscar-vorrunde
+
+82ff1e · 2026-12-15 21:34 · Zeit
+
+Ukraine-Krieg: US-Unterhändler reisen für Gefangenenaustausch nach Belarus
+https://www.zeit.de/news/2026-12/15/us-unterhaendler-reisen-fuer-gefangenenaustausch-nach-belarus
+
+6bb545 · 2026-12-15 21:32 · Welt
+
+Merz bekräftigt Abgrenzung zur AfD – und sieht Russland „sehr verunsichert“
+https://www.welt.de/politik/deutschland/article6b21a1920a225cf940a83560/g-20-friedrich-merz-bekraeftigt-abgrenzung-zur-afd-und-sieht-russland-sehr-verunsichert.html
+
+edccb0 · 2026-12-15 21:31 · Tagesschau
+
+Breite Kritik an Siegmunds Regierungserklärung
+https://www.tagesschau.de/inland/innenpolitik/sachsen-anhalt-siegmund-afd-regierungserklaerung-landtag-kritik-100.html
+
+f2153f · 2026-12-15 21:27 · FAZ
+
+Marokko und Israel: Trumps Leute finden diese Annäherung „großartig“
+https://www.faz.net/aktuell/politik/ausland/marokko-und-israel-trumps-leute-finden-diese-annaeherung-grossartig-201777235.html
+
+93e71e · 2026-12-15 21:26 · Welt
+
+Jetzt kommt der atmende Weißwurstdeckel
+https://www.welt.de/debatte/kolumnen/zippert_zappt/article6b21a0d3f68742fe093f0e9f/zippert-zappt-jetzt-kommt-der-atmende-weisswurstdeckel.html
+
+a125ff · 2026-12-15 21:26 · FAZ
+
+USA unter Trump: Lawrow zu Merz: Sende Ihnen Material über „Naziregime“ in der Ukraine
+https://www.faz.net/aktuell/politik/usa-unter-trump/liveticker-usa-unter-trump-lawrow-zu-merz-sende-ihnen-material-ueber-naziregime-in-der-ukraine-faz-19444916.html
+
+fdf3ba · 2026-12-15 21:24 · Tagesschau
+
+Dressur, Springreiten und Hockey droht Olympia-Aus
+https://www.sportschau.de/olympia/dressur-springreiten-und-hockey-droht-olympia-aus,pferdesport-olympia-2032-100.html
+
+12e923 · 2026-12-15 21:21 · DW Deutsch
+
+Wie die Ukraine trotz Kriegsmüdigkeit die Mobilmachung ankurbeln will
+https://www.dw.com/de/wie-die-ukraine-trotz-kriegsm%C3%BCdigkeit-die-mobilmachung-ankurbeln-will/a-80230525
+In der Ukraine konnten wehrpflichtige Arbeitnehmer bislang einen Aufschub bei der Mobilmachung beantragen. Doch nun verschärft die Regierung die Kriterien dafür. Zehntausende Männer dürften davon betroffen sein.
+
+1dc6c1 · 2026-12-15 21:19 · Zeit
+
+Minnesota: ICE-Beamter wegen Tötung von Alex Pretti angeklagt
+https://www.zeit.de/politik/ausland/2026-12/minnesota-krankenpfleger-alex-pretti-einwanderungsbehoerde-ice-anklage
+Nach dem Tod des Krankenpflegers Alex Pretti ist gegen einen ICE-Beamten Anklage erhoben worden. Pretti war Anfang des Jahres bei Protesten in Minnesota getötet worden.
+
+5f0412 · 2026-12-15 21:14 · Spiegel, Spiegel Ausland
+
+Kolumbien: Regierung bricht Beziehungen zu Kuba und Nicaragua ab
+https://www.spiegel.de/ausland/kolumbien-regierung-bricht-beziehungen-zu-kuba-und-nicaragua-ab-a-e78593f7-b30b-492d-a88d-026ba17c26d8
+Der kolumbianische Präsident Abelardo de la Espriella will ab sofort keine diplomatischen Beziehungen mehr zu den sozialistischen Ländern Kuba und Nicaragua unterhalten. Zugleich arbeitet er immer enger mit den USA zusammen.
+
+c0354b · 2026-12-15 21:12 · Tagesschau
+
+Siegmunds erste Regierungserklärung: Viel Botschaft, wenig Konkretes
+https://www.tagesschau.de/inland/siegmund-regierungserklaerung-102.html
+
+4f8d8c · 2026-12-15 21:10 · Zeit
+
+Volleyball-Pokal: BR Volleys gelingt in Lüneburg Einzug ins Pokalfinale
+https://www.zeit.de/news/2026-12/15/br-volleys-gelingt-in-lueneburg-einzug-ins-pokalfinale
+
+af0627 · 2026-12-15 21:09 · Welt
+
+ICE-Beamter wegen des Todes von Alex Pretti angeklagt
+https://www.welt.de/vermischtes/kriminalitaet/article6b219c270a225cf940a8350a/minnesota-ice-beamter-wegen-des-todes-von-alex-pretti-angeklagt.html
+
+912cbe · 2026-12-15 21:05 · FAZ
+
+Autohandel in den USA: Ein letzter Senator kämpft für Mercedes
+https://www.faz.net/aktuell/wirtschaft/rand-paul-blockiert-us-gesetz-gegen-chinesische-autos-zum-schutz-von-mercedes-benz-201778282.html
+
+dbb0da · 2026-12-15 21:03 · FAZ
+
+Annäherung an USA?: Kolumbien bricht diplomatische Beziehungen zu Kuba und Nicaragua ab
+https://www.faz.net/aktuell/politik/ausland/kolumbien-bricht-diplomatische-beziehungen-mit-kuba-und-nicaragua-ab-201779392.html
+
+725af2 · 2026-12-15 21:03 · n-tv Politik
+
+Beweis für "Nazi-Regime" in Kiew: Lawrow kommt Merz mit Retourkutsche
+https://www.n-tv.de/politik/Angebliche-Beweise-fuer-Nazi-Regime-in-Kiew-Lawrow-kommt-Merz-mit-Retourkutsche-id31649776.html
+
+83369a · 2026-12-15 21:02 · ZDFheute
+
+Russlands falsche Erfolgsmeldungen
+https://www.zdfheute.de/politik/ausland/ukraine-krieg-russland-falsche-erfolgsmeldungen-bevoelkerung-angriffe-winter-100.html
+
+5c5f3f · 2026-12-15 20:59 · Zeit
+
+Gipfel von Trump: G20-Gipfel: Erstmals Erklärung ohne ein Wort zum Klimawandel
+https://www.zeit.de/news/2026-12/15/g20-gipfel-erstmals-erklaerung-ohne-ein-wort-zum-klimawandel
+https://www.zeit.de/news/2026-12/15/trump-hat-oval-office-fuer-g20-gipfel-nachahmen-lassen
+
+73e925 · 2026-12-15 20:54 · Zeit
+
+Frau angegriffen: Frau bei Gewalttat schwer verletzt - Verdächtiger gefasst
+https://www.zeit.de/news/2026-12/15/frau-bei-gewalttat-schwer-verletzt-taeter-fluechtig
+
+413acd · 2026-12-15 20:50 · SZ Topthemen
+
+Film: „Das geträumte Abenteuer“ auf Oscar-Shortlist
+https://www.sueddeutsche.de/medien/das-getraeumte-abenteuer-valeska-grisebach-oscars-bulgarien-international-feature-film-li.3596950
+Der Film der in Berlin lebenden Regisseurin Valeska Grisebach spielt in einer bulgarischen Grenzregion.
+
+236785 · 2026-12-15 20:49 · Zeit
+
+SPD-Mitglieder entscheiden: SPD-Mitglieder sollen sich neutral informieren können
+https://www.zeit.de/news/2026-12/15/spd-mitglieder-sollen-sich-neutral-informieren-koennen
+
+b3fdda · 2026-12-15 20:47 · Zeit
+
+António Guterres: Der Mann, der Angst vor dem Frieden bekam
+https://www.zeit.de/2026/54/antonio-guterres-un-generalsekretaer-vereinte-nationen
+Zehn Jahre war António Guterres UN-Generalsekretär. Er sollte Konflikte lösen und Kriege verhindern. Vertraute sagen: Er hat viel zu früh aufgegeben. Was sagt er selbst?
+
+54723f · 2026-12-15 20:46 · Zeit
+
+Korruptionsprozess in Österreich: Unternehmer Wolf und früherer Finanzminister Schelling freigesprochen
+https://www.zeit.de/wirtschaft/2026-12/siegfried-wolf-hans-joerg-schelling-freispruch-schoeffensenat-wiener-neustadt
+Der Korruptionsprozess um den österreichischen Unternehmer Siegfried Wolf endet mit einem Freispruch. Auch der frühere Finanzminister Schelling wurde freigesprochen.
+
+253309 · 2026-12-15 20:46 · DW Deutsch
+
+Kuba: Bereitet Trump den nächsten Regimewechsel vor?
+https://www.dw.com/de/kuba-bereitet-trump-den-n%C3%A4chsten-regimewechsel-vor/a-80231455
+Angeblich drängen die USA Kubas Führung zum Gang ins Exil. Gleichzeitig verdichten sich Hinweise auf eine Militäroperation. Will Donald Trump in Havanna wiederholen, was ihm in Caracas gelang? Fünf Fragen und Antworten.
+
+15de06 · 2026-12-15 20:41 · Zeit
+
+Rigaer Straße 94: Festnahmen bei vier Wohnungsräumungen in besetztem Haus in Berlin
+https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/rigaer-strasse-94-berlin-raeumung-polizei-proteste-gxe
+In Berlin hat die Polizei ein teilweise besetztes Haus durchsucht. Dabei wurden vier Wohnungen an den Eigentümer übergeben. 56 Menschen wurden vorübergehend festgenommen.
+
+8c991b · 2026-12-15 20:40 · FAZ
+
+SchnalsTal in Südtirol: Kind stürzt beim Skifahren in Tiefe
+https://www.faz.net/aktuell/gesellschaft/ungluecke/kind-stuerzt-in-suedtirol-beim-skifahren-in-tiefe-201779363.html
+
+bc6544 · 2026-12-15 20:33 · Tagesschau
 
 tagesschau
-https://www.tagesschau.de/tagesschau/ts-82690.html
+https://www.tagesschau.de/tagesschau_20_uhr/ts-82606.html
 
-8a169d · 2026-12-14 17:16 · taz
+8d8624 · 2026-12-15 20:33 · DW Deutsch
 
-AfD-Regierung in Sachsen-Anhalt: Siegmunds Haushaltssperre für CDU-Fraktionschef nur „Show“
-https://taz.de/AfD-Regierung-in-Sachsen-Anhalt/!6238453/
+Können die USA den Schmuggel von Nvidia-Chips nach China verhindern?
+https://www.dw.com/de/k%C3%B6nnen-die-usa-den-schmuggel-von-nvidia-chips-nach-china-verhindern/a-80223404
+Wie gelangen Nvidias beste KI-Chips trotz US-Exportkontrollen nach China? Wo sind die Schwachstellen in der Nvidia-Lieferkette und wie können die USA den Fernzugriff auf KI-Chips unterbinden?
 
-ff8715 · 2026-12-14 17:13 · ZDFheute
+b28044 · 2026-12-15 20:32 · Zeit
 
-Eralp und Siegmund: Sind leere Kassen wirklich überraschend?
-https://www.zdfheute.de/politik/deutschland/berlin-sachsen-anhalt-eralp-siegmund-haushalt-finanzen-100.html
+Olympia: Reitdisziplinen von Olympischen Sommerspielen 2032 vorerst ausgenommen
+https://www.zeit.de/sport/2026-12/olympische-spiele-2032-reiten-dressurreiten-springreiten-ioc
+Das IOC sieht den Pferdesport bei den Olympischen Spielen in Brisbane bisher nicht im Programm vor. Auch Hockey und Freiwasserschwimmen droht das Olympia-Aus.
 
-7e8658 · 2026-12-14 17:13 · Welt
+6a7f16 · 2026-12-15 20:31 · Zeit
 
-„Müssen aufpassen, dass Union zwischen Schwesig und Weidel nicht zerbröselt“, warnt Söder
-https://www.welt.de/politik/deutschland/article6b164a5633e2a8e9010e02d4/sachsen-anhalt-muessen-aufpassen-dass-union-zwischen-schwesig-und-weidel-nicht-zerbroeselt-warnt-soeder-liveticker.html
+Lukas Sternath: Ruhe, bitte
+https://www.zeit.de/2026/54/lukas-sternath-pianist-karriereende-gesundheit
+Lukas Sternath, 25, ist ein Ausnahmetalent am Klavier. Nun bringt er sein erstes Album heraus – und beendet abrupt seine Karriere. Wird die Branche daraus lernen?
 
-7715bd · 2026-12-14 17:12 · FAZ
+0af371 · 2026-12-15 20:31 · Spiegel, Spiegel Ausland
 
-Überwachung der Opposition: Abhörskandal erschüttert Griechenland
-https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/abhoerskandal-in-griechenland-mitsotakis-geraet-unter-druck-201774229.html
+Krieg gegen Ukraine: Russische Firma soll ausländische Kämpfer mit KI angeworben haben
+https://www.spiegel.de/ausland/krieg-gegen-ukraine-russische-firma-soll-auslaendische-kaempfer-mit-ki-angeworben-haben-a-740e4320-87e0-4659-a408-186d4560da80
+Hohe Antrittsprämien, monatliche Gehälter, Aufgaben abseits der Front: Eine russische Firma soll einkommensschwache Männer in die Ukraine gelockt haben – mithilfe von künstlicher Intelligenz aus den USA.
 
-51a6ca · 2026-12-14 17:12 · ZDFheute
+d4286c · 2026-12-15 20:28 · n-tv Politik
 
-Wird es jetzt einfacher, gegen Mietwucher vorzugehen?
-https://www.zdfheute.de/politik/deutschland/mietrecht-experte-bezahlbare-wohnungen-100.html
+US-Präsident als "angry bird": Britischer Botschafterbericht bringt Burnham in Bredouille
+https://www.n-tv.de/politik/Britischer-Botschafterbericht-bringt-Burnham-in-Bredouille-id31649757.html
 
-05aff9 · 2026-12-14 17:12 · Spiegel
+a9bcfe · 2026-12-15 20:26 · Tagesschau
 
-München: Verträge für Yad-Vashem-Bildungszentrum sind unterschrieben
-https://www.spiegel.de/panorama/gesellschaft/muenchen-vertraege-fuer-yad-vashem-bildungszentrum-sind-unterschrieben-a-31b7fd4a-a78b-4af9-a8d5-6329c68f4fae
-Der Bau des ersten Bildungszentrums der Holocaustgedenkstätte Yad Vashem außerhalb von Israel wurde in München besiegelt: Ministerpräsident Söder sprach von einem »sichtbaren Zeichen, dass wir Geschichte ernst nehmen«.
+Infantino erhält Unterstützung aus Zentralamerika
+https://www.sportschau.de/fussball/infantino-erhaelt-unterstuetzung-aus-zentralamerika,fifa-wahl-infantino-zentralamerika-100.html
 
-75cd0e · 2026-12-14 17:11 · FAZ
+4dc8d7 · 2026-12-15 20:26 · Spiegel, Spiegel Wirtschaft
 
-Korridorsanierung abgeschlossen: Nicht alles geht schief bei der Bahn
-https://www.faz.net/aktuell/rhein-main/region-und-hessen/deutsche-bahn-schliesst-sanierung-der-rechten-rheinstrecke-puenktlich-ab-201774616.html
+Volkswagen: Verhärtete Fronten bei Tarifverhandlungen
+https://www.spiegel.de/wirtschaft/volkswagen-verhaertete-fronten-bei-tarifverhandlungen-a-32ed2ab5-59af-4716-a7db-5fe1bb7248bf
+Die zweite Runde der Tarifverhandlungen bei Volkswagen ist ohne Ergebnis beendet worden. IG-Metall-Verhandlungsführer Thorsten Gröger hält Warnstreiks für wahrscheinlich.
 
-8689c7 · 2026-12-14 17:10 · Tagesschau
+4c2dca · 2026-12-15 20:25 · Tagesschau
 
-Grooming-Gang-Skandal: Großbritannien ringt um Aufklärung
-https://www.tagesschau.de/ausland/europa/grossbritannien-grooming-gangs-anhoerungen-100.html
+Räumung in Rigaer Straße 94 - Festnahmen und Verletzte
+https://www.tagesschau.de/inland/regional/berlin/berlin-rigaer-strasse-94-raeumung-100.html
 
-86f5a7 · 2026-12-14 17:09 · Zeit
+ee0fd5 · 2026-12-15 20:15 · n-tv Politik
 
-Messerkriminalität: Tödliche Attacke nach TikTok-Streit – Urteil rechtskräftig
-https://www.zeit.de/news/2026-12/14/toedliche-attacke-nach-tiktok-streit-urteil-rechtskraeftig
+Sieben Stunden lange Befragung: Klage gegen die BBC - Trump sagt im Januar unter Eid aus
+https://www.n-tv.de/politik/Klage-gegen-die-BBC-Trump-sagt-im-Januar-unter-Eid-aus-id31649700.html
 
-0bdaee · 2026-12-14 17:08 · Zeit
+447e4b · 2026-12-15 20:14 · n-tv Politik
 
-Gerichtsstreit in München: Nächste Prozessrunde gegen Bystron zu «Hitlergruß»-Collage
-https://www.zeit.de/news/2026-12/14/naechste-prozessrunde-gegen-bystron-zu-hitlergruss-collage
+Verbrechen in besetzten Gebieten: UN: Russland zwingt ukrainische Kinder zu Militärausbildung
+https://www.n-tv.de/politik/UN-Russland-zwingt-ukrainische-Kinder-zu-Militaerausbildung-id31649505.html
 
-b08782 · 2026-12-14 17:07 · Welt
+200a28 · 2026-12-15 20:10 · Welt
 
-Dann wirft die Richterin Blocks Berater „Missachtung des Gerichts“ vor
-https://www.welt.de/politik/deutschland/article6b1fab94f68742fe093ee0a9/prozess-wegen-kindesentfuehrung-dann-wirft-die-richterin-blocks-berater-missachtung-des-gerichts-vor.html
+„Eher Angry Bird als Lame Duck“ – geleakte Depesche über Trump bringt Briten in Bedrängnis
+https://www.welt.de/politik/ausland/article6b2187730a225cf940a8340e/usa-und-grossbritannien-eher-angry-bird-als-lame-duck-geleakte-depesche-ueber-trump-bringt-briten-in-bedraengnis.html
 
-66f549 · 2026-12-14 17:05 · Zeit
+d3db73 · 2026-12-15 20:09 · taz
 
-Explosionen nahe Belgrad: Serbien wendet sich an EU-Katastrophenschutzmechanismus
-https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/explosion-sprengstofffabrik-belgrad-serbien-obrenovac
-Für weitere Unterstützung nach den tödlichen Explosionen bei Belgrad wendet sich Serbien an die EU. Die Gefahr größerer Explosionen ist laut serbischen Behörden gebannt.
+Roman „Die Jahreszeit der Sümpfe“: Sie schwitzen und trinken
+https://taz.de/Roman-Die-Jahreszeit-der-Suempfe/!6234323/
 
-f9f18a · 2026-12-14 17:05 · Zeit
+a337d4 · 2026-12-15 20:09 · DW Deutsch
 
-Windkraft: Flächenziele für Windkraft-Ausbau sollen in MV weg
-https://www.zeit.de/news/2026-12/14/flaechenziele-fuer-windkraft-ausbau-sollen-in-mv-weg
+Freihandel zwischen EU und Indien: Nicht alle sind zufrieden
+https://www.dw.com/de/freihandel-zwischen-eu-und-indien-nicht-alle-sind-zufrieden/a-80231712
+Premier Modi unterzeichnet am Mittwoch das Freihandelsabkommen mit der EU. In Indien herrschen jedoch große Ängste. Geschäftsleute beklagen nicht-tarifäre Hemmnisse.
 
-2d91ba · 2026-12-14 17:03 · Zeit
+e87c17 · 2026-12-15 20:07 · Zeit
 
-Fotografie: Bilder des Tages
-https://www.zeit.de/news/2026-12/14/bilder-des-tages
+Bruch einer Freundschaft: Der Hammer im Hinterzimmer
+https://www.zeit.de/gesellschaft/2026-12/bruch-freundschaft-unternehmen-berlin-verbrechen-podcast
+Zwei Freunde, ein Hähnchenimperium, ein Büro in Neukölln. Als die Freundschaft zerbricht, wird aus Streit ein Folterfall.
 
-335198 · 2026-12-14 17:02 · Zeit
+2ee316 · 2026-12-15 20:05 · Welt
 
-Mietpreisbremse: Zu teuer vermietet – und trotzdem keine Strafe?
-https://www.zeit.de/politik/2026-12/mietpreisbremse-mietrecht-kommission-nachrichtenpodcast
-Die Expertenkommission für Mietrecht legt Ergebnisse vor: Aber es fehlt eine Einigung bei Verstößen gegen die Mietpreisbremse. Warum? Und: neue Sanktionen gegen Russland.
+Hat Trump Merz als „Katastrophe“ bezeichnet? Szene sorgt für Diskussionen
+https://www.welt.de/politik/ausland/article6b1fe158f2ae1d5916e090cb/g20gipfel-hat-trump-merz-als-katastrophe-bezeichnet-szene-sorgt-fuer-diskussionen-liveticker.html
 
-4abad6 · 2026-12-14 17:01 · ZDFheute
+a7892a · 2026-12-15 20:01 · taz
 
-"Trump-Show" startet, Ideen für Mietmarkt, AfD vs. Medien
-https://www.zdfheute.de/briefing/g20-miete-afd-sachsen-anhalt-zdfheute-update-100.html
+Ulrich Siegmunds Regierungserklärung: Arbeitszwang und Abschiebungen
+https://taz.de/Ulrich-Siegmunds-Regierungserklaerung/!6238683/
 
-df58f3 · 2026-12-14 17:01 · Spiegel, Spiegel Netzwelt
+11e26c · 2026-12-15 20:00 · FAZ
 
-Microsoft-Störung: Microsoft meldet erneut Probleme mit Onlinediensten
-https://www.spiegel.de/netzwelt/web/microsoft-stoerung-microsoft-meldet-erneut-probleme-mit-onlinediensten-a-ab151c71-5713-4c7b-bfb9-9885f686d58d
-Erst vor wenigen Wochen gab es einen lang andauernden Ausfall von Microsoft-Systemen. Seit dem Montagmorgen berichten Nutzer von neuen Problemen. Nun hat sich der Konzern geäußert.
+Filz-Vorwürfe: Wie die DFB-Zentrale an Wert gewann
+https://www.faz.net/aktuell/rhein-main/frankfurt/eintracht-frankfurt-verteidigt-immobilien-deal-mit-dfb-zentrale-201777513.html
 
-d3a380 · 2026-12-14 17:00 · FAZ
+3c1e9e · 2026-12-15 19:57 · taz
 
-Bistum Mainz: Kirche fürchtet Austritte und Kaufkraftschwund
-https://www.faz.net/aktuell/rhein-main/region-und-hessen/bistum-mainz-katholische-kirche-muss-aufs-geld-achten-201773404.html
+Kein Konto für Rechtsextremisten: Sellner bekommt Schelle von der deutschen Justiz
+https://taz.de/Oberverwaltungsgericht-entscheidet-Rechtsextremist-Martin-Sellner-darf-kein-Konto-in-Deutschland-eroeffnen/!6238911/
 
-23ba3d · 2026-12-14 16:59 · Zeit
+bb2c71 · 2026-12-15 19:55 · taz
 
-Beziehungsgewalt: 47-Jährige schwer verletzt - Ex-Partner verhaftet
-https://www.zeit.de/news/2026-12/14/47-jaehrige-schwer-verletzt-ex-partner-verhaftet
+Am Rand des G20-Gipfels: Sie schütteln sich wieder die Hände
+https://taz.de/Indien/!6238722/
 
-18047f · 2026-12-14 16:58 · Zeit
+5e75a6 · 2026-12-15 19:53 · Spiegel
 
-Kritik aus Frankreich: Französische Region pausiert Sachsen-Anhalt-Partnerschaft
-https://www.zeit.de/news/2026-12/14/franzoesische-region-pausiert-sachsen-anhalt-partnerschaft
+Schnalstal in Südtirol: Zehnjähriger Junge stirbt bei Skiunfall in Südtirol
+https://www.spiegel.de/panorama/schnalstal-in-suedtirol-zehnjaehriger-junge-stirbt-bei-skiunfall-in-suedtirol-a-c1bf454e-1a78-477e-b159-ab6040539051
+Ein zehnjähriger Junge aus Polen ist beim Skifahren in Südtirol von der Piste abgekommen und offenbar fast 100 Meter tief auf einen Felsen gestürzt. Für das Kind kam jede Hilfe zu spät.
 
-dee523 · 2026-12-14 16:58 · Zeit
+1ba30f · 2026-12-15 19:53 · Spiegel, Spiegel Wirtschaft
 
-Kreis Ravensburg: Fahrer lässt Wagen bergen und flüchtet vom Unfallort
-https://www.zeit.de/news/2026-12/14/fahrer-laesst-wagen-bergen-und-fluechtet-vom-unfallort
+Meta: Frankreich verhängt 275 Millionen Euro Strafe gegen US-Konzern
+https://www.spiegel.de/wirtschaft/meta-frankreich-verhaengt-275-millionen-euro-strafe-gegen-us-konzern-a-2f1cb100-45fc-415c-bb77-82af45591b9b
+Der Techriese Meta hat nach Ansicht der französischen Wettbewerbsbehörde Werbeunternehmen den Zugang zu Daten verweigert oder erschwert. Die Behörde setzt eine Strafe in Höhe von über einer Viertelmilliarde Euro an.
 
-3621c5 · 2026-12-14 16:57 · Zeit
+021d8d · 2026-12-15 19:52 · taz
 
-Friedrich Merz: Bundeskanzler Merz sagt geplante Regierungserklärung kurzfristig ab
-https://www.zeit.de/politik/deutschland/2026-12/friedrich-merz-regierungserklaerung-absage-philipp-amthor-gruene
-Eigentlich sollte CDU-Kanzler Merz am Mittwoch eine Regierungserklärung im Bundestag abgeben – der Termin wurde aber abgesagt. Kritik kommt von den Grünen.
+Kehrtwende vom EU-Parlament: Im Rückwärtsgang zum Verbrenner-Aus-Aus
+https://taz.de/EU-Parlament-Im-Rueckwaertsgang-zum-Verbrenner-Aus-Aus/!6238723/
 
-8b5cf3 · 2026-12-14 16:55 · Zeit
+874c54 · 2026-12-15 19:52 · taz
 
-Diebstahl in Vorweihnachtszeit: Limburger Jesusfigur wieder da - «Kleines Weihnachtswunder»
-https://www.zeit.de/news/2026-12/14/limburger-jesusfigur-ist-wieder-da
+Prozess gegen Patricia Schlesinger: „Wir verdienen sehr viel Geld, dafür muss man was leisten“
+https://taz.de/Prozess-gegen-Patricia-Schlesinger/!6238828/
 
-d42309 · 2026-12-14 16:53 · FAZ
+3a273c · 2026-12-15 19:47 · taz
 
-„Überfällig“: Opfer des 7. Oktober begrüßen Untersuchung mit „Ergriffenheit und Schmerz“
-https://www.faz.net/aktuell/politik/ausland/israel-opfer-des-7-oktober-begruessen-untersuchungskommission-201774184.html
+Fahrradfahren im Winter: In der Straßenverkehrsnahrungskette ganz unten
+https://taz.de/Fahrradfahren-im-Winter/!6234332/
 
-2e595e · 2026-12-14 16:53 · Tagesschau
+9ff778 · 2026-12-15 19:45 · Tagesschau
 
-Putin kündigt mehrere Feuerpausen im Krieg gegen die Ukraine an
-https://www.tagesschau.de/ausland/europa/russland-feuerpause-feiertage-ukraine-100.html
+Bundesgerichtshof: Teilerfolg für Bund im Corona-Maskenstreit
+https://www.tagesschau.de/inland/innenpolitik/corona-maskenbeschaffung-bgh-100.html
 
-35d47e · 2026-12-14 16:50 · Welt
+629451 · 2026-12-15 19:45 · taz
 
-SPD-Frauen fordern weibliche Doppelspitze mit Manuela Schwesig
-https://www.welt.de/politik/deutschland/article6b2002273ac23b09761a4c46/spd-frauen-fordern-weibliche-doppelspitze-mit-manuela-schwesig.html
+„Dune: Part Three“: Zum Glück ist da der Wurm drin
+https://taz.de/Dune-Part-Three-mit-Timothee-Chalamet-und-Zendaya-Pure-Kinosinnlichkeit/!6237199/
 
-d9eb55 · 2026-12-14 16:50 · Tagesschau
+75be1a · 2026-12-15 19:40 · ZDFheute
 
-Gibt es Grenzen für die AfD-Kulturpolitik in Sachsen-Anhalt?
-https://www.tagesschau.de/inland/innenpolitik/afd-kulturpolitik-100.html
+Merz: "Wir alle sind gut beraten, jetzt mal durchzuatmen"
+https://www.zdfheute.de/politik/ausland/merz-g20-ukraine-putin-trump-afd-100.html
 
-156fb9 · 2026-12-14 16:50 · Welt
+bf26f5 · 2026-12-15 19:37 · FAZ
 
-„Wir sind entsetzt“ – Pfadfinder kritisieren Verbot von Regenbogenfahnen im Kölner Dom
-https://www.welt.de/vermischtes/article6b1fe5a5f2ae1d5916e09180/koelner-dom-wir-sind-entsetzt-und-wuetend-pfadfinder-kritisieren-verbot-von-regenbogenfahnen.html
+österreich: Freispruch für Siegfried Wolf
+https://www.faz.net/aktuell/wirtschaft/unternehmen/siegfried-wolf-freigesprochen-was-der-korruptionsprozess-ueber-oesterreichs-eliten-enthuellt-201777875.html
 
-73c901 · 2026-12-14 16:50 · FAZ
+0de04a · 2026-12-15 19:34 · FAZ
 
-Weltraummission GAIA: Der Himmel voller funkelnder Schätze
-https://www.faz.net/aktuell/wissen/weltraum/neueste-gaia-daten-2-8-milliarden-himmelsobjekte-beobachtet-darunter-schwarze-loecher-accg-201730905.html
+Palast von Westminster: Ein Parlament fällt auseinander
+https://www.faz.net/aktuell/politik/ausland/der-palace-of-westminster-muss-saniert-werden-doch-das-verschlingt-milliarden-201759294.html
 
-12f7d5 · 2026-12-14 16:49 · Zeit
+4089e4 · 2026-12-15 19:31 · Welt
 
-Krise des Lesens: Ist Lesen das neue Latein?
-https://www.zeit.de/feuilleton/2026-12/lesen-krise-statussymbol-feuilleton-podcast
-Das Buch war mal Wissensquelle, jetzt ist es ein Statussymbol. Wie konnte es so weit kommen? Und welche Mitschuld tragen wir Podcaster daran?
+Räumung von besetztem Haus in Berlin eskaliert – Polizei übergibt vier Wohnungen an Eigentümer
+https://www.welt.de/politik/deutschland/article6b20d74cf68742fe093ef8e1/berlin-rigaer-strasse-raeumung-von-besetztem-haus-eskaliert-polizei-uebergibt-vier-wohnungen-an-eigentuemer.html
 
-69cb97 · 2026-12-14 16:49 · ZDFheute
+8f7034 · 2026-12-15 19:31 · taz
 
-GTA-Erscheinungstag: Junge Männer häufiger krankgeschrieben
-https://www.zdfheute.de/panorama/gta-grand-theft-auto-vi-krankschreibung-junge-maenner-100.html
+Haushaltssperre in Sachsen-Anhalt: Frauenhäusern und Beratungsstellen droht das Aus
+https://taz.de/Haushaltssperre-in-Sachsen-Anhalt/!6238919/
 
-d98b9c · 2026-12-14 16:47 · taz
+d981b7 · 2026-12-15 19:26 · Tagesschau
 
-Nach 5 Jahren in Haft: Vietnamesischer Dissident darf nach Deutschland
-https://taz.de/Nach-5-Jahren-in-Haft/!6238337/
+Tarifkonflikt bei VW: Zweite Verhandlungsrunde endet ohne Ergebnis
+https://www.tagesschau.de/inland/regional/sachsen/demo-proteste-volkswagen,vw-tarifverhandlungen-108.html
 
-57c6cf · 2026-12-14 16:46 · Zeit
+3f40bb · 2026-12-15 19:22 · FAZ
 
-Großbritannien: Britische Abgeordnete fordern Polizeischutz für Prinz Harry
-https://www.zeit.de/politik/ausland/2026-12/prinz-harry-polizeischutz-grossbritannien-mike-tapp-shabana-mahmood
-Mehrere Abgeordnete wollen Prinz Harry Polizeischutz gewähren. Das Innenministerium hatte eine entsprechende Bitte Harrys nach der Rückkehr nach Großbritannien abgelehnt.
+Schrumpfkurs: Europas Topkanzleien verlieren reihenweise Anwälte
+https://www.faz.net/aktuell/wirtschaft/europas-grosskanzleien-schrumpfen-acht-der-top-10-verlieren-anwaelte-201778604.html
 
-324a1a · 2026-12-14 16:43 · Spiegel
+5ef230 · 2026-12-15 19:14 · FAZ
 
-Kalifornien: Haus fliegt mit 609 Ballons auf 3726 Meter
-https://www.spiegel.de/panorama/kalifornien-haus-fliegt-mit-609-ballons-auf-3726-meter-a-ada259e0-be4b-4864-a086-9d90b04582a5
-Würden Sie einsteigen? In Kalifornien ist ein Haus über den Himmel geschwebt, das von 609 Heliumballons getragen wurde, eine Hommage an den Pixar-Film »Oben«. Mit an Bord: ein Deutscher aus Moers.
+Liveblog Nahost: Israels Außenminister Lapid kritisiert Gewalt durch Siedler
+https://www.faz.net/aktuell/politik/ausland/liveblog-nahost-israels-aussenminister-lapid-kritisiert-gewalt-durch-siedler-faz-200583539.html
 
-a24171 · 2026-12-14 16:38 · Welt
+bd8928 · 2026-12-15 19:14 · FAZ
 
-Lawrow fehlt bei Familienfoto – Europäer wollen Putin zur Rede stellen
-https://www.welt.de/politik/ausland/article6b1fe158f2ae1d5916e090cb/g20gipfel-lawrow-fehlt-bei-familienfoto-europaeer-wollen-putin-zur-rede-stellen-liveticker.html
+Mehr Infektionen: Die Erkältungswelle nimmt Fahrt auf
+https://www.faz.net/aktuell/rhein-main/region-und-hessen/erkaeltungen-und-corona-infektionen-anstieg-aber-werte-bleiben-unter-vorjahresniveau-201777851.html
 
-7744c5 · 2026-12-14 16:38 · taz
+fac2fd · 2026-12-15 19:09 · Welt
 
-Israels Ex-Regierung in der Opposition: Die Schande
-https://taz.de/Israels-Ex-Regierung-in-der-Opposition/!6238429/
+Schwesig liegt in Umfrage bei Kanzler-Frage klar vor Merz
+https://www.welt.de/politik/deutschland/article6b164a5633e2a8e9010e02d4/spd-und-cdu-csu-schwesig-liegt-in-umfrage-bei-kanzler-frage-klar-vor-merz-liveticker.html
 
-361598 · 2026-12-14 16:36 · Zeit
+278e29 · 2026-12-15 19:06 · Tagesschau
 
-Umweltfolgen von Medikamenten: Nur ein Bruchteil dringt in die Haut ein
-https://www.zeit.de/gesundheit/2026-12/umweltfolgen-medikamenten-wirkstoff-diclofenac-gewaesser
-Viele Medikamente gelangen in die Umwelt und schaden ihr. Diclofenac, Wirkstoff im Voltaren-Gel, ist besonders schlimm. Wie sich die Umweltschäden verhindern lassen.
+Steuererleichterung und Arbeitsrecht: Regierung vertagt Reformen
+https://www.tagesschau.de/inland/innenpolitik/steuerreform-108.html
 
-c3dedf · 2026-12-14 16:35 · Tagesschau
+591366 · 2026-12-15 19:03 · ZDFheute
 
-Wehrdienst: Erstes Musterungszentrum in Schwerin eröffnet
-https://www.tagesschau.de/inland/regional/mecklenburgvorpommern/wehrdienst-erstes-musterungszentrum-in-schwerin-eroeffnet,wehrdienst-162.html
+Auf diese NGOs hat es Siegmund in Sachsen-Anhalt abgesehen
+https://www.zdfheute.de/politik/deutschland/siegmund-afd-ngo-foerderung-streichen-100.html
 
-495ed3 · 2026-12-14 16:35 · SZ Politik
+5aeae3 · 2026-12-15 19:02 · SZ Politik
 
-Glosse: Das Streiflicht: Verjubelt euer Vermögen, solange ihr könnt
-https://www.sueddeutsche.de/politik/streiflicht-skiing-erben-verjubeln-eltern-li.3595568
-Die jungen Leute rechnen fest mit dem Erbe ihrer Eltern. Aber es gibt bei den Alten einen neuen Trend, das Geld schon zu Lebzeiten auszugeben. Und das passende Wort steht auch schon bereit.
+Newsblog zu KI: EU-Kommission will Kündigung durch KI verbieten
+https://www.sueddeutsche.de/politik/ki-newsblog-eu-kommission-kuendigung-li.3593860
+Algorithmen sollen nicht darüber entscheiden dürfen, ob Beschäftigte entlassen werden, schlägt die Brüsseler Behörde vor.
 
-596e6b · 2026-12-14 16:35 · Welt
+796de6 · 2026-12-15 19:01 · Welt
 
-Wenn die Deutsche Umwelthilfe die einzige grün geführte Regierung beim Klimaschutz vorführt
-https://www.welt.de/politik/deutschland/plus6b1bb807dada07c247d81477/erfolgreiche-klage-wenn-die-deutsche-umwelthilfe-die-einzige-gruen-gefuehrte-regierung-beim-klimaschutz-vorfuehrt.html
+Steuerstreit sichert den Handwerkerbonus – und schadet Millionen Arbeitnehmern
+https://www.welt.de/wirtschaft/plus6b21444104944194581be1ed/verschobene-reform-steuerstreit-sichert-den-handwerkerbonus-und-schadet-millionen-arbeitnehmern.html
 
-993cb5 · 2026-12-14 16:33 · FAZ
+313e89 · 2026-12-15 18:53 · Tagesschau
 
-Mehr junge Besucher: Viele Abendgäste auf Hessens Weihnachtsmärkten
-https://www.faz.net/aktuell/rhein-main/region-und-hessen/hessens-weihnachtsmaerkte-viele-besucher-kommen-nach-einbruch-der-dunkelheit-201773644.html
+EU-Parlament will "Verbrenner-Aus" aufweichen
+https://www.tagesschau.de/ausland/europa/eu-parlament-verbrenner-aus-106.html
 
-abd123 · 2026-12-14 16:32 · taz
+254bb3 · 2026-12-15 18:53 · FAZ
 
-Hybride Kriegsführung im Ostseeraum: Prorussische Saboteure im Grenzgebiet
-https://taz.de/Hybride-Kriegsfuehrung-im-Ostseeraum/!6238019/
+Raumfahrt: Europas Astronauten sollen künftig eigenständig ins All
+https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/raumfahrtbehoerde-esa-europaeische-astronauten-sollen-kuenftig-eigenstaendig-ins-all-201779016.html
 
-b403fb · 2026-12-14 16:31 · Zeit
+7437a3 · 2026-12-15 18:49 · ZDFheute
 
-Öffentlich-rechtlicher Rundfunk: BSW will Kündigung der Medienstaatsverträge Sachsen-Anhalts zustimmen
-https://www.zeit.de/politik/deutschland/2026-12/sachsen-anhalt-bsw-will-kuendigung-der-medienstaatsvertraege-zustimmen
-Das BSW will der AfD-Minderheitsregierung zu einer Mehrheit für die Kündigung der Medienstaatsverträge verhelfen. Ob der Vorstoß rechtens ist, ist umstritten.
+Berliner Polizei räumt Wohnungen an der Rigaer Straße
+https://www.zdfheute.de/politik/deutschland/rigaer-strasse-94-raeumung-berlin-100.html
 
-e23bc4 · 2026-12-14 16:30 · SZ Politik
+ba1433 · 2026-12-15 18:47 · ZDFheute
 
-Podcast: „Auf den Punkt“: Armutsrisiko Miete – und was die Regierung dagegen tun will
-https://www.sueddeutsche.de/politik/armutsrisiko-miete-regierung-sz-podcast-auf-den-punkt-li.3595786
-Die Koalition versucht mit drei Maßnahmen, die hohen Mieten in den Griff zu bekommen. Reichen die aus?
+Édouard Philippe: "Deutschland wichtigster Partner in Europa"
+https://www.zdfheute.de/politik/ausland/frankreich-praesident-wahl-edouard-philippe-interview-100.html
 
-daea7b · 2026-12-14 16:27 · ZDFheute
+9a4d96 · 2026-12-15 18:42 · Welt
 
-Wetter bleibt teils ungemütlich
-https://www.zdfheute.de/panorama/wetter-schnee-eis-regen-winter-100.html
+Selten anwesend – Linke-Chefin Schwerdtner wird im Haushaltsausschuss ausgetauscht
+https://www.welt.de/politik/deutschland/article6b21742e0a225cf940a832d3/bundestag-selten-anwesend-linke-chefin-schwerdtner-wird-im-haushaltsausschuss-ausgetauscht.html
 
-5e0bfa · 2026-12-14 16:27 · taz
+67fc68 · 2026-12-15 18:38 · n-tv Politik
 
-Öffentlicher Rundfunk in Sachsen-Anhalt: BSW will Kündigung der Medienstaatsverträge zustimmen
-https://taz.de/Sachsen-Anhalt-BSW-will-Kuendigung-der-Medienstaatsvertraege-zustimmen/!6238526/
+"Vor 25 Jahren mal campen": Siegmund belächelt Kritik an Neonazi-Vergangenheit von Minister Nothdurft
+https://www.n-tv.de/politik/Siegmund-belaechelt-Kritik-an-Neonazi-Vergangenheit-von-Minister-Nothdurft-id31649598.html
 
-cd58f5 · 2026-12-14 16:26 · Welt
+a834ed · 2026-12-15 18:38 · FAZ
 
-„Grenzt an Frechheit“ – Kritik an Erhöhung der Abgeordneten-Diäten in Rheinland-Pfalz
-https://www.welt.de/politik/deutschland/article6b1ff64e0a225cf940a8139e/rheinland-pfalz-grenzt-an-frechheit-kritik-an-erhoehung-der-abgeordneten-diaeten.html
+Ecpunkte im Kabinett: Das zähe Ringen um Dobrindts Plan zum Schutz vor Vergesellschaftung
+https://www.faz.net/aktuell/wirtschaft/immobilien-wohnen/mieten-vermieten/investitionsschutzgesetz-bundesregierung-bremst-vergesellschaftungsplaene-in-berlin-201777242.html
 
-e05205 · 2026-12-14 16:25 · Spiegel, Spiegel Ausland
+0b3d34 · 2026-12-15 18:33 · Spiegel
 
-Iran: Ex-Präsident Mohammed Chatami fordert Reformen
-https://www.spiegel.de/ausland/iran-ex-praesident-mohammed-chatami-fordert-reformen-a-49c40b37-36dc-4abc-ab82-63c5ff213765
-Mohammed Chatami galt als reformorientierter Präsident. In einer Rede forderte der iranische Politiker nun offenbar erneut einen anderen Kurs seines Landes. Das Land solle sich zu demokratischen Prinzipien bekennen.
+München: Wolfgang Pichler muss im Restaurant leiser Schnitzel klopfen – das steckt dahinter
+https://www.spiegel.de/panorama/schnitzelstreit-in-muenchen-wolfgang-pichler-muss-im-restaurant-waldfee-leiser-klopfen-a-f0094966-a2ee-4c65-998e-92282528b9d2
+Weil in einem Restaurant Schnitzel zu laut geklopft werden, beschweren sich die Nachbarn. Nun gibt es ein Urteil des Verwaltungsgerichts. Dem SPIEGEL erzählt Gastronom Wolfgang Pichler, wie er den Lärm eindämmt.
 
-f81745 · 2026-12-14 16:16 · SZ Topthemen, SZ Eilmeldungen, SZ Politik
+af31af · 2026-12-15 18:31 · Spiegel, Spiegel Wirtschaft
 
-Newsblog zu Sachsen-Anhalt: BSW unterstützt die Kündigung der Medienstaatsverträge
-https://www.sueddeutsche.de/politik/sachsen-anhalt-wahl-2026-live-news-bsw-medienstaasvertrag-kuendigung-antrag-afd-li.3591920
-Fraktionschef Schulze bestätigt Journalisten, dass seine Partei einem entsprechenden Antrag der AfD im Landtag am Mittwoch zustimmen will.
+RBB-Prozess: Auftritt Dagmar Reim beim Patricia-Schlesinger-Prozess
+https://www.spiegel.de/wirtschaft/rbb-prozess-auftritt-dagmar-reim-beim-patricia-schlesinger-prozess-a-fdc29763-aa03-4f7d-a6e4-f72eab6e4484
+Im Prozess gegen Ex-RBB-Intendantin Patricia Schlesinger hat deren Vorgängerin Dagmar Reim ausgesagt. Es ging um ein gemeinsames Abendessen und das Vergütungssystem des Senders.
 
-9751b3 · 2026-12-14 16:14 · Spiegel
+c66a10 · 2026-12-15 18:31 · Spiegel
 
-Corleone, Sizilien: Gemeinde will Mafia-Touren auf den Friedhof verbieten
-https://www.spiegel.de/panorama/justiz/corleone-sizilien-gemeinde-will-mafia-touren-auf-den-friedhof-verbieten-a-df84d61c-d982-47c0-a5ba-4db5f421338d
-Bis zu 500 Euro könnten Selfies am Grab von Mafiaboss Totò Riina künftig kosten: Der Bürgermeister von Corleone will dagegen vorgehen, dass der Friedhof Ziel touristischer Führungen ist. TikTok befeuerte das Problem demnach.
+G20-Gipfel: Friedrich Merz findet klare Worte zu Russlands Angriffskrieg
+https://www.spiegel.de/politik/g20-gipfel-friedrich-merz-findet-klare-worte-zu-russlands-angriffskrieg-a-0be0e8af-125b-4feb-bb73-740f2978a657
+Rüffel für Russland: In Florida fand der Kanzler Worte, die international auf Anerkennung stießen. Was kann Friedrich Merz vom G20-Gipfel mit nach Hause nehmen? Eindrücke von SPIEGEL-Redakteurin Marina Kormbaki.
 
-c1e754 · 2026-12-14 16:13 · taz
+c0f28e · 2026-12-15 18:30 · FAZ
 
-Neues Musterungszentrum in Schwerin: Die Vermessung der Wehrfähigkeit
-https://taz.de/Neues-Musterungszentrum-in-Schwerin/!6238387/
+Bildungsforum Griesheim: Schulcampus mit grünem Vorplatz
+https://www.faz.net/aktuell/rhein-main/frankfurt/bildungsforum-griesheim-berliner-architekturbuero-gewinnt-wettbewerb-201777660.html
 
-bc9df7 · 2026-12-14 16:09 · Spiegel
+727e26 · 2026-12-15 18:21 · taz
 
-Christina Block: Béla Anda spricht nur auf dem Flur über brisante Sprachnachrichten
-https://www.spiegel.de/panorama/justiz/christina-block-bela-anda-spricht-nur-auf-dem-flur-ueber-brisante-sprachnachrichten-a-a840ee14-ad82-432e-b787-6ee70af5b310
-Was sagt es über Christina Block aus, wenn sie lange vor der Entführung ihrer Kinder von einem »Kinderentführungstrupp« spricht? Ihr Berater Béla Anda verweigert vor Gericht jegliche Aussage – und erhält ein Ordnungsgeld.
+Teilräumung der Rigaer Straße 94: Politisch motivierter Polizeieinsatz
+https://taz.de/Teilraeumung-der-Rigaer94-Dieser-teure-und-martialische-Einsatz-war-unnoetig/!6233917/
 
-d2e53f · 2026-12-14 16:09 · DW Deutsch
+e66d0e · 2026-12-15 18:19 · Welt
 
-Ungarn: Wie der Geheimdienst unter Viktor Orban Kritiker überwachte
-https://www.dw.com/de/ungarn-wie-der-geheimdienst-unter-viktor-orban-kritiker-%C3%BCberwachte/a-80217875
-Ungarns Inlandsgeheimdienst überwachte Peter Magyar und zahlreiche andere Menschen offenbar ohne Rechtsgrundlage. Ein Untersuchungsbericht erhebt schwere Vorwürfe gegen den Machtapparat der früheren Orban-Regierung.
+Böhmermanns Aussagen bleiben zulässig – ZDF gewinnt erneut gegen Bundespolizist Ostermann
+https://www.welt.de/vermischtes/article6b21662104944194581be6a4/zdf-magazin-royale-boehmermanns-aussagen-bleiben-zulaessig-zdf-gewinnt-erneut-gegen-bundespolizist-ostermann.html
 
-075836 · 2026-12-14 16:08 · Welt
+2cc4f2 · 2026-12-15 18:18 · Tagesschau
 
-„Absolut inakzeptabel“ – Angriffe auf SPD-Büros vor Räumung von besetztem Haus in Berlin
-https://www.welt.de/politik/deutschland/article6b1ffc400a225cf940a814ac/berlin-absolut-inakzeptabel-angriffe-auf-spd-bueros-vor-raeumung-von-besetztem-haus.html
+Marktbericht: Der Markt bleibt angeschlagen
+https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-oracle-100.html
 
-a1a694 · 2026-12-14 16:06 · Welt
+5259e3 · 2026-12-15 18:16 · taz
 
-Forscher-Team löst 200 Jahre alten Irrtum um Grabkammer von Pharao Sahure auf
-https://www.welt.de/wissenschaft/article6b1fabf3f68742fe093ee0b6/aegypten-forscher-team-loest-200-jahre-alten-irrtum-um-grabkammer-von-pharao-sahure-auf.html
+Roy-Lichtenstein-Ausstellung Basel: Wie die Ben-Day-Dots salonfähig wurden
+https://taz.de/Roy-Lichtenstein-Ausstellung-Basel/!6238589/
 
-bcd297 · 2026-12-14 16:06 · n-tv Politik
+343c7f · 2026-12-15 18:15 · t-online
 
-Kiew will dauerhafte Feuerpause: Russland kündigt "Waffenruhe" zum Weihnachtsfest an
-https://www.n-tv.de/politik/Russland-kuendigt-Waffenruhe-zum-Weihnachtsfest-an-id31644242.html
+Schwesig kürt ihren Favoriten als Co-Chef
+https://www.t-online.de/nachrichten/deutschland/id_101578282/schwesig-kuert-ihren-favoriten-als-co-chef.html
+Im Januar wählt ein Parteitag die neue Doppelspitze der SPD. Mecklenburg-Vorpommerns Ministerpräsidentin Schwesig scheint gesetzt. Doch mit wem möchte sie selbst die Partei in Zukunft führen?
 
-da4f2d · 2026-12-14 16:05 · FAZ
+fb856c · 2026-12-15 18:15 · Spiegel, Spiegel Politik
 
-Explosion in Serbien: Hatte die Fabrik Probleme mit der Lagerung von Sprengstoff?
-https://www.faz.net/aktuell/politik/ausland/serbische-fabrik-gab-es-probleme-bei-sprengstofflagerung-201774172.html
+Sachsen-Anhalt: Was Ulrich Siegmunds erste Regierungserklärung offenbart
+https://www.spiegel.de/politik/deutschland/sachsen-anhalt-was-ulrich-siegmunds-erste-regierungserklaerung-offenbart-a-3ccf6aa4-30f3-41ef-b53f-e58a45fe99fc
+In seiner ersten Regierungserklärung hat AfD-Ministerpräsident Ulrich Siegmund eine »Koordinierungsstelle Remigration« angekündigt und die politische Konkurrenz zu Gesprächen eingeladen. Einschätzungen von SPIEGEL-Redakteur Peter Maxwill.
 
-3d3215 · 2026-12-14 16:01 · ZDFheute
+aed587 · 2026-12-15 18:14 · ZDFheute
 
-BSW unterstützt Kündigung von Medienstaatsverträgen
-https://www.zdfheute.de/politik/deutschland/bsw-afd-kuendigung-medienstaatsvertraege-sachsen-anhalt-100.html
+David Lisnard: Er will Le Pen und Mélenchon schlagen
+https://www.zdfheute.de/politik/ausland/david-lisnard-frankreich-praesidentschaftswahl-100.html
 
-834769 · 2026-12-14 15:57 · t-online
+d9b70f · 2026-12-15 18:14 · taz
 
-Mietrechtskommission legt Bericht vor – scharfe Kritik aus Opposition
-https://www.t-online.de/nachrichten/deutschland/innenpolitik/id_101575720/mietrechtskommission-legt-bericht-vor-scharfe-kritik-aus-opposition.html
-Mehr als ein Jahr lang hat die Mietrechtskommission verhandelt, herausgekommen ist ein Minimalkompromiss. Die Linke hält mit einem eigenen Gutachten dagegen.
+AfD-Regierung will Windenergie abwürgen: Erneuerbare sind ein Jobmotor für Sachsen-Anhalt
+https://taz.de/AfD-Regierung-will-erneuerbare-Energien-in-Sachsen-Anhalt-abwuergen-Das-waere-fuer-den-Arbeitsmarkt-dort-besonders-schmerzhaft/!6238726/
 
-69adf1 · 2026-12-14 15:56 · taz
+1f392d · 2026-12-15 18:13 · taz
 
-Winter ist Kuschelzeit: Wo Susi und Strolch sich küssen
-https://taz.de/Winter-ist-Kuschelzeit/!6238481/
+Finanzierung der Autobahn: Alles für die Straße
+https://taz.de/Finanzierung-der-Autobahn/!6238697/
 
-a42b7c · 2026-12-14 15:53 · t-online
+8f3540 · 2026-12-15 18:12 · taz
 
-AfD-Treffen: Von Müller-Milch bis Nordsee – Das Imperium von Theo Müller
-https://www.t-online.de/nachrichten/deutschland/innenpolitik/id_101570948/afd-treffen-von-mueller-milch-bis-nordsee-das-imperium-von-theo-mueller.html
-Theo Müller traf sich mit Sachsen-Anhalts AfD-Regierungschef Ulrich Siegmund. Es ging um die Schließung eines seiner Werke. Ein Blick auf das Imperium des Milchunternehmers – und seine Nähe zur Politik.
+Dobrindts Anti-Vergesellschaftungs-Plan: Der Union ist nicht mehr zu helfen
+https://taz.de/Dobrindts-Anti-Vergesellschaftungs-Plan/!6238841/
 
-07dcb9 · 2026-12-14 15:52 · n-tv Politik
+ed450d · 2026-12-15 18:11 · t-online
 
-Prozesse über Einkäufe von Spahn: Masken-Geschäfte: Bund zahlt mehr als 100 Millionen Euro für Anwälte
-https://www.n-tv.de/politik/Masken-Geschaefte-Bund-zahlt-mehr-als-100-Millionen-Euro-fuer-Anwaelte-id31644192.html
+USA: Trump lästert über Merz und Windkraft in Deutschland
+https://www.t-online.de/nachrichten/ausland/usa/id_101554378/usa-trump-laestert-ueber-merz-und-windkraft-in-deutschland.html
+Die Beliebtheit des USTrump verkauft Journalisten beim G20-Gipfel sein eigenes Wasser-Präsidenten verharrt am Tiefpunkt. Beim G20-Gipfel verkauft Trump Journalisten sein eigenes Wasser. Alle Nachrichten im Newsblog.
 
-ae12b0 · 2026-12-14 15:51 · FAZ
+8008dd · 2026-12-15 18:11 · Spiegel
 
-Vasseur Geht: Bei Ferrari sitzt der Chef im Cockpit
-https://www.faz.net/aktuell/sport/formel-1/formel-1-rivalitaet-der-ferrari-piloten-sorgt-fuer-fred-vasseurs-aus-201774617.html
+Bundeswehr soll Frühwarnsystem gegen ballistische Raketen bekommen
+https://www.spiegel.de/wissenschaft/technik/bundeswehr-fruehwarnsystem-im-all-soll-ballistische-raketen-frueher-erkennen-a-7d6dd83c-6f26-43f4-bdd6-3ece3db4927a
+Vom All aus sollen Raketen schon beim Start auffallen, lange bevor Radare am Boden sie sehen: Die Bundeswehr plant ein Frühwarnsystem für 2,7 Milliarden Euro. Bei anderen wichtigen Weltraumprojekten bremst der Bundestag aber.
 
-c4502e · 2026-12-14 15:50 · t-online
+bf8eea · 2026-12-15 18:10 · taz
 
-Sachsen-Anhalt: BSW stützt Kündigung des Rundfunkstaatsvertrags durch AfD
-https://www.t-online.de/nachrichten/deutschland/innenpolitik/id_101565184/sachsen-anhalt-bsw-stuetzt-kuendigung-des-rundfunkstaatsvertrags-durch-afd.html
-Die Zukunft der Ostministerpräsidenten-Konferenz ist offen. . Alle Entwicklungen im Newsblog.
+Fotografien von George Harrison: Der Sportwagen sieht tierisch aus
+https://taz.de/Fotografien-von-George-Harrison/!6237901/
 
-b61611 · 2026-12-14 15:50 · Welt
+117e51 · 2026-12-15 18:08 · Spiegel, Spiegel Politik
 
-„Immer mehr Menschen fühlen sich gegängelt“ – BSW unterstützt Kündigung von Medienstaatsverträgen
-https://www.welt.de/politik/deutschland/video6b1fffd70a225cf940a81503/afd-antrag-in-sachsen-anhalt-immer-mehr-menschen-fuehlen-sich-gegaengelt-bsw-unterstuetzt-kuendigung-von-medienstaatsvertraegen.html
+News des Tages: Ulrich Siegmunds erste Regierungserklärung, Reform des Gesundheitssystems, Spahns Maskendeals vor Gericht
+https://www.spiegel.de/politik/deutschland/news-des-tages-ulrich-siegmunds-erste-regierungserklaerung-reform-des-gesundheitssystems-spahns-maskendeals-vor-gericht-a-ff6eb0c9-dea5-4a98-b6ec-036779bdde29
+AfD-Ministerpräsident Siegmund floskelt sich durch seine erste Regierungserklärung. Die reformmüde Koalition muss das marode Gesundheitssystem retten. Und: Der Bund kommt bei Spahns Maskendeals wohl glimpflich davon. Das ist die Lage am Dienstagabend.
 
-b1f42b · 2026-12-14 15:50 · n-tv Politik
+288d82 · 2026-12-15 18:04 · taz
 
-Mehrheit so gut wie sicher: BSW will AfD-Antrag zur Kündigung der Medienstaatsverträge zustimmen
-https://www.n-tv.de/politik/BSW-will-AfD-Antrag-zur-Kuendigung-der-Medienstaatsvertraege-zustimmen-id31644431.html
+„Investitionsschutzgesetz“ von Dobrindt: Verhindert die SPD das Verhinderungsgesetz?
+https://taz.de/Investitionsschutzgesetz-von-Dobrindt/!6238699/
 
-4d36b5 · 2026-12-14 15:50 · Spiegel
+b3b982 · 2026-12-15 18:03 · Spiegel, Spiegel Politik
 
-Gewalt an Schulen: Wie häufig Prügeleien und Mobbing wirklich vorkommen
-https://www.spiegel.de/panorama/bildung/gewalt-an-schulen-wie-haeufig-pruegeleien-und-mobbing-wirklich-vorkommen-a-bc30ab5f-2655-4a7e-8e54-4c2eac781146
-Gewalt an Schulen macht Schlagzeilen und belastet Kinder, Eltern und Lehrkräfte. Eine Recherche über das Ausmaß, die Ursachen und den Mythos, Schülerinnen und Schüler würden immer brutaler.
+AfD in Sachsen-Anhalt: Träumte Siegmunds Justizminister einst vom »nationalen Sozialismus«?
+https://www.spiegel.de/politik/deutschland/afd-in-sachsen-anhalt-traeumte-siegmunds-justizminister-einst-vom-nationalen-sozialismus-a-cf37190a-4ec4-44c1-8338-5a3cea6d13af
+Alte Neonazi-Chats führen zum neuen Justizminister in Sachsen-Anhalt: Der AfD-Politiker Bennet Brämer soll nach SPIEGEL-Recherchen indizierte Rechtsrock-CDs im Internet angeboten und vom Regierungssturz fabuliert haben.
 
-22bc7f · 2026-12-14 15:50 · FAZ
+cf97f8 · 2026-12-15 18:03 · Spiegel, Spiegel Politik
 
-Business-Ticker: Land erwägt Radweg nach Sylt
-https://www.faz.net/aktuell/wirtschaft/unternehmen/business-liveticker-land-erwaegt-radweg-nach-sylt-faz-200452404.html
+AfD: Das sind die neuen Belege des Verfassungsschutzes zur AfD
+https://www.spiegel.de/politik/deutschland/afd-das-sind-die-neuen-belege-des-verfassungsschutzes-zur-afd-a-e30dcd8a-f07d-4559-a487-c47c6fccf743
+Ist die AfD »gesichert rechtsextremistisch«? Darüber muss bald ein Gericht entscheiden. Der Verfassungsschutz hat nun auf 682 Seiten weitere Belege geliefert – darunter Sätze über »Vaterlandsverräter« und »Systemnutten«.
 
-328a0b · 2026-12-14 15:49 · n-tv Politik
+7dd7a9 · 2026-12-15 18:03 · taz
 
-Polizei setzt auf Fußfesseln: Weihnachtsmarkt-Verbot für islamistische Gefährder in Berlin
-https://www.n-tv.de/politik/Weihnachtsmarkt-Verbot-fuer-islamistische-Gefaehrder-in-Berlin-id31643617.html
+Deutsche Migrationspolitik: Sammelabschiebung in die Ukraine
+https://taz.de/Deutsche-Migrationspolitik/!6238885/
 
-6dcc2c · 2026-12-14 15:48 · Welt
+932c9a · 2026-12-15 18:01 · taz
 
-Gadi, der Profi
-https://www.welt.de/debatte/plus6b1fc6a33ac23b09761a4278/israels-neuer-premier-gadi-der-profi.html
+G20-Gipfel in Miami: Trump-Show mit deutschem Party-Crasher
+https://taz.de/G20-Gipfel-in-Miami/!6238713/
 
-b89e13 · 2026-12-14 15:48 · DW Deutsch
+e5b92f · 2026-12-15 17:58 · FAZ
 
-E-Mobilität: Wo bleiben Deutschlands Autobauer?
-https://www.dw.com/de/e-mobilit%C3%A4t-wo-bleiben-deutschlands-autobauer/a-80197551
-Die deutsche Autoindustrie scheint den Anschluss in der E-Mobilität zu verpassen - obwohl noch nie so viele E-Autos zugelassen wurden. Jetzt gilt es, einen Platz in der Wertschöpfungskette zu finden. Aber wo?
+Peter Kurth: Liberal gestartet, radikal gelandet
+https://www.faz.net/aktuell/politik/inland/sachsen-anhalt-wer-ist-finanzminister-peter-kurth-201777486.html
 
-83b38b · 2026-12-14 15:47 · FAZ
+6e6e6d · 2026-12-15 17:58 · DW Deutsch
 
-Mitten in Düsseldorf: Lange Haftstrafen für Mordanschlag im Drogenkrieg
-https://www.faz.net/aktuell/gesellschaft/kriminalitaet/mordanschlag-in-duesseldorf-zwoelf-jahre-haft-im-bandenkrieg-201774682.html
+Krieg im Sudan, eine internationale und humanitäre Tragödie
+https://www.dw.com/de/krieg-im-sudan-eine-internationale-und-humanit%C3%A4re-trag%C3%B6die/a-80230531
+Der Krieg im Sudan verschärft die humanitäre Katastrophe im Land. Zugleich wächst der Einfluss ausländischer Akteure: Die Emirate, Äthiopien, Libyen und Russland verfolgen eigene Interessen.
 
-c0ba21 · 2026-12-14 15:45 · DW Deutsch
+76d46a · 2026-12-15 17:57 · FAZ
 
-Evangelischer Gottesdienst am 25. Dezember 2026
-https://www.dw.com/de/evangelischer-gottesdienst-am-25-dezember-2026/a-80221514
-Der Deutschlandfunk überträgt ab 10.05 Uhr am ersten Weihnachtsfeiertag, 25. Dezember 2026, einen evangelischen Gottesdienst aus der Christuskirche in Bad Kronzingen
+Jugendprotest: Wie verlässlich sind Gefahreneinschätzungen bei Demonstrationen?
+https://www.faz.net/aktuell/rhein-main/frankfurt/verfassungsschutz-warnte-vor-genz-demo-war-die-gefahreneinschaetzung-falsch-201778097.html
 
-5de031 · 2026-12-14 15:44 · Welt
+f91197 · 2026-12-15 17:56 · t-online
 
-„Es geht schlicht darum, im Spannungsfall sofort handlungsfähig zu sein“, sagt Pistorius
-https://www.welt.de/politik/deutschland/video6b1ffacdf2ae1d5916e094a7/neues-musterungszentrum-es-geht-schlicht-darum-im-spannungsfall-sofort-handlungsfaehig-zu-sein-sagt-pistorius.html
+Trump über Teilnehmer beim G20: "Einige mag ich nicht" – Merz erhält Lob
+https://www.t-online.de/nachrichten/ausland/usa/id_101578422/trump-ueber-teilnehmer-beim-g20-einige-mag-ich-nicht-merz-erhaelt-lob.html
+Trump zieht Zwischenbilanz beim G20-Gipfel und bewundert vor allem einen: Friedrich Merz.
 
-8bb69b · 2026-12-14 15:43 · FAZ
+7280e5 · 2026-12-15 17:56 · ZDFheute
 
-Deutschland Liveblog: BSW will mit AfD für Kündigung der Medienstaatsverträge stimmen
-https://www.faz.net/aktuell/politik/inland/liveblog-politik-deutschland-soeder-bsw-will-mit-afd-fuer-kuendigung-der-medienstaatsvertraege-stimmen-faz-110093143.html
+Obduktion von "Timmy" lässt Fragen offen
+https://www.zdfheute.de/panorama/timmy-hope-buckelwal-obduktion-todesursache-unklar-100.html
 
-6c6ec5 · 2026-12-14 15:37 · FAZ
+7b8e46 · 2026-12-15 17:55 · FAZ
 
-Corona-Schulden der EU: Die Politik maximaler Ausgaben
-https://www.faz.net/aktuell/wirtschaft/was-ist-aus-den-eu-coronafonds-geworden-573-milliarden-euro-mit-gemischter-bilanz-201694400.html
+Für Privathäuser: Wo man jetzt noch einen Winterdienst findet
+https://www.faz.net/aktuell/rhein-main/wirtschaft/frankfurt-und-taunus-wo-man-jetzt-noch-einen-winterdienst-findet-201767197.html
 
-4bead7 · 2026-12-14 15:37 · FAZ
+38a1b8 · 2026-12-15 17:55 · Tagesschau
 
-Von hessenwarn zu NINA: Auch die Hessen werden nun vom Bund alarmiert
-https://www.faz.net/aktuell/rhein-main/region-und-hessen/auch-die-hessen-werden-von-2027-an-vom-bund-alarmiert-201774467.html
+Merz auf G20-Gipfel: KI, Ukraine - und ein Lob von Trump
+https://www.tagesschau.de/ausland/g20-gipfel-170.html
 
-ce0ed1 · 2026-12-14 15:32 · SZ Politik
+848775 · 2026-12-15 17:51 · t-online
 
-Pistorius in Schwerin: Erstes Musterungszentrum eröffnet
-https://www.sueddeutsche.de/politik/pistorius-in-schwerin-erstes-musterungszentrum-eroeffnet-li.3596087
+Linke macht Druck auf SPD: "eklatanter Bruch des Wahlversprechens"
+https://www.t-online.de/nachrichten/deutschland/innenpolitik/id_101577452/linke-macht-druck-auf-spd-eklatanter-bruch-des-wahlversprechens-.html
+SPD und Union ringen um das Arbeitsmarktpaket, das unter anderem längere Befristungen erlauben soll. Die Linke fordert die Regierung nun auf, das Vorhaben zu stoppen.
 
-d9589e · 2026-12-14 15:30 · SZ Topthemen, SZ Wirtschaft
+1e7730 · 2026-12-15 17:50 · Spiegel, Spiegel Ausland
 
-Wirtschaftspolitik: Siegmund scheitert an Müller – und an der Realität
-https://www.sueddeutsche.de/wirtschaft/afd-ulrich-siegmund-theo-mueller-sachsen-anhalt-kommentar-li.3595768
-Die AfD in Sachsen-Anhalt blitzt nach nicht mal einer Woche an ihrem vermeintlichen Verbündeten Theo Müller ab. Das zeigt: Die Partei ist wirtschaftspolitisch blank.
+Israel: Gadi Eisenkot ist erst ein paar Tage im Amt, setzt aber schon Zeichen
+https://www.spiegel.de/ausland/israel-gadi-eisenkot-ist-erst-ein-paar-tage-im-amt-setzt-aber-schon-zeichen-a-f882f10e-d35c-410f-ac94-a25f4d438cd5
+Israels Regierung unter Premier Eisenkot klingt schon in den ersten Tagen anders als die Vorgänger. Kann der Neue die Schäden reparieren, die Netanyahu hinterlassen hat?
 
-5e66c3 · 2026-12-14 15:30 · t-online
+73a37f · 2026-12-15 17:50 · Spiegel
 
-Alice Weidel: Außenminister von Polen greift AfD-Chefin scharf an
-https://www.t-online.de/nachrichten/deutschland/aussenpolitik/id_101575866/alice-weidel-aussenminister-von-polen-greift-afd-chefin-scharf-an.html
-Polens Außenminister Sikorski wütet über AfD-Chefin Alice Weidel. Auslöser sind Debatten über alliierte Bombardierungen und die NS-Erinnerungskultur.
+Russische Interkontinentalrakete Sarmat: Was hat Wladimir Putin von der Riesenrakete?
+https://www.spiegel.de/wissenschaft/technik/russische-interkontinentalrakete-sarmat-was-hat-wladimir-putin-von-der-riesenrakete-a-d01e7c0c-6bfa-4a88-a7d9-200334653521
+Die Interkontinentalrakete Sarmat gilt als Prestigeprojekt des russischen Militärs und wurde angeblich bereits in den Dienst gestellt. Berichte über Pannen nähren Zweifel an Moskaus Version über die technischen Fähigkeiten der Waffe.
 
-cbdc8c · 2026-12-14 15:27 · Tagesschau
+83919f · 2026-12-15 17:49 · SZ Topthemen
 
-Auch Berliner Senatskanzlei von Hackerangriff im August betroffen
-https://www.tagesschau.de/inland/regional/berlin/berlin-hackerangriff-senatskanzlei-100.html
+Niederlage für Stadtverwaltung: Nürnberg darf Automaten-Supermärkte nicht zusperren
+https://www.sueddeutsche.de/bayern/nuernberg-automaten-supermaerkte-bayerischer-verwaltungsgerichtshof-oeffnungsverbot-laermschutz-li.3596915
+Die Stadtverwaltung will den Lärm in der Altstadt reduzieren - und hat an Sonn- und Feiertagen den nächtlichen Betrieb von Automaten-Supermärkten verboten. Doch das Verbot hält nicht.
 
-a81d2e · 2026-12-14 15:26 · FAZ
+6eb7c2 · 2026-12-15 17:45 · SZ Politik
 
-Spanien nach Wahl: Die Konservativen tun so, als ob sie schon regieren
-https://www.faz.net/aktuell/politik/ausland/spanien-pp-stellt-pedro-sanchez-93-forderungen-vor-regierungswechsel-201773912.html
+SZ am Abend: Nachrichten vom 15. Dezember 2026
+https://www.sueddeutsche.de/politik/news-afd-sachsen-anhalt-siegmund-regierungserklaerung-gesundheitsreform-raeumung-rigaer-strasse-berlin-li.3596914
+Was heute wichtig war.
 
-43b084 · 2026-12-14 15:23 · SZ Politik
+5ef33e · 2026-12-15 17:44 · SZ Topthemen
 
-SPD: Die Sozialdemokraten haben jetzt eine Standleitung nach Schwerin
-https://www.sueddeutsche.de/politik/spd-manuela-schwesig-hubertus-heil-parteivorsitz-mecklenburg-vorpommern-li.3595784
-Namen gibt es einige für die neue SPD-Führung – verkompliziert wird alles durch ein Veto gegen Hubertus Heil. Aber Manuela Schwesig kann das überstimmen. Einiges spricht dafür, dass sie es tun wird.
+Meteorologie: Bringt der Super El Niño einen super Winter?
+https://www.sueddeutsche.de/wissen/el-nino-polarwirbel-winter-schnee-alpen-li.3596048
+Der Super El Niño wird reichlich Schnee in den Alpen bringen – zumindest sind davon viele Skifahrer überzeugt und freuen sich auf eine tolle Saison. Doch es gibt einen Haken.
 
-ee35fa · 2026-12-14 15:23 · Tagesschau
+187348 · 2026-12-15 17:41 · t-online
 
-Südafrika von G20-Gipfel ausgeladen: Frust beim Gründungsmitglied
-https://www.tagesschau.de/ausland/afrika/suedafrika-gipfel-industriestaaten-ausschluss-100.html
+Sachsen-Anhalt: Bund will bei Kulturförderung einspringen, wenn AfD kürzt
+https://www.t-online.de/nachrichten/deutschland/innenpolitik/id_101565184/sachsen-anhalt-bund-will-bei-kulturfoerderung-einspringen-wenn-afd-kuerzt.html
+Die Zukunft der Ostministerpräsidenten-Konferenz ist offen. Alle Entwicklungen im Newsblog.
 
-327651 · 2026-12-14 15:22 · FAZ
+864f08 · 2026-12-15 17:40 · n-tv Politik
 
-Nach Streit im Zug: Geldstrafe für Schauspieler Omar Sy wegen Beleidigung
-https://www.faz.net/aktuell/gesellschaft/kriminalitaet/omar-sy-wegen-beleidigung-verurteilt-2000-euro-strafe-nach-zugstreit-201774892.html
+Indirekte Botschaft an Trump: Merz kritisiert G20-Teilnehmer für ungerechtfertigte Zölle
+https://www.n-tv.de/politik/Merz-kritisiert-G20-Teilnehmer-fuer-ungerechtfertigte-Zoelle-id31649178.html
 
-c401d3 · 2026-12-14 15:21 · DW Deutsch
+407335 · 2026-12-15 17:39 · n-tv Politik
 
-Was Einsamkeit - nicht nur - zu Weihnachten mit uns macht
-https://www.dw.com/de/was-einsamkeit-nicht-nur-zu-weihnachten-mit-uns-macht/a-80203598
-Einsam zu sein, ist nie ein schön. Doch gerade zu Weihnachten kann dieser Zustand besonders schmerzen. Warum Einsamkeit uns alle betrifft und was sich dagegen tun lässt.
+Tausende sollen zurückkehren: Moskau und Kiew starten größten Gefangenenaustausch seit 2022
+https://www.n-tv.de/politik/Moskau-und-Kiew-starten-groessten-Gefangenenaustausch-seit-2022-id31649264.html
 
-5fb971 · 2026-12-14 15:20 · Spiegel, Spiegel Ausland
+506e67 · 2026-12-15 17:38 · n-tv Politik
 
-Pakistan: Bewaffnete töten zwei Impfhelfer
-https://www.spiegel.de/ausland/pakistan-bewaffnete-toeten-zwei-impfhelfer-a-39a5f9e8-d727-411e-b02c-061cd92fff72
-Seit Jahren werden Impfhelfer in Pakistan immer wieder Ziel von Angriffen. Nun kamen zwei von ihnen ums Leben. Zuvor war bereits ein Polizist getötet worden. Eine Rolle spielen dabei auch Verschwörungstheorien.
+Schweiger verzichtet: Aiwangers Partnerin will nicht für Freie-Wähler-Spitze kandidieren
+https://www.n-tv.de/politik/Aiwangers-Partnerin-will-nicht-fuer-Freie-Waehler-Spitze-kandidieren-id31649087.html
 
-29a9f0 · 2026-12-14 15:18 · Welt
+64aac0 · 2026-12-15 17:37 · SZ Topthemen, SZ Wirtschaft
 
-„Für den US-Präsidenten steht wirtschaftlicher Erfolg im Mittelpunkt dieses Gipfels“
-https://www.welt.de/politik/ausland/video6b1ff82af68742fe093eed29/g-20-treffen-in-miami-fuer-den-us-praesidenten-steht-wirtschaftlicher-erfolg-im-mittelpunkt-dieses-gipfels.html
+Raumfahrt: Europa will im All erwachsen werden
+https://www.sueddeutsche.de/wirtschaft/esa-raumfahrt-astronautenkapsel-iss-li.3596895
+Die Esa-Länder finden die Idee einer europäischen Astronautenkapsel gut und geben Mittel frei, um die erste Entwicklung vorzubereiten. Die endgültige Entscheidung soll aber erst 2028 fallen.
 
-8cde03 · 2026-12-14 15:17 · t-online
+eff44d · 2026-12-15 17:32 · Tagesschau
 
-Wachstumsprognose: Ifo-Institut korrigiert Prognose nach unten
-https://www.t-online.de/finanzen/aktuelles/wirtschaft/id_101576464/wachstumsprognose-ifo-institut-korrigiert-prognose-nach-unten.html
-Die Münchner Wirtschaftsforscher erwarten weniger Wachstum und höhere Preise. Vor allem ein Faktor bremst die Kaufkraft der Verbraucher.
+ESA-Treffen in Rom: Europa will bei Raumfahrt unabhängiger werden
+https://www.tagesschau.de/ausland/europa/esa-raumfahrt-europa-100.html
 
-b4104f · 2026-12-14 15:17 · Welt
+e4c2b6 · 2026-12-15 17:32 · Welt
 
-Als der heutige Staatskanzlei-Chef vom „Widerstand gegen dieses verbrecherische System“ schrieb
-https://www.welt.de/politik/deutschland/plus6b1fa2af8324fcf23b743d64/siegmunds-wichtigster-mann-als-der-heutige-staatskanzlei-chef-vom-widerstand-gegen-dieses-verbrecherische-system-schrieb.html
+Mehrere Mädchen missbraucht und vergewaltigt – Polizei nimmt sechs Jugendliche fest
+https://www.welt.de/vermischtes/article6b21665404944194581be6be/schweinfurt-mehrere-maedchen-missbraucht-und-vergewaltigt-polizei-nimmt-sechs-jugendliche-fest.html
 
-c6b026 · 2026-12-14 15:15 · t-online
+a10e27 · 2026-12-15 17:32 · Welt
 
-USA-News: Berater verlassen wohl das Weiße Haus unter neuem Stabschef
-https://www.t-online.de/nachrichten/ausland/usa/id_101554378/usa-news-berater-verlassen-wohl-das-weisse-haus-unter-neuem-stabschef.html
-Der Iran meldet einen Angriff auf einen US-Stützpunkt in Kuwait – eine Reaktion auf eine mutmaßliche US-Attacke in der Straße von Hormus. Alle Nachrichten im Newsblog.
+Die nächste Revolution im Auto beginnt – und Mercedes ist schneller als Tesla
+https://www.welt.de/wirtschaft/plus6b212931f68742fe093f029e/autonomes-fahren-mercedes-noch-vor-tesla-jetzt-kommt-der-autopilot-nach-deutschland.html
 
-02e474 · 2026-12-14 15:13 · Welt
+793c74 · 2026-12-15 17:32 · t-online
 
-„Die Menschen, die uns im Alltag umgeben, sind viel skurriler, als sie das selbst wahrnehmen“
-https://www.welt.de/regionales/hamburg/article6b1ff0823ac23b09761a496c/prange-2-die-menschen-die-uns-im-alltag-umgeben-sind-viel-skurriler-als-sie-das-selbst-wahrnehmen.html
+Bundestagspolizei bekommt mehr Befugnisse: Das ändert sich jetzt
+https://www.t-online.de/nachrichten/deutschland/innenpolitik/id_101577700/bundestagspolizei-bekommt-mehr-befugnisse-das-aendert-sich-jetzt.html
+Mit ihren 200 Beamten ist die Bundestagspolizei die kleinste Polizeibehörde Deutschlands. Sie ist für den Schutz des Parlaments zuständig. CDU, SPD und Grüne wollen, dass die Beamten mehr Kompetenzen und Rechtssicherheit erhalten.
 
-e72aa0 · 2026-12-14 15:13 · taz
+fa4f5c · 2026-12-15 17:32 · FAZ
 
-China: Mindestens 62 Tote bei Erdbeben in Nordwestchina
-https://taz.de/Erdbeben-in-China/!6238376/
+Neue Homeoffice-Regeln: Unternehmer fürchten einen „Regulierungs-Tsunami“ der EU
+https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/quality-jobs-act-unternehmer-fuerchten-einen-regulierungs-tsunami-der-eu-201775227.html
 
-8214b5 · 2026-12-14 15:11 · Tagesschau
+c13530 · 2026-12-15 17:32 · Tagesschau
 
-Besonderes Naturschauspiel: Livestream zeigt Kegelrobben vor Helgoland
-https://www.ndr.de/fernsehen/kegelrobben-auf-helgoland-fuenf-tage-im-livestream-beobachten,robben-160.html
+tagesschau
+https://www.tagesschau.de/tagesschau/ts-82604.html
 
-77e5bd · 2026-12-14 15:07 · SZ Politik
+406a99 · 2026-12-15 17:29 · Tagesschau
 
-Krieg im Sudan: 15 Latrinen – für 12 000 Menschen
-https://www.sueddeutsche.de/politik/sudan-blue-nile-kaempfe-eskalation-flucht-li.3594327
-Der Konflikt im Sudan eskaliert, die Kämpfe im Bundesstaat Blue Nile vertreiben Hunderttausende Menschen. Schutz erhalten sie nicht. Und ein Nachbarland verstrickt sich immer tiefer in den Krieg.
+AfD gesichert rechtsextremistisch? Verfassungsschutz legt neue Belege vor
+https://www.tagesschau.de/inland/afd-einstufung-104.html
 
-e0ab69 · 2026-12-14 15:06 · Spiegel
+fb2094 · 2026-12-15 17:29 · FAZ
 
-Omar Sy in Paris zu 1000 Euro Geldstrafe verurteilt
-https://www.spiegel.de/panorama/justiz/omar-sy-in-paris-zu-1000-euro-geldstrafe-verurteilt-a-b9bde52f-1928-453d-b88d-056c1a689aec
-Ein Streit über einen nicht vorhandenen Maulkorb war eskaliert: Der Schauspieler Omar Sy ist in Paris wegen Beleidigung eines Bahnmitarbeiters verurteilt worden. Von anderen Vorwürfen wurde er freigesprochen.
+Liveblog Ukrainekrieg: Ukraine und Russland tauschen 1000 Kriegsgefangene aus
+https://www.faz.net/aktuell/politik/ukraine/ukraine-liveticker-ukraine-und-russland-tauschen-1000-kriegsgefangene-aus-faz-110683325.html
 
-fe5619 · 2026-12-14 15:05 · taz
+0aa1d7 · 2026-12-15 17:29 · t-online
 
-Streit um Wahlen in Kenia: Die Macht kommt aus den Computersystemen
-https://taz.de/Streit-um-Wahlen-in-Kenia/!6238385/
+G20-Gipfel Miami: Dieses Trump-Wasser zeigt, was falsch läuft
+https://www.t-online.de/nachrichten/deutschland/aussenpolitik/id_101577904/g20-gipfel-miami-dieses-trump-wasser-zeigt-was-falsch-laeuft.html
+Donald Trump hat den G20-Gipfel in seine Trump-Show verwandelt. Es ist bedrückend, dass er damit durchgekommen ist.
 
-3924d6 · 2026-12-14 15:05 · DW Deutsch
+562487 · 2026-12-15 17:28 · SZ Politik
 
-Meinungsfreiheit unter Druck: Wie die DW in Tansania Dialog ermöglicht
-https://www.dw.com/de/meinungsfreiheit-unter-druck-wie-die-dw-in-tansania-dialog-erm%C3%B6glicht/a-80196939
-Wo es Mut erfordern kann, die eigene Meinung offen zu sagen, bringt "Convince Me" von der DW und Star TV Menschen mit unterschiedlichen Positionen zusammen - und zeigt, wie aus Gegensätzen Kompromisse entstehen können.
+Sicherheit: Bundestagspolizei soll Parlament besser schützen können
+https://www.sueddeutsche.de/politik/sicherheit-bundestagspolizei-soll-parlament-besser-schuetzen-koennen-li.3596901
 
-255f78 · 2026-12-14 15:02 · FAZ
+3e0296 · 2026-12-15 17:28 · ZDFheute
 
-Dacia Striker: Oben wird’s stürmisch
-https://www.faz.net/aktuell/technik-motor/oben-wird-s-stuermisch-erste-fahrt-mit-dem-dacia-striker-201734571.html
+Siegmunds Hand und Kirchners Hiebe
+https://www.zdfheute.de/politik/deutschland/magdeburg-siegmund-afd-sachsen-anhalt-hand-oposition-100.html
 
-bd1003 · 2026-12-14 15:01 · taz
+9e7ad4 · 2026-12-15 17:24 · FAZ
 
-Verkauf von Nordsee-Ölfeldern: Der Öl-Dinosaurier BP sieht das Ende gekommen
-https://taz.de/BP-verkauft-von-Nordsee-Oelfelder-Der-Oel-Dinosaurier-sieht-das-Ende/!6238377/
+Wo wird gefeiert?: Vorweihnachtliche Querelen im Familienchat
+https://www.faz.net/aktuell/feuilleton/kolumnen/schlaflos/diskussion-vor-weihnachten-wo-trifft-sich-die-familie-201760889.html
 
-3d3af5 · 2026-12-14 14:58 · taz
+4a8c6d · 2026-12-15 17:23 · t-online
 
-Entführte ukrainische Kinder: Flucht aus Russlands Umerziehungslager
-https://taz.de/Entfuehrte-ukrainische-Kinder/!6234425/
+Ukraine: Geheimdienst nimmt russische Spezialeinheit hinter Front gefangen
+https://www.t-online.de/nachrichten/ukraine/id_101578386/ukraine-geheimdienst-nimmt-russische-spezialeinheit-hinter-front-gefangen.html
+Eine russische Spezialeinheit des Militärgeheimdienstes GRU erleidet nahe Saporischschja schwere Verluste. Mehrere Soldaten wurden getötet, vier weitere gefangen genommen.
 
-ea3b3b · 2026-12-14 14:58 · DW Deutsch
+dfbd95 · 2026-12-15 17:17 · Spiegel
 
-Ecuador ruft wegen El Niño den nationalen Notstand aus
-https://www.dw.com/de/ecuador-ruft-wegen-el-ni%C3%B1o-den-nationalen-notstand-aus/a-80220552
-Das Klimaphänomen El Niño fällt in diesem Jahr so stark aus, dass es die Messskala der Klimaforscher überschreitet. Und die Folgen sind schon jetzt so verheerend, dass Ecuador den Notstand ausruft.
+Comedy Wildlife Awards: Jetzt ein Nickerchen!
+https://www.spiegel.de/wissenschaft/natur/comedy-wildlife-awards-jetzt-ein-nickerchen-a-1d332f0b-6bad-4668-822f-a925fb703f57
+Ein erschöpfter Nektarvogel, ein Wasserbüffel mit Hut und ein wütendes Wintergoldhähnchen: Diese Fotos sind unter den Gewinnern des Comedy Wildlife Awards für die lustigsten Tierbilder.
 
-b52728 · 2026-12-14 14:55 · n-tv Politik
+8997ff · 2026-12-15 17:16 · SZ Topthemen, SZ Politik
 
-Demokratie am Scheideweg?: Söder sieht nicht genügend Beweismaterial für AfD-Verbot
-https://www.n-tv.de/politik/Soeder-sieht-nicht-genuegend-Beweismaterial-fuer-AfD-Verbot-id31643948.html
+„Gegen das Demokratieprinzip“: Verfassungsschutz sieht AfD als immer größere Gefahr
+https://www.sueddeutsche.de/politik/afd-verfassungsschutz-rechtsextremismus-remigration-ulrich-siegmund-li.3596533
+Der Verfassungsschutz will die AfD mit neuen Belegen als „gesichert rechtsextremistisch“ einstufen. Die Partei gehe immer aggressiver gegen die Demokratie vor. Auch Sachsen-Anhalts neuer Ministerpräsident taucht in dem Schriftsatz auf.
 
-9109aa · 2026-12-14 14:53 · t-online
+0d8a6b · 2026-12-15 17:14 · Spiegel
 
-Regierungsflotte: Bund kauft sechs neue Jets für 595 Millionen Euro
-https://www.t-online.de/nachrichten/deutschland/innenpolitik/id_101576282/regierungsflotte-bund-kauft-sechs-neue-jets-fuer-595-millionen-euro.html
-Für knapp 600 Millionen Euro will der Bund seine Regierungsflotte modernisieren. Ein Teil der Maschinen wird zukünftig anderweitig eingesetzt.
+Berlin: Polizei durchsucht »Rigaer 94« nach Angreifern
+https://www.spiegel.de/panorama/justiz/berlin-polizei-durchsucht-rigaer-94-nach-angreifern-a-e8d4e8c7-a861-4444-afb7-21a7363e3c28
+Gerichtsvollzieher wollen mehrere Wohnungen in der Rigaer Straße in Berlin räumen. Doch dabei wurden Einsatzkräfte attackiert – die Polizei weitet ihren Einsatz nun aus.
 
-f88d04 · 2026-12-14 14:53 · ZDFheute
+5b01df · 2026-12-15 17:13 · SZ Politik
 
-ifo-Institut: Aussichten für Wirtschaft und Inflation getrübt
-https://www.zdfheute.de/wirtschaft/konjunktur-inflation-prognose-ifo-institut-100.html
+Podcast: „Auf den Punkt“: Was von Merz' Klartext bei G20 und Siegmunds Versprechen zu halten ist
+https://www.sueddeutsche.de/politik/sz-podcast-g20-gipfel-friedrich-merz-ulrich-siegmund-regierungserklaerung-li.3596879
+Wie Europa auf Trumps G-20-Gipfel aufgetreten ist und was hinter der freundlichen Fassade von Siegmunds erster Regierungserklärung steckt.
 
-1f9562 · 2026-12-14 14:52 · FAZ
+70989e · 2026-12-15 17:12 · SZ Politik
 
-Rechte Rheinstrecke: Die Züge fahren wieder
-https://www.faz.net/aktuell/rhein-main/region-und-hessen/rechte-rheinstrecke-zugverkehr-stabil-angelaufen-201774437.html
+Berlin-Friedrichshain: Rigaer Straße: Gerichtsvollzieherin vollstreckt Räumung
+https://www.sueddeutsche.de/politik/berlin-rigaer-94-linke-szene-polizei-raeumung-li.3596488
+Die linke Szene wehrt sich heftig gegen Räumungen in der Rigaer Straße in Berlin. Hunderte Polizisten sind im Einsatz, es gibt mehr als 30 Festnahmen.
 
-3333d1 · 2026-12-14 14:51 · SZ Topthemen
+8081d2 · 2026-12-15 17:12 · FAZ
 
-Prozess in Düsseldorf: Zehn Schüsse durch die Windschutzscheibe
-https://www.sueddeutsche.de/panorama/prozess-duesseldorf-gen-z-mafia-mordanschlag-drogenbanden-li.3584437
-Vor einem Jahr eskalierte eine Fehde unter Drogenbanden, mitten am Tag, mitten in Düsseldorf. Der Prozess zeigt: Die Beweisführung gegen die „Gen-Z-Mafia“ ist schwierig – selbst wenn sie hanebüchene Fehler macht.
+Rigaer Straße: So stellt die linke Szene sich selbst ein Armutszeugnis aus
+https://www.faz.net/aktuell/politik/inland/rigaer-strasse-mut-zeugnis-fuer-die-berliner-polizei-201777739.html
 
-f0bf3b · 2026-12-14 14:50 · Welt
+730de4 · 2026-12-15 17:12 · FAZ
 
-Wie Putin die Konfrontation mit der Nato in die Arktis trägt
-https://www.welt.de/politik/ausland/plus6b19226701f97a0f173cc8f0/russlands-neuer-kurs-wie-putin-die-konfrontation-mit-der-nato-in-die-arktis-traegt.html
+Unnötige Doppelstrukturen: Rechnungshof kritisiert Kleine Fächer an Universitäten
+https://www.faz.net/aktuell/rhein-main/region-und-hessen/hessen-rechnungshof-kritisiert-kleine-faecher-an-unis-201778283.html
 
-c440f7 · 2026-12-14 14:50 · Welt
+518a3a · 2026-12-15 17:12 · Welt
 
-Möblierung, Indexmieten, Kündigungen – was Eigentümern nun droht
-https://www.welt.de/finanzen/plus6b1f9f108324fcf23b743d1a/die-neue-30-prozent-schwelle-warum-vermietern-jetzt-aerger-droht.html
+Antisemitischer Angriff in Solingen – Mann mit Kippa verletzt
+https://www.welt.de/vermischtes/article6b2161ad0a225cf940a83102/nrw-antisemitischer-angriff-in-solingen-mann-mit-kippa-verletzt.html
 
-4444c4 · 2026-12-14 14:46 · SZ Politik
+d11ac9 · 2026-12-15 17:09 · Welt
 
-Krieg in der Ukraine: Russland sagt Waffenruhe über Weihnachten zu
-https://www.sueddeutsche.de/politik/krieg-in-der-ukraine-russland-sagt-waffenruhe-ueber-weihnachten-zu-li.3596219
+„Angriff auf Solidarprinzip“ – Gewerkschaften und Linke kritisieren Empfehlungen zur Kassenreform
+https://www.welt.de/wirtschaft/article6b2161fdf68742fe093f0a0d/gesundheitskommission-angriff-auf-solidarprinzip-gewerkschaften-und-linke-kritisieren-empfehlungen-zur-kassenreform.html
 
-3dfb5b · 2026-12-14 14:44 · FAZ
+b5a864 · 2026-12-15 17:09 · Welt
 
-Liveblog Ukrainekrieg: Russland kündigt Waffenruhe über Weihnachten an
-https://www.faz.net/aktuell/politik/ukraine/ukraine-liveticker-russland-kuendigt-waffenruhe-ueber-weihnachten-an-faz-110683325.html
+Überraschende Wende im Prozess gegen Top-Berater
+https://www.welt.de/wirtschaft/article6b215e2b0a225cf940a8308b/sympatex-ueberraschende-wende-im-prozess-gegen-top-berater.html
 
-83acaf · 2026-12-14 14:43 · SZ Topthemen, SZ Eilmeldungen, SZ Politik
+b7fe22 · 2026-12-15 17:06 · Tagesschau
 
-Krieg in der Ukraine: Russland kündigt Waffenruhe über Weihnachten an
-https://www.sueddeutsche.de/politik/ukraine-krieg-newsblog-russland-waffenruhe-weihnachten-li.3585810
-Russland wird über das Weihnachtsfest am 24. und 25. Dezember eine Waffenruhe einhalten, teilt das Verteidigungsministerium in Moskau mit.
+Großer Gefangenenaustausch zwischen Ukraine und Russland gestartet
+https://www.tagesschau.de/ausland/europa/ukraine-russland-gefangenenaustausch-128.html
 
-b0f188 · 2026-12-14 14:41 · ZDFheute
+1490af · 2026-12-15 17:04 · n-tv Politik
 
-CSU zu aktuellen Themen
-https://www.phoenix.de/php/mediaplayer/vod_embed.php?cmsid=5254845
+Mehr Prävention und Selbstbehalt: 76 Vorschläge sollen das Gesundheitssystem umkrempeln
+https://www.n-tv.de/politik/76-Vorschlaege-sollen-das-Gesundheitssystem-umkrempeln-id31648570.html
 
-7db51c · 2026-12-14 14:40 · t-online
+264d1d · 2026-12-15 17:03 · Welt
 
-Boris Rhein greift durch: Hessen verbietet das Gendern im Rundfunk
-https://www.t-online.de/nachrichten/deutschland/innenpolitik/id_101575250/boris-rhein-greift-durch-hessen-verbietet-das-gendern-im-rundfunk.html
-CDU-Ministerpräsident Rhein lässt nun das Gendern auch bei den Landessendern verbieten. Dahinter steckt eine langfristige Strategie.
+Siegmund gibt sich als Versöhner – doch sein Fraktionschef schimpft weiter
+https://www.welt.de/politik/deutschland/plus6b1edfd6d86eb1fbaaa19622/regierungserklaerung-siegmund-gibt-sich-als-versoehner-doch-sein-fraktionschef-schimpft-weiter.html
 
-2d0b02 · 2026-12-14 14:40 · Welt
+b91df7 · 2026-12-15 17:03 · Spiegel, Spiegel Ausland
 
-Die provokative Frische der Familie Siegmund
-https://www.welt.de/debatte/plus6b1fd75a3ac23b09761a4527/social-media-revolution-die-provokative-frische-der-familie-siegmund.html
+Russisches Gericht verurteilt US-Bürger zu siebeneinhalb Jahren Haft
+https://www.spiegel.de/ausland/russisches-gericht-verurteilt-us-buerger-zu-siebeneinhalb-jahren-haft-a-16cc12b5-ea9e-444f-bc97-6210cc0d4d8a
+Im Frühjahr wurde ein US-Bürger bei einer Grenzkontrolle verhaftet. Der Vorwurf: Er soll Methamphetamin geschmuggelt haben. Nun entschied ein Gericht, der Mann müsse ins Gefängnis.
 
-cf2492 · 2026-12-14 14:40 · t-online
+613170 · 2026-12-15 17:03 · Spiegel
 
-Ukraine-Krieg: Putin kündigt Waffenruhe über Weihnachten an
-https://www.t-online.de/nachrichten/ukraine/id_101575738/ukraine-krieg-putin-kuendigt-waffenruhe-ueber-weihnachten-an.html
-Nach einem mutmaßlichen russischen Cyberangriff kündigt Burnham eine entschlossene Reaktion auf dem G20-Gipfel an. Alle Nachrichten im Newsblog.
+SPD: 21 Kommunalpolitiker werben für Leipziger Oberbürgermeister Burkhard Jung als Co-Chef neben Manuela Schwesig
+https://www.spiegel.de/politik/spd-21-kommunalpolitiker-werben-fuer-burkhard-jung-als-co-chef-neben-manuela-schwesig-a-fb773850-38a3-4e00-a61a-5fdbfdf77f83
+Manuela Schwesig will Bundesvorsitzende ihrer Partei werden. Doch mit wem? In einem Schreiben sprechen sich zahlreiche SPD-Oberbürgermeister, Bürgermeister und Landräte für den Leipziger Rathauschef Burkhard Jung aus.
 
-38d84a · 2026-12-14 14:40 · Spiegel
+ba3aae · 2026-12-15 17:03 · taz
 
-Düsseldorf: Mordanschlag im Drogenkrieg – lange Freiheitsstrafen für Angeklagte
-https://www.spiegel.de/panorama/justiz/duesseldorf-mordanschlag-im-drogenkrieg-lange-freiheitsstrafen-fuer-angeklagte-a-5941a18f-e7ea-4330-8bf9-946fd127b08f
-Vor knapp einem Jahr wurde in der Düsseldorfer Innenstadt bei Auseinandersetzungen im Drogenmilieu ein Mann von acht Kugeln getroffen. Er überlebte. Nun hat das Landgericht in dem Fall geurteilt.
+Regierungserklärung in Sachsen-Anhalt: Vergiftetes Angebot
+https://taz.de/Regierungserklaerung-in-Sachsen-Anhalt/!6238690/
 
-0edb4e · 2026-12-14 14:39 · Spiegel
+04f520 · 2026-12-15 16:58 · taz
 
-AfD in Sachsen-Anhalt: Lehrkräfte fordern unabhängige Anlaufstelle
-https://www.spiegel.de/panorama/bildung/sachsen-anhalt-lehrkraefte-fordern-nach-regierungsuebernahme-der-afd-unabhaengige-anlaufstelle-a-55c899a9-f447-4109-b897-8a48413d2313
-Abschaffung von Inklusion und Schulpflicht: Die AfD in Sachsen-Anhalt hat klare Ziele für die Bildung. Mit einer Petition fordern Lehrkräfte die Bildungsministerkonferenz nun dazu auf, dagegenzuhalten.
+Marokko und Israel nähern sich an: Schulterschluss quer über das Mittelmeer
+https://taz.de/Marokko-und-Israel-naehern-sich-an/!6238719/
 
-9c1721 · 2026-12-14 14:34 · FAZ
+9294f5 · 2026-12-15 16:52 · Spiegel, Spiegel Ausland
 
-Vor Oracle-Ergebnis: Aus der KI-Blase ist endgültig die Luft raus
-https://www.faz.net/aktuell/finanzen/das-quartalsergebnis-von-oracle-macht-ki-anleger-zu-recht-nervoes-accg-201773579.html
+Ukraine: Uno wirft Russland Auslöschung ukrainischer Identität vor
+https://www.spiegel.de/ausland/ukraine-uno-wirft-russland-ausloeschung-ukrainischer-identitaet-vor-a-b9fe6b99-1693-4886-a6e4-8b2e5c147101
+Wer sein Kind nicht an eine russische Schule schickt, dem droht der Verlust des Sorgerechts: Russland indoktriniert laut einem Uno-Bericht in den besetzten Gebieten Hunderttausende ukrainische Minderjährige.
 
-c6a709 · 2026-12-14 14:34 · DW Deutsch
+a97abc · 2026-12-15 16:50 · FAZ
 
-EU-Sanktionen gefährden Münchens Olympiabewerbung
-https://www.dw.com/de/eu-sanktionen-gef%C3%A4hrden-m%C3%BCnchens-olympiabewerbung/a-80218284
-Die EU untersagt russischen Teams künftig den Start bei Sportwettbewerben in Europa - ein Verstoß gegen IOC-Regeln. Das IOC hat wegen eines ähnlichen Falls bereits eine Olympia-Bewerbung gestoppt.
+„Gender-Klau-Gap“: Überführt mit Orangensaft
+https://www.faz.net/aktuell/wirtschaft/wirtschaftswissen/gender-klau-gap-ueberfuehrt-mit-orangensaft-201678497.html
 
-6da945 · 2026-12-14 14:32 · Welt
+069e2a · 2026-12-15 16:48 · FAZ
 
-Für 595 Millionen Euro – Bundesregierung will sechs neue Regierungsflieger kaufen
-https://www.welt.de/politik/deutschland/article6b1fe74df2ae1d5916e091c1/business-jets-mit-schlafzimmer-fuer-595-millionen-euro-bundesregierung-will-sechs-neue-regierungsflieger-kaufen.html
+Neue Mainbrücke: Wette auf die Zukunft
+https://www.faz.net/aktuell/rhein-main/region-und-hessen/fahrradbruecke-zwischen-maintal-und-muelheim-lohnt-sich-die-wette-auf-die-zukunft-201777677.html
 
-59fc94 · 2026-12-14 14:28 · FAZ
+b57f34 · 2026-12-15 16:48 · ZDFheute
 
-Nach Siegmund-Wahl: Aus der Heimat sind sie teils ganz anderes gewohnt
-https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/afd-regierung-in-sachsen-anhalt-wie-menschen-mit-migrationshintergrund-reagieren-accg-201765092.html
+Verbrenner-Aus lockern? EU-Parlament macht Weg frei
+https://www.zdfheute.de/politik/verbrenner-aus-autos-lockerung-eu-parlament-100.html
 
-30712d · 2026-12-14 14:26 · Welt
+b226f0 · 2026-12-15 16:48 · taz
 
-Holocaust-Gedenkstätte Yad Vashem baut Bildungszentrum in München
-https://www.welt.de/politik/deutschland/video6b1fec320a225cf940a811ea/bayern-holocaust-gedenkstaette-yad-vashem-baut-bildungszentrum-in-muenchen.html
+AfD-Regierung in Sachsen-Anhalt: „Nicht zu Gelassenheit aufrufen“
+https://taz.de/AfD-Regierung-in-Sachsen-Anhalt/!6238704/
 
-1ac4da · 2026-12-14 14:24 · Welt
+eaf923 · 2026-12-15 16:46 · n-tv Politik
 
-„Das wird die Stunde von Andy Burnham“
-https://www.welt.de/politik/ausland/video6b1feb40f68742fe093eea96/g-20-gipfel-das-wird-die-stunde-von-andy-burnham.html
+Ankara soll F-35-Jets erhalten: Trump: Türkei gibt russische Luftabwehrsysteme ab
+https://www.n-tv.de/politik/Trump-Tuerkei-gibt-russische-Luftabwehrsysteme-ab-id31648607.html
 
-f5bd51 · 2026-12-14 14:21 · FAZ
+d3aec9 · 2026-12-15 16:46 · Spiegel, Spiegel Wirtschaft
 
-Hessen: Tausende klagen gegen Rückforderung von Corona-Hilfe
-https://www.faz.net/aktuell/rhein-main/wirtschaft/corona-soforthilfe-in-hessen-tausende-klagen-gegen-rueckforderungen-accg-201731408.html
+AfD in Sachsen-Anhalt: Firmen stellen ihre Pläne für Investitionen infrage
+https://www.spiegel.de/wirtschaft/afd-in-sachsen-anhalt-firmen-stellen-ihre-plaene-fuer-investitionen-infrage-a-e62c992b-8ab5-47df-a263-f5603643c57f
+AfD-Ministerpräsident Ulrich Siegmund will Firmen und Investoren anlocken. Das dürfte schwierig werden: Mehrere Unternehmen stellen ihre Investitionspläne auf den Prüfstand.
 
-b23636 · 2026-12-14 14:20 · Welt
+ae3360 · 2026-12-15 16:44 · t-online
 
-Die Angst vor dem „Werther-Effekt“ in den Pflegeheimen
-https://www.welt.de/debatte/plus6b1ad00202a74c0ab784853a/assistierter-suizid-die-angst-vor-dem-werther-effekt-in-den-pflegeheimen.html
+AfD-Verbotsverfahren: CSU-Chef Söder lehnt Prüfverfahren gegen Partei ab
+https://www.t-online.de/nachrichten/deutschland/innenpolitik/id_101578318/afd-verbotsverfahren-csu-chef-soeder-lehnt-pruefverfahren-gegen-partei-ab.html
+Die AfD regiert in Sachsen-Anhalt. Und die Sorge für eine Aushöhlung der Demokratie wächst. Söder nimmt nun zum Verbotsverfahren Stellung.
 
-a5550a · 2026-12-14 14:19 · SZ Politik
+450386 · 2026-12-15 16:42 · taz
 
-Sanktionen: Europa sperrt russische Soldaten aus
-https://www.sueddeutsche.de/politik/eu-russland-sanktionen-schengen-visa-touristen-li.3595710
-Militärangehörige, die in der Ukraine gekämpft haben, sollen keine Schengenvisa mehr bekommen. Touristen allerdings sind weiterhin willkommen, auch für Sportler soll es Ausnahmen geben.
+Beschaffung von FFP2-Masken: Kein Ende der Spahn-Prozesse in Sicht
+https://taz.de/Beschaffung-von-FFP2-Masken/!6238694/
 
-a9ba8a · 2026-12-14 14:19 · ZDFheute
+e682c1 · 2026-12-15 16:41 · Spiegel
 
-SPD-Vorsitz: Spielt Karl Lauterbach eine Rolle?
-https://www.zdfheute.de/politik/deutschland/spd-parteivorsitz-kandidat-lauterbach-100.html
+Howe in den USA: Polizist tasert 70-Jährige mehrfach – Kollegen treten geschlossen zurück
+https://www.spiegel.de/panorama/justiz/howe-in-den-usa-polizist-tasert-70-jaehrige-mehrfach-kollegen-treten-geschlossen-zurueck-a-9dabc22c-ffcc-42ad-9412-fa847f7be299
+Body-Cam-Aufnahmen eines Polizeieinsatzes in den USA sorgen für einen Aufschrei: Ein Polizist hat eine 70 Jahre alte Frau an den Rand der Bewusstlosigkeit getasert. Der Polizeichef zieht Konsequenzen.
 
-a36cca · 2026-12-14 14:16 · Spiegel, Spiegel Ausland
+3d703c · 2026-12-15 16:40 · SZ Topthemen, SZ Politik
 
-Ukraine: Friedrich Merz will bei G20-Schalte Ende der Kämpfe fordern
-https://www.spiegel.de/ausland/ukraine-friedrich-merz-will-bei-g20-schalte-von-putin-ende-der-kampfhandlungen-fordern-a-c7887bf8-9ecd-4f98-b414-7b1a43c242c5
-Die Europäer wollen auf dem G20-Gipfel unbedingt auch über die Ukraine reden, Kremlchef Putin verweigert sich. Kurz vor Beginn des Treffens in Miami erhöht nun Kanzler Merz den Druck.
+USA: Merz: Keine Normalisierung der Russland-Beziehungen
+https://www.sueddeutsche.de/politik/usa-news-liveblog-merz-putin-g20-gipfel-russland-li.3593852
+Beim G-20-Gipfel hätten die Redner Kremlchef Putin aufgefordert, den Ukraine-Krieg zu beenden und Friedensverhandlungen zu ermöglichen. Bis dahin werde man den Druck auf Moskau erhöhen.
 
-6d1531 · 2026-12-14 14:15 · FAZ
+eae6cc · 2026-12-15 16:32 · Spiegel, Spiegel Politik
 
-C. D. Friedrichs „Nebelmeer“: Wanderer, kommst Du von ihm?
-https://www.faz.net/aktuell/feuilleton/debatten/friedrichs-nebelmeer-gemaelde-ist-es-wirklich-von-ihm-accg-201773516.html
+Bayern: Hubert Aiwangers Lebensgefährtin will nicht Chefin der Freien Wähler werden
+https://www.spiegel.de/politik/deutschland/bayern-hubert-aiwangers-lebensgefaehrtin-will-nicht-chefin-der-freien-waehler-werden-a-6d5884c8-9e3b-45f0-9159-c9062b2c5445
+Tanja Schweiger wird nach dem Tod ihres Partners Hubert Aiwanger nicht für den Parteivorsitz der Freien Wähler in Bayern kandidieren. Die Regensburger Landrätin sagte, sie müsse erst einmal für ihre Familie da sein.
 
-7cd0eb · 2026-12-14 14:13 · FAZ
+90b9e8 · 2026-12-15 16:31 · n-tv Politik
 
-Liveblog Nahost: EU beschließt nach Angriffen auf Kühlanlagen Sanktionen gegen Iran
-https://www.faz.net/aktuell/politik/ausland/liveblog-nahost-eu-beschliesst-nach-angriffen-auf-kuehlanlagen-sanktionen-gegen-iran-faz-200583539.html
+IStGH in Straßburg ausgezeichnet: Mit diesem Preis ärgert das EU-Parlament Trump
+https://www.n-tv.de/politik/politik_kommentare/Mit-diesem-Preis-aergert-das-EU-Parlament-Trump-id31649150.html
 
-429dee · 2026-12-14 14:10 · FAZ
+7c7d43 · 2026-12-15 16:25 · taz
 
-Influencerin: „Sie braucht eine Kugel direkt zwischen die Augen“
-https://www.faz.net/aktuell/feuilleton/debatten/muslimische-influencerin-nur-el-huda-chehade-wird-bedroht-accg-201692945.html
+Merz beim G20-Gipfel: Eine Show, aber eine gute
+https://taz.de/Merz-beim-G20-Gipfel/!6238741/
 
-a34b9e · 2026-12-14 14:10 · FAZ
+7f0057 · 2026-12-15 16:24 · DW Deutsch
 
-AfD-Regierung: Siegmund muss einen ersten Rückschlag einstecken
-https://www.faz.net/aktuell/politik/inland/sachsen-anhalt-siegmund-muss-einen-ersten-rueckschlag-einstecken-accg-201773475.html
+Was darf ein Länder-Ministerpräsident und was nicht?
+https://www.dw.com/de/was-darf-ein-l%C3%A4nder-ministerpr%C3%A4sident-und-was-nicht/a-80227509
+Mit Ulrich Siegmund kann in Sachsen-Anhalt erstmals ein Vertreter einer in Teilen rechtsextremen Partei ein Bundesland regieren. Doch welche Befugnisse hat er – und wo liegen die Grenzen seiner Macht?
 
-2cd762 · 2026-12-14 14:08 · SZ Politik
+cbfea8 · 2026-12-15 16:23 · Tagesschau
 
-Expertenkommission empfiehlt: Schärfere Regeln gegen Wuchermieten
-https://www.sueddeutsche.de/politik/wuchermieten-eigenbedarfskuendigung-mietpreisbremse-untervermietung-expertenkommission-stefanie-hubig-li.3595730
-Extrem überhöhte Mieten sollen geahndet und Eigenbedarfskündigungen erschwert werden: Die von der Bundesregierung beauftragte Expertengruppe präsentiert ihre Vorschläge. Ein Überblick.
+Warum Tiere im Livestream Millionen von Menschen faszinieren
+https://www.tagesschau.de/kultur/faszination-tiervideos-100.html
 
-58670f · 2026-12-14 14:07 · SZ Politik
+d68200 · 2026-12-15 16:19 · Tagesschau
 
-Debatte in der Union: Söder lehnt AfD-Verbot ab
-https://www.sueddeutsche.de/politik/markus-soeder-afd-verbot-sachsen-anhalt-cdu-gewerkschaften-li.3596083
-„Man kann nicht wegverbieten, was einem nicht gefällt“: CSU-Chef Markus Söder lehnt ein AfD-Verbotsverfahren vehement ab. Stattdessen will er die Partei politisch bekämpfen.
+Regierungserklärung in Sachsen-Anhalt: "Eindruck einer wohlgefälligen Inszenierung"
+https://www.tagesschau.de/inland/innenpolitik/afd-sachsen-anhalt-interview-lembcke-100.html
 
-bca8f9 · 2026-12-14 14:07 · n-tv Politik
+1acdaa · 2026-12-15 16:19 · Tagesschau
 
-Für eine halbe Milliarde Euro: Bericht: Bundesregierung will sechs neue Business-Jets kaufen
-https://www.n-tv.de/politik/Bericht-Bundesregierung-will-sechs-neue-Business-Jets-kaufen-id31643844.html
+Gas ersetzt Kohlekraft in Frankfurt - warum es deswegen Streit gibt
+https://www.tagesschau.de/wirtschaft/energie/gas-statt-kohle-mainova-100.html
 
-4653aa · 2026-12-14 14:07 · FAZ
+2ea21c · 2026-12-15 16:18 · Tagesschau
 
-European Research Act: Auf dem Weg zu einem Binnenmarkt des Wissens
-https://www.faz.net/aktuell/karriere-hochschule/hoersaal/der-european-research-act-der-eu-accg-201744715.html
+Gas- und Rohöl-Preise sinken deutlich: Wird Heizen bald billiger?
+https://www.tagesschau.de/wirtschaft/energie/gaspreise-sinken-wird-heizen-bald-billiger-100.html
 
-5d20a3 · 2026-12-14 14:00 · Bundestag aktuell
+6c0370 · 2026-12-15 16:11 · ZDFheute
 
-Überwiegend positives Echo auf geplante Reform des Genossenschaftsrechts
-https://www.bundestag.de/dokumente/textarchiv/2026/kw51-pa-recht-1233864
-Die von der Bundesregierung geplante Reform des Genossenschaftsrechts ist bei einer öffentlichen Anhörung im Ausschuss für Recht und Verbraucherschutz am Montag, 14. Dezember 2026, auf ein überwiegend positives Echo gestoßen. Kontroverser diskutierten die Sachverständigen über eine Ausweitung des…
+Trump setzt das Weltgericht unter Druck: So wehrt es sich
+https://www.zdfheute.de/politik/ausland/icc-trump-usa-den-haag-sacharow-preis-100.html
 
-b1807f · 2026-12-14 13:59 · Spiegel Politik
+2a4cdf · 2026-12-15 16:10 · ZDFheute
 
-Berlin: Kai Wegner spricht über Krisenmanagement und Tennis während Stromausfall
-https://www.spiegel.de/politik/deutschland/berlin-kai-wegner-gibt-fehler-im-umgang-mit-stromausfall-zu-a-7df2ac93-5a5e-49cf-9085-f737234b11e0
-Vor gut einem Jahr fehlte in Berlin nach einem Anschlag tagelang Strom, Bürgermeister Wegner war Tennis spielen. Nun hat er in einem Interview über sein Krisenmanagement gesprochen – und vor einer linken Nachfolge gewarnt.
+Wie das Gesundheitssystem schlanker werden soll
+https://www.zdfheute.de/politik/deutschland/gesundheitssystem-krankenkassen-finanz-kommission-linnemann-100.html
 
-2b9c89 · 2026-12-14 13:58 · SZ Topthemen
+f6c4ee · 2026-12-15 16:05 · ARD
 
-Lebenslauf: „Übertreiben Sie es nicht mit dem Selbstlob“
-https://www.sueddeutsche.de/leben/lebenslauf-karriere-tipps-jobwechsel-li.3552199
-Der Historiker Timo Luks hat ein Buch über die Geschichte des Lebenslaufs geschrieben. Ein Gespräch über die Frage, wieso das eigene Scheitern früher offener thematisiert wurde – und worauf es heute ankommt.
+ARD, ZDF und Deutschlandradio zu Medienstaatsverträgen
+https://www.ard.de/die-ard/presse-kontakt/ard-pressemeldungen/2026/12-15-erklaerung-zur-beabsichtigten-kuendigung-der-medienstaatsvertraege-in-sachsen-anhalt-100.html
 
-914862 · 2026-12-14 13:56 · FAZ
+727e44 · 2026-12-15 16:04 · SZ Topthemen
 
-Im Block-Prozess: Früherer Regierungssprecher Béla Anda verweigert Aussage
-https://www.faz.net/aktuell/gesellschaft/kriminalitaet/bela-anda-verweigert-aussage-im-block-prozess-und-kassiert-ordnungsgeld-accg-201774298.html
+Architektur: Bauen und ballern
+https://www.sueddeutsche.de/kultur/gta-6-architektur-bauprojekte-gaming-technologie-staedtebau-li.3594651
+Was die virtuellen Räume im Computerspiel „GTA 6“ mit echten Baustellen zu tun haben – und warum die Technologie der Gamer für Planer nützlich ist.
 
-e4be4e · 2026-12-14 13:53 · ARD
+087697 · 2026-12-15 16:04 · n-tv Politik
 
-Programm für alle – Fernsehen, Streaming, Radio und Podcasts
-https://www.ard.de/die-ard/aufgaben-der-ard/programm-fuer-alle-100.html
+Lockerung der Klimaregeln: EU-Parlament stimmt für Aufweichung des Verbrenner-Aus
+https://www.n-tv.de/politik/EU-Parlament-stimmt-fuer-Aufweichung-des-Verbrenner-Aus-id31648493.html
 
-35be80 · 2026-12-14 13:52 · n-tv Politik
+eb3720 · 2026-12-15 15:58 · FAZ
 
-Keine Doppelspitze mehr: Ulrich Siegmund gibt AfD-Fraktionsvorsitz ab
-https://www.n-tv.de/politik/Ulrich-Siegmund-gibt-AfD-Fraktionsvorsitz-ab-id31643618.html
+Schweinfurt: Mehrere Jugendliche sollen vier Mädchen missbraucht haben
+https://www.faz.net/aktuell/gesellschaft/kriminalitaet/jugendliche-sollen-in-schweinfurt-vier-maedchen-missbraucht-haben-201778698.html
 
-5563b1 · 2026-12-14 13:52 · SZ Politik
+9047d0 · 2026-12-15 15:56 · SZ Topthemen
 
-Rüstungsindustrie: Leopard 2 statt Audi A4
-https://www.sueddeutsche.de/projekte/artikel/politik/ruestungsindustrie-autoindustrie-vw-bmw-e958071/
-Wer seinen Job bei BMW oder VW verliert, kann jetzt Panzerhaubitzen bei KNDS bauen. Bei der Jobvermittlungsagentur Yer wissen sie jedenfalls schon längst, dass die Rüstungsindustrie gerade so was wie die neue Autoindustrie Deutschlands wird.
+Haushaltskrise in München: Die reichste Stadt Deutschlands muss sparen lernen
+https://www.sueddeutsche.de/muenchen/muenchen-sparen-haushaltskrise-krause-finanzen-li.3593159
+Rekordeinnahmen, aber kein Spielraum: 2030 drohen 14,5 Milliarden Schulden. Die Stadt sucht nach einem Ausweg aus der Finanzkrise. Es zeichnet sich ab, dass es eine denkwürdige Haushaltssitzung wird an diesem Mittwoch.
 
-cae7bb · 2026-12-14 13:52 · taz
+fd8b16 · 2026-12-15 15:56 · n-tv Politik
 
-Anschlag am Bondi Beach 2025: Australien gedenkt der Opfer des antisemitischen Anschlags
-https://taz.de/Anschlag-am-Bondi-Beach-2025/!6238461/
+Ukraine isoliert die Krim: "Auch der Eisenbahnteil der Kertsch-Brücke wird vermutlich bald zerstört"
+https://www.n-tv.de/politik/Auch-der-Eisenbahnteil-der-Kertsch-Bruecke-wird-vermutlich-bald-zerstoert-id31639827.html
 
-43f335 · 2026-12-14 13:51 · Tagesschau
+73be77 · 2026-12-15 15:54 · FAZ
 
-Großbritannien macht Russland für Cyberangriff auf Energiesektor verantwortlich
-https://www.tagesschau.de/ausland/europa/grossbritannien-cyberangriff-russland-100.html
+Regierungserklärung: Siegmund sagt, er will versöhnen
+https://www.faz.net/aktuell/politik/inland/afd-regierung-siegmund-will-versoehnen-sagt-siegmund-201776809.html
 
-76713f · 2026-12-14 13:49 · taz
+7dec39 · 2026-12-15 15:54 · Spiegel Politik
 
-FC Bayern in der Krise: O du fürchterliche
-https://taz.de/FC-Bayern-in-der-Krise/!6238459/
+CDU/CSU und SPD schieben sich gegenseitig die Schuld für Reformblockade zu
+https://www.spiegel.de/politik/deutschland/union-und-spd-schieben-sich-gegenseitig-die-schuld-fuer-reformblockade-zu-a-19224727-79dc-4ed9-8047-15c212121e72
+Nach der Rente vertagt die schwarz-rote Koalition auch die Reform von Einkommensteuer und Arbeitsrecht. Nun streiten Union und SPD darüber, wer den politischen Schaden verursacht hat.
 
-f65b79 · 2026-12-14 13:48 · Spiegel, Spiegel Ausland
+0ba852 · 2026-12-15 15:54 · taz
 
-Kuba vs. USA: Warum Marco Rubios Weg ins Weiße Haus über Havanna führen könnte
-https://www.spiegel.de/ausland/kuba-vs-usa-warum-marco-rubios-weg-ins-weisse-haus-ueber-havanna-fuehren-koennte-a-0ec93d98-de67-4bf0-aacf-9327b716951b
-US-Außenminister Marco Rubio bringt sich als Kandidat der Republikaner bei der Präsidentschaftswahl 2028 in Stellung. Will er sich zuvor durch einen Militäreinsatz gegen Kuba profilieren?
+Neue Euro-Banknoten: Keine Vögel des Volkes
+https://taz.de/Neue-Euro-Banknoten/!6238670/
 
-d57749 · 2026-12-14 13:47 · SZ Topthemen
+f0bef7 · 2026-12-15 15:53 · FAZ
 
-Kolumne „Bester Dinge“: Poller die Waldfee
-https://www.sueddeutsche.de/panorama/st-gallen-weihnachtsmarkt-poller-kostueme-li.3596069
-Über Nacht hat jemand die Anti-Terror-Poller am St. Galler Adventsmarkt in freundliche Weihnachtsfiguren verwandelt. Ob die Polizei das auch so herzerwärmend findet?
+Sachsen-Anhalt: Wer ist für Siegmund „rechtschaffen“ und wer nicht?
+https://www.faz.net/aktuell/politik/inland/ulrich-siegmund-was-der-erste-afd-ministerpraesident-vorhat-201777805.html
 
-3b055d · 2026-12-14 13:47 · ZDFheute
+d43aae · 2026-12-15 15:51 · taz
 
-Dutzende Tote nach Erdbeben im Nordwesten Chinas
-https://www.zdfheute.de/panorama/china-erdbeben-tote-nordwesten-100.html
+Öko-Landwirtschaft in Brandenburg: Bauern demonstrieren gegen Streichung von Bio-Subventionen
+https://taz.de/Oeko-Landwirtschaft-in-Brandenburg/!6238840/
 
-59b581 · 2026-12-14 13:43 · Tagesschau
+861927 · 2026-12-15 15:51 · DW Deutsch
 
-Marktbericht: Puma-Aktie bricht ein
-https://www.tagesschau.de/wirtschaft/finanzen/marktbericht-puma-einbruch-100.html
+AfD-Regierungschef Siegmund: "Lassen Sie es uns gemeinsam machen"
+https://www.dw.com/de/afd-regierungschef-siegmund-lassen-sie-es-uns-gemeinsam-machen/a-80230123
+In seiner ersten Regierungserklärung wirbt Sachsen-Anhalts Ministerpräsident Ulrich Siegmund um eine Zusammenarbeit mit der Opposition. Nicht alle im Landtag stellen sich quer.
 
-9fd784 · 2026-12-14 13:32 · FAZ
+699293 · 2026-12-15 15:50 · FAZ
 
-Absurde rückblicke: Ihr Jahr in Putzmitteln
-https://www.faz.net/aktuell/feuilleton/debatten/spotify-wrapped-und-co-brauchen-wir-wirklich-so-viele-jahresrueckblicke-201768866.html
+Urteil des BGH: Bund muss womöglich doch keine Milliarden für Masken nachzahlen
+https://www.faz.net/aktuell/politik/inland/bgh-zu-corona-masken-bund-muss-womoeglich-keine-milliarden-nachzahlen-accg-201777533.html
 
-c78b58 · 2026-12-14 13:27 · Spiegel, Spiegel Ausland
+e6dba8 · 2026-12-15 15:48 · t-online
 
-EU-Sanktionen gegen Russland: Außenminister wollen Teilnahme im Sport beschränken
-https://www.spiegel.de/ausland/eu-sanktionen-gegen-russland-aussenminister-wollen-teilnahme-im-sport-beschraenken-a-8f5e7535-a71d-4aab-bed8-94bdd2fde4c3
-Im 22. Sanktionspaket der Europäischen Union gegen Russland steht primär der Sport im Fokus. Die Teilnahme unter russischer Flagge soll etwa untersagt werden. Nun fürchtet Markus Söder um die Münchner Olympia-Bewerbung.
+Fehlender Kraftstoff: Russland drosselt Ausfuhr von LNG-Gas drastisch
+https://www.t-online.de/nachrichten/ausland/internationale-politik/id_101578210/fehlender-kraftstoff-russland-drosselt-ausfuhr-von-lng-gas-drastisch.html
+Kiews Drohnenattacken treffen Russlands Energiewirtschaft: Das Land schränkt den Export eines weiteren Energieträgers ein. Der Export fossiler Brennstoffe fällt auf ein Tief.
 
-2e38f8 · 2026-12-14 13:20 · n-tv Politik
+854137 · 2026-12-15 15:46 · FAZ
 
-Viele neue Regeln: Eigenbedarf, Untermiete, Mietwucher - Kommission legt Reformpaket vor
-https://www.n-tv.de/politik/Eigenbedarf-Untermiete-Mietwucher-Kommission-legt-Reformpaket-vor-id31643367.html
+Landrätin: Schweiger kandidiert nicht für Freie-Wähler-Vorsitz
+https://www.faz.net/aktuell/politik/inland/tanja-schweiger-kandidiert-nicht-fuer-den-freie-waehler-vorsitz-in-bayern-201778578.html
 
-2413f9 · 2026-12-14 13:15 · Spiegel, Spiegel Politik
+13a395 · 2026-12-15 15:41 · SZ Topthemen
 
-Bundesregierung will sechs neue VIP-Jets kaufen
-https://www.spiegel.de/politik/deutschland/bundesregierung-will-sechs-neue-vip-jets-kaufen-a-dee6e439-c4a7-4e29-bb4c-0b7bf7f409a1
-Für fast 600 Millionen Euro soll die Regierungsfliegerflotte für die Mittelstrecke modernisiert werden. Nach SPIEGEL-Informationen möchte der Bund insgesamt sechs neue Businessflieger vom Typ Global 8000 anschaffen.
+Quantencomputing und KI: Bayern treibt seine Hightech-Agenda voran
+https://www.sueddeutsche.de/bayern/bayern-hightech-agenda-soeder-blume-li.3596532
+Der Freistaat will auch in den kommenden Jahren viel Geld in Hightech, KI und andere Spitzentechnologie investieren, kündigt Ministerpräsident Markus Söder an.
 
-88ccc1 · 2026-12-14 13:14 · FAZ
+13b3c3 · 2026-12-15 15:39 · FAZ
 
-Bitkom-Studie: Fast fünf Jahre für ein neues Rechenzentrum
-https://www.faz.net/aktuell/wirtschaft/unternehmen/bitkom-studie-fast-fuenf-jahre-fuer-ein-neues-rechenzentrum-accg-201774158.html
+Bundeswehr in Friedberg: Zeitenwende in der Wetterau
+https://www.faz.net/aktuell/rhein-main/region-und-hessen/neuer-bundeswehr-standort-in-friedberg-steht-fuer-die-zeitenwende-in-hessen-201777258.html
 
-9c7327 · 2026-12-14 13:13 · Tagesschau
+bc8173 · 2026-12-15 15:39 · SZ Politik
 
-Expertengruppe empfiehlt Neuregelung von Bußgeld bei Mietwucher
-https://www.tagesschau.de/inland/innenpolitik/mietrecht-experten-kommission-vorschlaege-100.html
+Helfer im Gazastreifen: Zwischen Angriff und Unterwanderung
+https://www.sueddeutsche.de/politik/gazastreifen-unrwa-hilfsorganisationen-hamas-aerzte-ohne-grenzen-israel-li.3594080
+Dort Israel, das Bomben schickt – hier die Hamas, die weiter Macht ausübt: Hilfsorganisationen wie das UNRWA müssen sich im Gazastreifen gleichzeitig arrangieren und distanzieren.
 
-18c16a · 2026-12-14 13:13 · Spiegel
+c25895 · 2026-12-15 15:39 · Spiegel Politik
 
-Wetter in Deutschland: Schnee, Regen, Nebel
-https://www.spiegel.de/panorama/wetter-in-deutschland-wechselhaft-mit-schnee-regen-und-nebel-zu-wochenbeginn-a-cda6bb22-081a-41b6-9be7-7e9c97eaf37a
-In Teilen Deutschlands begann die Woche winterlich, andernorts regnete es. Mancherorts besteht die Gefahr glatter Straßen. Im Laufe der Woche soll es milder und freundlicher werden.
+Ulrich Siegmund (AfD): Die erste Regierungserklärung - und was sie bedeutet
+https://www.spiegel.de/politik/deutschland/ulrich-siegmund-afd-die-erste-regierungserklaerung-und-was-sie-bedeutet-a-9f44c32e-40c4-4b9d-8e03-dca493597fed
+Ulrich Siegmund hat in seiner ersten Regierungserklärung viel gesagt, aber wenig erklärt. Klar scheint nun aber, mit welcher Strategie er seine Minderheitsregierung in Sachsen-Anhalt führen will.
 
-1dc64f · 2026-12-14 13:04 · FAZ
+a9f0c5 · 2026-12-15 15:38 · FAZ
 
-Niedrige Speicherstände: Das Gas könnte knapp werden
-https://www.faz.net/aktuell/wirtschaft/klima-nachhaltigkeit/gasversorgung-am-ende-des-winters-koennte-es-knapp-werden-201763874.html
+Aus Regensburg: Das sind die Künstler hinter den neuen Euro-Scheinen
+https://www.faz.net/aktuell/finanzen/neue-euroscheinen-mit-voegeln-regensburger-kuenstlerpaar-gewinnt-ezb-wettbewerb-201777945.html
 
-cf61e5 · 2026-12-14 12:58 · FAZ
+dbf112 · 2026-12-15 15:35 · n-tv Politik
 
-Kunststoffe in der Tiefsee: Wie Meere das Mikroplastik schlucken
-https://www.faz.net/aktuell/wissen/leben-gene/plastik-autobahn-in-der-tiefsee-wie-meere-das-mikroplastik-schlucken-accg-201774116.html
+BGH hebt Urteile auf: Bundesregierung erzielt Erfolg im Maskenstreit
+https://www.n-tv.de/politik/Bundesregierung-erzielt-Erfolg-im-Maskenstreit-id31648655.html
 
-9aa6e7 · 2026-12-14 12:57 · t-online
+76b2e7 · 2026-12-15 15:35 · FAZ
 
-G20-Gipfel in Miami: Trump hofiert Putin und setzt Selenskyj unter Druck
-https://www.t-online.de/nachrichten/ausland/usa/id_101574334/g20-gipfel-in-miami-trump-hofiert-putin-und-setzt-selenskyj-unter-druck.html
-Donald Trump macht den G20-Gipfel in Miami zur Machtdemonstration. Während er Wladimir Putin eine Bühne bietet, gerät die Ukraine weiter unter Druck. Die Europäer stehen vor einem diplomatischen Dilemma.
+Pestizidzulassungen: So wird Umwelt zur lästigen Nebensache abgewertet
+https://www.faz.net/aktuell/wissen/erde-klima/umweltbundesamt-verliert-vetorecht-drohen-mehr-pestizide-im-trinkwasser-201777215.html
 
-7aa479 · 2026-12-14 12:54 · Spiegel
+3dc171 · 2026-12-15 15:33 · taz
 
-Nachhaltiger Fisch: Diese Fische können Sie zu Weihnachten noch bedenkenlos essen
-https://www.spiegel.de/wissenschaft/nachhaltiger-fisch-elf-empfehlenswerte-arten-fuer-weihnachten-a-511943d8-1732-4128-9c63-4c7ff3d9bce8
-An den Festtagen kommt bei vielen Menschen Fisch auf den Tisch. Welche empfehlenswert sind, zeigt die »Guter Fisch«-Liste von Verbraucher- und Umweltschützern.
+Kommission zur Gesundheitsreform: Forderung nach Strafgebühr für eigenständige Facharztbesuche
+https://taz.de/Kommission-zur-Gesundheitsreform/!6238833/
 
-0e0887 · 2026-12-14 12:53 · ZDFheute
+6ed7bb · 2026-12-15 15:32 · ZDFheute
 
-Weidel-Auftritt bei Lanz: Kritik von Polens Außenminister
-https://www.zdfheute.de/politik/deutschland/alice-weidel-markus-lanz-kritik-polen-zweiter-weltkrieg-100.html
+Fraktionsspitzen zu aktuellen Themen
+https://www.phoenix.de/php/mediaplayer/vod_embed.php?cmsid=5255102
 
-fa0300 · 2026-12-14 12:52 · Spiegel
+a22940 · 2026-12-15 15:30 · Spiegel Politik
 
-China: Zahl der Toten bei Erdbeben steigt auf mehr als 60
-https://www.spiegel.de/panorama/china-zahl-der-toten-bei-erdbeben-steigt-auf-mehr-als-60-a-c7967487-e987-467f-95c7-030a912b9005
-Häuser stürzten ein, Menschen wurden unter Trümmern eingeschlossen: Bei einem Erdbeben in China gibt es zahlreiche Tote und Verletzte. Erschwert wird die Situation durch das Wetter.
+In der Ukraine-Frage hat Friedrich Merz jetzt ein neues Problem – seine Koalitionspartner
+https://www.spiegel.de/politik/deutschland/ukraine-in-der-ukrainefrage-hat-merz-jetzt-ein-neues-problem-seine-koalitionspartner-a-493bcc79-6b8d-4435-bb16-f23a042674a0
+Der G20-Gipfel hat wieder gezeigt, dass die Europäer in der Auseinandersetzung auf sich gestellt sind. Umso wichtiger wäre, dass die Koalition in dieser Frage steht. Doch auch dort schwindet der Rückhalt.
 
-17864a · 2026-12-14 12:50 · ZDFheute
+c441bf · 2026-12-15 15:29 · FAZ
 
-Das sind die Tiere des Jahres 2027
-https://www.zdfheute.de/wissen/tiere-des-jahres-nabu-100.html
+Rechtsstaatlichkeit: EU-Parlament stimmt für Aufhebung von Prüfverfahren gegen Ungarn
+https://www.faz.net/aktuell/politik/ausland/eu-parlament-stimmt-fuer-aufhebung-von-pruefverfahren-gegen-ungarn-201778105.html
 
-c04afd · 2026-12-14 12:49 · Spiegel, Spiegel Ausland
+6e2e15 · 2026-12-15 15:24 · n-tv Politik
 
-Großbritannien: London meldet russischen Hackerangriff auf Energieversorgung
-https://www.spiegel.de/ausland/grossbritannien-wirft-russland-cyberangriff-auf-energiesektor-vor-a-6051365a-0cc3-44ca-9f32-491550624c09
-Im Juli attackierten Hacker die britische Energieversorgung. Zuvor hatte es bereits einen Cyberangriff auf das polnische Stromnetz gegeben. In London macht man nun den Kreml verantwortlich – und erwartet weitere Schritte.
+Kiews Darstellung zurückgewiesen: Litauen sieht "normale russische Militärpräsenz" in Kaliningrad
+https://www.n-tv.de/politik/Litauen-sieht-normale-russische-Militaerpraesenz-in-Kaliningrad-id31648122.html
 
-acf379 · 2026-12-14 12:47 · FAZ
+c6a860 · 2026-12-15 15:21 · ZDFheute
 
-\10.000 Stellen fallen weg: Macht KI SAP überflüssig, Herr Klein?
-https://www.faz.net/aktuell/wirtschaft/unternehmen/christian-klein-streicht-erneut-10-000-stellen-macht-ki-sap-ueberfluessig-accg-201765289.html
+Wie sicher sind die Kryptografien von Bitcoin und Co.?
+https://www.zdfheute.de/wirtschaft/bitcoin-kryptowaehrung-quantencomputer-ki-100.html
 
-c77403 · 2026-12-14 12:44 · SZ Topthemen
+c65ce9 · 2026-12-15 15:14 · SZ Topthemen
 
-Falsche Vorhersagen: Das Känguru wartet noch auf die Einladung ins Weiße Haus
-https://www.sueddeutsche.de/panorama/prognosen-hellseher-astrologie-studie-falsche-vorhersagen-li.3594083
-Hellseherinnen und Astrologen hatten für 2026 etliche spektakuläre Ereignisse vorausgesagt. Die meisten waren falsch, manche aber auch nicht. Ein Zeichen für übersinnliche Kräfte?
+G-20-Gipfel: Merz, Meloni und Burnham retten die Ehre Europas
+https://www.sueddeutsche.de/meinung/merz-trump-putin-g20-li.3596502
+Die Mittelmächte behaupten sich auf Trumps Bühne mit klaren Ansagen an Putin. Aber der Gastgeber besteht auch hier darauf, dass nur er die Regeln festlegt.
 
-70267f · 2026-12-14 12:36 · ZDFheute
+5ac282 · 2026-12-15 15:13 · FAZ
 
-Trumps Baupläne: Was können die Demokraten stoppen?
-https://www.zdfheute.de/politik/ausland/trump-bauplaene-washington-demokraten-einfluss-100.html
+Trumps G-20-Gipfel: Wie nach einer Gehirnwäsche von Putin
+https://www.faz.net/aktuell/politik/ausland/g20-gipfel-warum-europa-nicht-auf-einen-neustart-hoffen-sollte-201776959.html
 
-45f489 · 2026-12-14 12:34 · taz
+571393 · 2026-12-15 15:13 · SZ Topthemen, SZ Politik
 
-Siegmund scheitert bei Theo Müller: Molkereimilliardär Müller lässt AfD-Regierungschef abblitzen
-https://taz.de/AfD-Ministerpraesident-wollte-ein-Werk-in-Rogaetz-retten--Theo-Mueller-lehnt-ab-und-Siegmund-aendert-ploetzlich-seine-Meinung/!6238338/
+Sachsen-Anhalt: Die Doppelrolle des Ulrich Siegmund
+https://www.sueddeutsche.de/politik/sachsen-anhalt-afd-siegmund-regierunsgerklaerung-li.3596244
+In seiner ersten Regierungserklärung gibt der AfD-Ministerpräsident von Sachsen-Anhalt den Versöhner und Verkäufer – und wird umgehend von seinem Fraktionschef konterkariert. Der holt zum Rundumschlag aus.
 
-b71b0f · 2026-12-14 12:33 · t-online
+4d5511 · 2026-12-15 15:12 · FAZ
 
-China-Spionage: Urteil gegen Ex-AfD-Mitarbeiter rechtskräftig
-https://www.t-online.de/nachrichten/deutschland/parteien/id_101575988/china-spionage-urteil-gegen-ex-afd-mitarbeiter-rechtskraeftig.html
-Jian G. spionierte jahrelang aus dem Europaparlament heraus für einen chinesischen Geheimdienst. Über seine Anfechtung gegen das Urteil ist nun entschieden
+Volkswagen: „Heute ist die letzte Chance, sonst knallt es ganz sicher“
+https://www.faz.net/aktuell/wirtschaft/unternehmen/vw-tarifstreit-eskaliert-ig-metall-fordert-personelle-aenderungen-im-vorstand-201777048.html
 
-5a2626 · 2026-12-14 12:31 · SZ Topthemen
+f2989f · 2026-12-15 15:12 · t-online
 
-FC Bayern: Kompany wird das Opfer seiner eigenen Extreme
-https://www.sueddeutsche.de/sport/fc-bayern-hoffenheim-kommentar-li.3595714
-Der Charakter des Fußballs von Vincent Kompany ist immer: Attacke. Doch es bringt nichts, weiter aufs Gaspedal zu drücken, wenn der Tank leer ist.
+UN-Bericht: Putins Armee drillt entführte Kinder aus der Ukraine
+https://www.t-online.de/nachrichten/ukraine/id_101578142/un-bericht-putins-armee-drillt-entfuehrte-kinder-aus-der-ukraine.html
+Schon im Kindergartenalter beginne die Indoktrination ukrainischer Kinder in den besetzten Gebieten, so ein neuer Bericht. Die Verantwortung sehen die Ermittler ganz oben.
 
-fcf9bb · 2026-12-14 12:27 · SZ Topthemen, SZ Politik
+feed12 · 2026-12-15 15:11 · FAZ
 
-Belarus: Ein Ehekrach, der die Opposition in Atem hält
-https://www.sueddeutsche.de/politik/belarus-sergej-tichanowskij-swetlana-tichanowskaja-alexander-lukaschenko-opposition-li.3592829
-Swetlana Tichanowskaja kämpft mit ihrem Mann Sergej gegen das Regime von Diktator Lukaschenko in Belarus. Doch nach seiner Freilassung aus dem Gefängnis gibt es Streit, Sergej wendet sich gegen sie – auch politisch.
+Pflaster für Alle: Blasphemie
+https://www.faz.net/aktuell/technik-motor/ein-blasenpflaster-ist-ein-wundermittel-201756691.html
 
-160f84 · 2026-12-14 12:27 · DW Deutsch
+01941f · 2026-12-15 15:10 · SZ Topthemen
 
-Beben in China trifft vor allem ländliche Gebiete
-https://www.dw.com/de/beben-in-china-trifft-vor-allem-l%C3%A4ndliche-gebiete/a-80218290
-Das Epizentrum des Bebens der Stärke 5,8 lag im bergigen Bezirk Huining. Mindestens 61 Menschen starben, mehr als 120 sind verletzt.
+FC Bayern: Alte, neue Problemposition
+https://www.sueddeutsche.de/sport/fc-bayern-probleme-abwehr-stanisic-laimer-li.3596550
+Schwachstelle rechts hinten: Die TSG Hoffenheim attackierte den FC Bayern vor allem über die Seite, auf der Josip Stanisic den verletzten Konrad Laimer vertritt – und sich dabei gerade schwertut.
 
-601e24 · 2026-12-14 12:26 · DW Deutsch
+57185c · 2026-12-15 15:09 · taz
 
-Nach Grubenunglück in Indien: Noch etwa 50 Arbeiter vermisst
-https://www.dw.com/de/nach-grubenungl%C3%BCck-in-indien-noch-etwa-50-arbeiter-vermisst/a-80218414
-Bei einer heftigen Explosion in einer Kohlemine im indischen Bundesstaat Westbengalen sind mindestens zwei Menschen getötet worden. Zahlreiche Bergleute wurden verschüttet.
+Barça-Frauen beim FC Bayern zu Gast: Unerschöpfliche neue Kräfte
+https://taz.de/Barca-Frauen-beim-FC-Bayern-zu-Gast/!6238677/
 
-e6f789 · 2026-12-14 12:24 · SZ Topthemen
+ef956e · 2026-12-15 15:03 · taz
 
-Leute: „Ich brauche ja auch Geld“
-https://www.sueddeutsche.de/panorama/promis-rainald-grebe-gesundheit-krankheit-auftritt-li.3595777
-Rainald Grebe möchte trotz gesundheitlicher Probleme wieder auftreten. Carolin Kebekus will die Liebe zu Deutschland nicht Rechtsextremen überlassen. Und ein Mitglied der Kelly-Familie behauptet: Ich kann nicht singen.
+EU-Antirassismusrichtlinie verletzt: Slowakei wegen Diskriminierung von Roma-Kindern verurteilt
+https://taz.de/Slowakei-wegen-Diskriminierung-von-Roma-Kindern-verurteilt/!6238803/
 
-bbe3d5 · 2026-12-14 12:22 · FAZ
+b5c19b · 2026-12-15 15:01 · Tagesschau
 
-Italien: Richterin soll 27 Urteile mit KI verfasst haben
-https://www.faz.net/aktuell/gesellschaft/kriminalitaet/richterin-in-italien-vor-gericht-hat-sie-27-urteile-mit-ki-verfasst-accg-201774168.html
+EuGH: Slowakei wegen Diskriminierung von Roma-Kindern verurteilt
+https://www.tagesschau.de/ausland/europa/eugh-slowakei-roma-diskriminierung-100.html
 
-4093d2 · 2026-12-14 12:18 · FAZ
+4a10d0 · 2026-12-15 15:00 · taz
 
-Investing: 2027 Will Be the Year of the Chip-Backed Bond
-https://www.faz.net/aktuell/wall-street-journal/shorter-term-financing-backed-by-chips-could-help-the-market-adjust-in-2027-201774190.html
+G20-Gipfel in Miami: Trump und Erdoğan kommen ins Geschäft
+https://taz.de/G20-Gipfel-in-Miami/!6238716/
 
-1a1490 · 2026-12-14 12:17 · Tagesschau
+2f4ed4 · 2026-12-15 14:59 · SZ Topthemen
 
-Ifo Institut senkt Wachstumsprognose für Deutschland
-https://www.tagesschau.de/wirtschaft/konjunktur/ifo-konjunkturprognose-winter-100.html
+Albatros „Wisdom“: Mit 75 Jahren: Wird sie noch mal Mutter?
+https://www.sueddeutsche.de/wissen/albatros-wisdom-midway-atoll-laysanalbatros-brutplatz-li.3596575
+Das älteste bekannte Albatros-Weibchen Wisdom ist wieder am Brutplatz auf dem Midway-Atoll aufgetaucht – mit einem neuen Partner an ihrer Seite.
 
-d76227 · 2026-12-14 12:17 · SZ Politik
+25a924 · 2026-12-15 14:56 · n-tv Politik
 
-Ex-Mitarbeiter von AfD-Politiker Krah: Spionage-Urteil rechtskräftig
-https://www.sueddeutsche.de/politik/ex-mitarbeiter-von-afd-politiker-krah-spionage-urteil-rechtskraeftig-li.3596109
+Erste AfD-Regierungserklärung: Kaffee, Kuchen, klamme Kasse
+https://www.n-tv.de/politik/Erste-Regierungserklaerung-von-AfD-Ministerpraesident-Siegmund-Kaffee-Kuchen-klamme-Kasse-id31647427.html
 
-8b5809 · 2026-12-14 12:15 · t-online
+9daa09 · 2026-12-15 14:51 · SZ Politik
 
-Co-Chef für die SPD: Die nächsten 48 Stunden sind für Schwesig entscheidend
-https://www.t-online.de/nachrichten/deutschland/innenpolitik/id_101575692/co-chef-fuer-die-spd-die-naechsten-48-stunden-sind-fuer-schwesig-entscheidend.html
-Wer wird Co-Chef der SPD neben Manuela Schwesig? Diese Frage ist noch immer offen. Und je länger das so ist, desto schwächer wirkt auch Schwesig.
+Sachsen-Anhalt: Siegmund kündigt harte Einsparungen an
+https://www.sueddeutsche.de/politik/sachsen-anhalt-ulrich-siegmund-afd-regierungserklaerung-sparmassnahmen-remigration-li.3596620
+Eine „Koordinierungsstelle Remigration“, weniger Fördermittel und neue Lehrpläne: Der neue AfD-Ministerpräsident gibt seine erste Regierungserklärung ab – geht aber selten ins Detail.
 
-30c374 · 2026-12-14 12:14 · n-tv Politik
+31565d · 2026-12-15 14:51 · SZ Politik
 
-Hintergründe des Hamas-Massakers: Israel beschließt Untersuchungskommission zum 7. Oktober
-https://www.n-tv.de/politik/Israel-beschliesst-Untersuchungskommission-zum-7-Oktober-id31643047.html
+Region Gomel: Größter Gefangenenaustausch im Ukraine-Krieg läuft
+https://www.sueddeutsche.de/politik/region-gomel-groesster-gefangenenaustausch-im-ukraine-krieg-laeuft-li.3596794
 
-3002cc · 2026-12-14 12:10 · Tagesschau
+999504 · 2026-12-15 14:43 · SZ Politik
 
-Israels Regierung setzt Untersuchungskommission zu Hamas-Überfall ein
-https://www.tagesschau.de/ausland/asien/israel-untersuchungskommission-ueberfall-hamas-gaza-krieg-100.html
+Trump-Gegner: US-Gericht weist Klage gegen Ex-FBI-Chef Comey ab
+https://www.sueddeutsche.de/politik/trump-gegner-us-gericht-weist-klage-gegen-ex-fbi-chef-comey-ab-li.3596788
 
-972fc2 · 2026-12-14 12:10 · ZDFheute
+eb4f60 · 2026-12-15 14:43 · taz
 
-Mauerläufer oder Maria Callas auf neuen Euro-Scheinen?
-https://www.zdfheute.de/wirtschaft/ezb-euro-banknoten-design-auswahl-100.html
+Berlin-Bashing von Ulrich Tukur: Berlin braucht keinen König
+https://taz.de/Sinnfreies-Berlin-Bashing/!6238695/
 
-cc9641 · 2026-12-14 12:04 · SZ Topthemen, SZ Wirtschaft
+5a504a · 2026-12-15 14:41 · Tagesschau
 
-Sachsen-Anhalt: Sofort 160 Jobs retten? Müller lässt Siegmund abblitzen
-https://www.sueddeutsche.de/wirtschaft/ulrich-siegmund-theo-mueller-sachsen-anhalt-molkerei-rogaetz-afd-schliessung-li.3594362
-Sachsen-Anhalts neuer Ministerpräsident Ulrich Siegmund wollte den Molkerei-Unternehmer Theo Müller davon überzeugen, das Werk Rogätz nicht zu schließen. Damit ist er gescheitert – trotz Müllers Nähe zur AfD.
+76 Vorschläge zum Umbau des Gesundheitssystems - was Experten raten
+https://www.tagesschau.de/inland/innenpolitik/expertenkommission-vorschlaege-reform-gesundheit-finanzierung-100.html
 
-f9092c · 2026-12-14 12:03 · SZ Topthemen, SZ Politik
+da9de7 · 2026-12-15 14:39 · t-online
 
-Bangladesch: Wehe, die Ex-Premierministerin kehrt zurück
-https://www.sueddeutsche.de/politik/sheikh-hasina-ex-premierministerin-bangladesch-gen-z-proteste-exil-indien-li.3593175
-Sheikh Hasina kündigt an, nach Dhaka zurückzukehren - trotz ihrer Verurteilung zum Tode. Damit löst sie Unruhe in ihrer Heimat aus. Für das Land wäre es besser, sie bliebe dort, wo sie ist.
+Verbrenner-Aus: EU-Parlament lockert Regeln – was ab 2035 noch geht
+https://www.t-online.de/nachrichten/ausland/eu/id_101577898/verbrenner-aus-eu-parlament-lockert-regeln-was-ab-2035-noch-geht.html
+Neue Benziner, Diesel und Hybride sollen auch nach 2035 in der EU zugelassen werden dürfen. So will es das Europaparlament. Das letzte Wort hat es damit aber noch nicht.
 
-688392 · 2026-12-14 12:00 · ZDFheute
+f87732 · 2026-12-15 14:39 · SZ Politik
 
-Mietwucher und Eigenbedarf: Kommission stellt Ergebnisse vor
-https://www.zdfheute.de/politik/deutschland/mieten-kosten-eigenbedarf-rechtslage-kommission-100.html
+Investmentfonds und Staatsanleihen: Der Ukraine-Krieg am Kapitalmarkt
+https://www.sueddeutsche.de/projekte/artikel/politik/ukraine-finanzierung-eu-kredit-krieg-russland-2026-e718734/
+Kiews Ausdauer im Abwehrkampf gegen Russland hängt auch vom Geld der EU ab. Deren Kreditwürdigkeit ist ein strategischer Vorteil gegen Russland. Aber ist der politische Wille der Europäer so groß wie ihre finanzielle Macht?
 
-961701 · 2026-12-14 12:00 · Bundestag aktuell
+718df2 · 2026-12-15 14:38 · SZ Politik
 
-Bürgerbeteiligung und Anerkennung von Unfruchtbarkeit als Krankheit
-https://www.bundestag.de/dokumente/textarchiv/2026/kw51-pa-petitionen-1237600
-Mit zwei Petitionen hat sich der Petitionsausschuss in seiner zweistündigen öffentlichen Sitzung am Montag, 14. Dezember 2026, befasst. Zunächst beriet er über eine Petition mit dem Titel "Volksabstimmung – Bürgerbeteiligung auch zwischen den Wahlen ermöglichen". Danach stand eine Petition zum…
+Wegen Plänen in Berlin: Dobrindt will Vergesellschaftung von Wohnungen erschweren
+https://www.sueddeutsche.de/politik/wegen-plaenen-in-berlin-dobrindt-will-vergesellschaftung-von-wohnungen-erschweren-li.3596721
 
-34c803 · 2026-12-14 11:58 · Spiegel Politik
+b93592 · 2026-12-15 14:38 · SZ Topthemen
 
-Manuela Schwesig: SPD-Frauen drängen auf weibliche Doppelspitze
-https://www.spiegel.de/politik/deutschland/spd-frauen-wuenschen-sich-erstmals-weibliche-doppelspitze-fuer-die-partei-a-c82ccc6c-46c8-43a8-b0ba-448965278808
-Bisher sucht Manuela Schwesig nach einem Partner für ihren möglichen SPD-Vorsitz. Doch in der SPD mehren sich nun Stimmen, dass es eine Partnerin sein soll. Es ist nicht die einzige geplante Neuerung der Genossinnen.
+Ulrich Siegmund: Der Marketing-Ministerpräsident
+https://www.sueddeutsche.de/meinung/ulrich-siegmund-regierungserklaerung-sachsen-anhalt-afd-kommentar-li.3596493
+In seiner ersten Regierungserklärung gibt Sachsen-Anhalts AfD-Ministerpräsident den lächelnden Verkäufer. Und an allem, was nicht funktioniert, sind die anderen schuld.
 
-2cf3f6 · 2026-12-14 11:58 · taz
+9e0215 · 2026-12-15 14:38 · taz
 
-Marion Kraft über Rassismuserfahrungen: „Wir brauchen diese Opfergeschichten nicht“
-https://taz.de/Marion-Kraft-ueber-Rassismuserfahrungen/!6234369/
+Ukrainische Minderjährige in Berlin: Jung und unsichtbar
+https://taz.de/Ukrainische-Minderjaehrige-in-Berlin/!6236986/
 
-6d8235 · 2026-12-14 11:56 · Tagesschau
+d6abbc · 2026-12-15 14:36 · SZ Topthemen, SZ Wirtschaft
 
-EU einigt sich auf Sanktionen gegen russischen Sport
-https://www.tagesschau.de/ausland/eu-sanktionspaket-russland-104.html
+Daniela Cavallo: VW-Betriebsratschefin fordert die Ablösung des Vorstands
+https://www.sueddeutsche.de/wirtschaft/volkswagen-daniela-cavallo-betriebsrat-ig-metall-tarifkonflikt-li.3596772
+„Mit diesem Konzernvorstand kannst du nicht mehr arbeiten“: Der Ton im Streit über die Zukunft bei Volkswagen verschärft sich deutlich.
 
-f75ec5 · 2026-12-14 11:46 · SZ Topthemen, SZ Wirtschaft
+499c57 · 2026-12-15 14:29 · taz
 
-Wirtschaftswachstum: Das Ifo-Institut betont: „Die Erholung ist intakt“
-https://www.sueddeutsche.de/wirtschaft/ifo-institut-konjunkturprognose-deutschland-wirtschaftswachstum-2026-li.3595977
-Die Wirtschaftsforscher aus München reduzieren die Erwartungen für das Wachstum in den kommenden Jahren leicht. Aber grundsätzlich bleibt das Ifo-Institut zuversichtlich.
+Vorstufe für selbstfahrende Autos: EU gibt grünes Licht für Teslas Fahrassistenzsystem
+https://taz.de/Teslas-Vorstufe-fuer-selbstfahrende-Autos-bekommt-gruenes-Licht-von-der-EU/!6238786/
 
-557ff6 · 2026-12-14 11:37 · Tagesschau
+e45af3 · 2026-12-15 14:13 · FAZ
 
-Erdbeben in China - mehr als 60 Tote im Nordwesten des Landes
-https://www.tagesschau.de/ausland/asien/china-erdbeben-tote-100.html
+Gestutzter Ausblick: Die Puma-Aktie kommt nicht in den Tritt
+https://www.faz.net/aktuell/finanzen/puma-erwartet-nach-gewinnwarnung-noch-hoehere-verluste-accg-201777147.html
 
-3f6461 · 2026-12-14 11:36 · ZDFheute
+509a44 · 2026-12-15 14:10 · ZDFheute
 
-Große Unterstützung für Schwesig - Heil noch nicht gesetzt
-https://www.zdfheute.de/politik/deutschland/spd-vorsitz-schwesig-heil-doppelspitze-100.html
+EU macht Weg für Teslas teilautonomes Fahren frei
+https://www.zdfheute.de/wirtschaft/unternehmen/tesla-fahrassistenzsystem-eu-staaten-zulassung-100.html
 
-0856f8 · 2026-12-14 11:34 · ZDFheute
+5b9d62 · 2026-12-15 14:03 · n-tv Politik
 
-Landtag Sachsen-Anhalt: Statements der Fraktionsspitzen
-https://www.phoenix.de/php/mediaplayer/vod_embed.php?cmsid=5254795
+Im direkten Vergleich: Manuela Schwesig würde Friedrich Merz klar schlagen
+https://www.n-tv.de/politik/Manuela-Schwesig-wuerde-Friedrich-Merz-klar-schlagen-id31647703.html
 
-95937e · 2026-12-14 11:23 · Tagesschau
+9dfc7a · 2026-12-15 14:02 · n-tv Politik
 
-Insolvenz von Character.AI: Wenn KI-Chatverläufe verkauft werden
-https://www.tagesschau.de/wissen/technologie/ki-chats-versteigerung-100.html
+"Kein Katalog von Grausamkeiten": Experten schlagen Gebühr für Aufenthalt in Notaufnahmen vor
+https://www.n-tv.de/politik/Experten-schlagen-Gebuehr-fuer-Aufenthalt-in-Notaufnahmen-vor-id31647810.html
 
-a1b913 · 2026-12-14 11:14 · taz
+0da0ef · 2026-12-15 14:02 · Tagesschau
 
-Signa-Ausstellung in Hamburg: Lautlos schreiendes Trauma
-https://taz.de/Signa-Ausstellung-in-Hamburg/!6232887/
+EU gibt grünes Licht für Teslas Fahrassistenten frei
+https://www.tagesschau.de/wirtschaft/unternehmen/eu-zulassung-tesla-fahrassistenzsystem-100.html
 
-0d876a · 2026-12-14 11:11 · FAZ
+3aafd9 · 2026-12-15 14:01 · ZDFheute
 
-Zinsanstieg und Baukosten: Der englische Häusermarkt stockt
-https://www.faz.net/aktuell/wirtschaft/immobilien-wohnen/mieten-vermieten/englands-haeusermarkt-in-der-krise-preise-fallen-vistry-am-abgrund-accg-201752812.html
+Ukraine und Russland starten größten Gefangenenaustausch
+https://www.zdfheute.de/politik/ausland/russland-ukraine-krieg-gefangenenaustausch-100.html
 
-771d1a · 2026-12-14 11:04 · t-online
+79c932 · 2026-12-15 14:00 · ZDFheute
 
-Eisenkot-Regierung: Israel setzt Untersuchungskommission zum 7. Oktober ein
-https://www.t-online.de/nachrichten/ausland/id_101575804/eisenkot-regierung-israel-setzt-untersuchungskommission-zum-7-oktober-ein.html
-Netanjahus Regierung hat eine unabhängige Untersuchung stets abgelehnt. Nun will die neue Führung die Hintergründe des Hamas-Massakers durch eine staatliche Kommission umfassend aufklären lassen.
+Intendanten: "Wir bleiben. Für Sachsen-Anhalt"
+https://www.zdfheute.de/politik/deutschland/intendanten-medien-sachsen-anhalt-staatsvertrag-100.html
 
-c9e65c · 2026-12-14 11:03 · taz
+fc87f5 · 2026-12-15 13:57 · FAZ
 
-Indoor-Golf in Berlin: Den bösen Mann bezwungen
-https://taz.de/Indoor-Golf-in-Berlin-Perfekte-Simulation-der-Wirklichkeit/!6238328/
+Versicherungen: Der nächste Schritt für Trade Republic
+https://www.faz.net/aktuell/finanzen/trade-republic-wird-versicherer-was-das-fuer-kunden-bedeutet-201777713.html
 
-ce5109 · 2026-12-14 11:00 · FAZ
+710ccc · 2026-12-15 13:47 · FAZ
 
-Koexistenz in Europa: Mit Russland in Frieden leben? Ja, das geht
-https://www.faz.net/aktuell/politik/ukraine/zukunft-gestalten-ein-frieden-ohne-freundschaft-mit-russland-accg-201745247.html
+Mitmachzirkus: Der Star ist das Kind
+https://www.faz.net/aktuell/akrobatik-fuer-grundschueler-wie-kinder-ueber-sich-hinauswachsen-201716920.html
 
-3417ea · 2026-12-14 10:55 · DW Deutsch
+5e9d6d · 2026-12-15 13:46 · FAZ
 
-Cyberattacke kostet Woolworths in Australien 109 Millionen Euro
-https://www.dw.com/de/cyberattacke-kostet-woolworths-in-australien-109-millionen-euro/a-80215904
-Ein Hackerangriff legt den Online-Shop des größten australischen Handelskonzerns weiterhin lahm. Es ist die bislang schwerwiegendste Attacke auf die Wirtschaft des Landes. Die Regierung ist alarmiert.
+Botanik-Kolumne: Die Tante aus Amerika
+https://www.faz.net/aktuell/wissen/ab-in-die-botanik/ueber-die-pekannuss-eine-aeltere-verwandte-der-walnuss-accg-201747991.html
 
-9b95b7 · 2026-12-14 10:51 · t-online
+92a7f3 · 2026-12-15 13:39 · Tagesschau
 
-EU-Kommission zahlt Hunderttausende Euro an verstorbene Pensionäre
-https://www.t-online.de/nachrichten/ausland/eu/id_101575536/eu-kommission-zahlt-hunderttausende-euro-an-verstorbene-pensionaere.html
-Lücken bei der Kontrolle von EU-Pensionen haben zu erheblichen Fehlzahlungen geführt. Der finanzielle Schaden könnte noch deutlich steigen.
+Handball-EM der Frauen: Deutschland trifft auf Kroatien
+https://www.sportschau.de/live-und-ergebnisse/handball/ehf-em-frauen/ma12000362/kroatien_deutschland/liveticker
 
-359c9b · 2026-12-14 10:44 · ZDFheute
+9e6666 · 2026-12-15 13:39 · ZDFheute
 
-Israel: Eisenkot-Regierung setzt Untersuchungskommission ein
-https://www.zdfheute.de/politik/ausland/eisenkot-hamas-angriff-7-oktober-aufklaerung-israel-nahost-100.html
+Saturn-Filialen: Nur eine einzige soll übrig bleiben
+https://www.zdfheute.de/wirtschaft/saturn-filialen-schliessen-ceconomy-media-markt-100.html
 
-c29966 · 2026-12-14 10:37 · DW Deutsch
+b785a7 · 2026-12-15 13:22 · ZDFheute
 
-Wie Russlands Ukraine-Krieg baltische Athleten zu Soldaten macht
-https://www.dw.com/de/wie-russlands-ukraine-krieg-baltische-athleten-zu-soldaten-macht/a-80047782
-Lettland, Litauen, Estland: Für junge Sportler an der Ostflanke der EU endet Training längst nicht mehr an der Ziellinie. Militärdienst, Freiwilligenmiliz und Wehrpflicht formen eine neue Generation.
+81 Milliarden Euro: Krankenkassen droht Finanzloch
+https://www.zdfheute.de/politik/deutschland/krankenversicherung-luecke-finanzkommission-gesundheit-100.html
 
-b53cfe · 2026-12-14 10:31 · n-tv Politik
+2f5027 · 2026-12-15 13:21 · n-tv Politik
 
-Millionenstadt im Visier: Weitet Russland seine Menschensafari in der Ukraine aus?
-https://www.n-tv.de/politik/Weitet-Russland-seine-Menschensafari-in-der-Ukraine-aus-id31642506.html
+Nach Benzin und Diesel: Russland schränkt Export von Flüssiggas ein
+https://www.n-tv.de/politik/Russland-schraenkt-Export-von-Fluessiggas-ein-id31647189.html
 
-8311d3 · 2026-12-14 10:29 · ZDFheute
+056de3 · 2026-12-15 13:13 · SZ Eilmeldungen
 
-Was ein Netzhautchip beim Sehen leisten kann
-https://www.zdfheute.de/ratgeber/gesundheit/netzhautchip-makuladegeneration-auge-sehen-100.html
+Etappensieg für Bund im Streit über Corona-Masken – BGH hebt Urteile auf
+https://www.sueddeutsche.de/politik/bundesregierung-liveblog-schutzmasken-corona-pandemie-bgh-urteile-maskenhaendler-li.3587609
+Wegen zu spät gelieferter Schutzmasken während der Pandemie verweigerte der Bund die Zahlung. Das Oberlandesgericht Köln entschied im Streit überwiegend zugunsten der Maskenhändler. Jetzt hebt Karlsruhe mehrere Urteile auf.
 
-cfea5a · 2026-12-14 10:24 · Tagesschau
+651b2c · 2026-12-15 13:09 · Spiegel Politik
 
-Störungen bei Meta-Diensten wie Facebook und WhatsApp offenbar behoben
-https://www.tagesschau.de/wirtschaft/unternehmen/meta-stoerungen-100.html
+Sachsen-Anhalt: Wie rechtsextrem ist der neue Staatskanzleichef Laurens Nothdurft?
+https://www.spiegel.de/politik/deutschland/sachsen-anhalt-wie-rechtsextrem-ist-der-neue-staatskanzleichef-laurens-nothdurft-a-e799a326-9f0d-4ee2-a604-73b582f7d6df
+Die Verbindungen von Laurens Nothdurft zum Nationalsozialismus werden von der AfD meist abgewiegelt. Ein Bücherregal und ein Artikel aus seiner Zeit bei der HDJ werfen Fragen zur Radikalität des Neuen in Siegmunds Kabinett auf.
 
-fa8f19 · 2026-12-14 10:18 · taz
+539c11 · 2026-12-15 13:07 · Tagesschau
 
-Nach Explosion in Serbien: Verschärfte Sicherheitsvorkehrungen für die Rüstungsbranche
-https://taz.de/Nach-Explosion-in-Serbien/!6238329/
+NATO-Länder kaufen "Patriot"-Raketen für 2,4 Milliarden Euro
+https://www.tagesschau.de/ausland/europa/nato-patriot-kauf-100.html
 
-66cc0f · 2026-12-14 10:06 · SZ Topthemen
+5689b2 · 2026-12-15 13:06 · DW Deutsch
 
-SZ-Serie: Wie hast du dich verändert: Geburten im Livestream
-https://www.sueddeutsche.de/leben/kegelrobbe-livestream-ndr-naturschutz-nordsee-li.3581876
-Kegelrobben waren fast verschwunden, jetzt kommen die Babys: Von heute an sendet der NDR fünf Tage lang live von einer Helgoländer Düne. Dort werden im Winter tausende Jungtiere geboren. Wie hast du dich verändert, Kegelrobbe?
+Venezuela verkündet "größte Amnestie-Aktion" der Geschichte
+https://www.dw.com/de/venezuela-verk%C3%BCndet-gr%C3%B6%C3%9Fte-amnestie-aktion-der-geschichte/a-80229040
+Kurz vor Weihnachten öffnen sich für zahlreiche politische Gefangene die Gefängnistore. Andere, die auf freiem Fuß sind, werden nicht weiter strafrechtlich verfolgt. Der US-Chefdiplomat applaudiert.
 
-26ba60 · 2026-12-14 09:58 · ZDFheute
+95c629 · 2026-12-15 13:04 · FAZ
 
-Ecuador ruft wegen El Niño den Notstand aus
-https://www.zdfheute.de/panorama/ecuador-notstand-el-nino-100.html
+Angriff auf Koch: „Herr Liang bewegte sich nicht und konnte sich nicht verteidigen“
+https://www.faz.net/aktuell/gesellschaft/kriminalitaet/mordprozess-in-new-york-17-jaehriger-naizaya-gaddist-droht-lebenslange-haft-accg-201777768.html
 
-e7b066 · 2026-12-14 09:50 · FAZ
+171f60 · 2026-12-15 13:04 · n-tv Politik
 
-Reform der Goethe-Uni: Schlappe für Schleiff
-https://www.faz.net/aktuell/rhein-main/frankfurt/frankfurter-uni-reform-zurueckgezogen-schlappe-fuer-den-praesidenten-201770834.html
+G20-Rede gegen Putin: In Miami schafft Merz einen herausragenden Moment
+https://www.n-tv.de/politik/politik_kommentare/In-Miami-schafft-Merz-einen-herausragenden-Moment-id31647591.html
 
-f3ca9c · 2026-12-14 09:48 · n-tv Politik
+8a70dc · 2026-12-15 13:00 · Tagesschau
 
-"Robuste" Verteidigung: Burnham: Russland steckt hinter großem Cyberangriff auf Energiesektor
-https://www.n-tv.de/politik/Burnham-Russland-steckt-hinter-grossem-Cyberangriff-auf-Energiesektor-id31642742.html
+Bedrohung durch Cybersabotage: Kommunen oft ungeschützt am Netz
+https://www.tagesschau.de/investigativ/report-mainz/kommunen-cyberangriffe-100.html
 
-b104d1 · 2026-12-14 09:43 · taz
+7b89fa · 2026-12-15 12:57 · Spiegel Politik
 
-Bericht des Paritätischen zu Wohnarmut: „Ärmere sind vom Wohnungsmarkt faktisch ausgeschlossen“
-https://taz.de/Bericht-des-Paritaetischen-zu-Wohnarmut/!6238311/
+Sachsen-Anhalt: Ulrich Siegmund kündigt Sparmaßnahmen an
+https://www.spiegel.de/politik/deutschland/sachsen-anhalt-ministerpraesident-ulrich-siegmund-kuendigt-sparmassnahmen-an-a-53da3d52-b4e1-4002-ad61-f45d17288596
+Die neue AfD-Regierung in Sachsen-Anhalt hat viel vor. Das Problem: der spärliche Haushalt. Ministerpräsident Siegmund will nun sparen – und gleichzeitig das 100-Tage-Programm seiner Partei umsetzen.
 
-2551b1 · 2026-12-14 09:29 · Tagesschau
+ad9e06 · 2026-12-15 12:55 · SZ Eilmeldungen
 
-Ringen um SPD-Vorsitz: Arbeitnehmerflügel will Heil als Co-Parteichef
-https://www.tagesschau.de/inland/innenpolitik/spd-parteivorsitz-heil-100.html
+Litauen: Ukraine übertreibt bei Russlands Kaliningrad-Plänen
+https://www.sueddeutsche.de/politik/ukraine-krieg-newsblog-russland-kaliningrad-litauen-li.3585810
+Litauens Präsident weist Angaben aus Kiew zu einem geplanten russischen Truppenaufmarsch in der Ostsee-Exklave Kaliningrad zurück. Für die ukrainische Rhetorik hat er trotzdem Verständnis.
 
-3790bd · 2026-12-14 09:21 · FAZ
+3c3fdd · 2026-12-15 12:46 · ZDFheute
 
-Miniatur Wunderland: Make America small again
-https://www.faz.net/aktuell/technik-motor/technik/suedamerika-jetzt-im-miniatur-wunderland-in-hamburg-accg-201754743.html
+Erfolg für Bund im Streit um Lieferung von Corona-Masken
+https://www.zdfheute.de/politik/deutschland/corona-masken-haendler-bund-urteil-bgh-100.html
 
-61abe3 · 2026-12-14 09:20 · SZ Topthemen
+578318 · 2026-12-15 12:37 · taz
 
-Niederlage in Hoffenheim: Der FC Bayern taumelt Richtung Weihnachtsbaum
-https://www.sueddeutsche.de/sport/fc-bayern-tsg-hoffenheim-niederlage-kompany-winterpause-li.3595608
-Das 1:3 gegen Hoffenheim beweist, dass die Münchner aus dem letzten Loch pfeifen. Ein vielsagender Satz von Trainer Kompany gibt Einblick in diesen Zustand – und es stellen sich Fragen nach Wintertransfers.
+Kurdischer Journalist Ahmet Polad: Lebenszeichen aus türkischer Haft
+https://taz.de/Kurdischer-Journalist-Ahmet-Polad/!6238659/
 
-dac112 · 2026-12-14 09:19 · taz
+2e060b · 2026-12-15 12:28 · Bundestag aktuell
 
-\+++ Nachrichten im Nahostkrieg +++: Israel setzt Untersuchungskommission zum 7. Oktober ein
-https://taz.de/-Nachrichten-im-Nahost-Krieg-/!6238315/
+\22. Dezember 2001: Bundestag beschließt den ISAF-Einsatz der Bundeswehr
+https://www.bundestag.de/dokumente/textarchiv/2001-12-22-isaf-1244830
+Am Samstag, 22. Dezember 2001, stimmte der Deutsche Bundestag in einer Sondersitzung mit großer Mehrheit der Beteiligung der Bundeswehr an der Internationalen Sicherheitsunterstützungstruppe für Afghanistan (International Security Assistance Force, ISAF) zu (14/7930(Dokument, öffnet ein neues…
 
-266c57 · 2026-12-14 09:16 · DW Deutsch
+1b6658 · 2026-12-15 12:20 · FAZ
 
-News kompakt: US-Präsident Donald Trump lädt zu G20-Treffen
-https://www.dw.com/de/news-kompakt-us-pr%C3%A4sident-donald-trump-l%C3%A4dt-zu-g20-treffen/a-80214881
-In Florida kommen die Staats- und Regierungschefs der G20-Staaten zusammen. US-Präsident Trump hat dazu in sein privates Golfresort geladen. Australien gedenkt des Terrorakts am Bondi Beach. Der DW-Nachrichtenüberblick.
+Bloch und der Postkolonialismus: Zur Rettung der Einheit des Menschengeschlechts
+https://www.faz.net/aktuell/wissen/geist-soziales/ernst-blochs-begriff-des-fortschritts-und-der-postkolonialismus-accg-201651136.html
 
-3c8742 · 2026-12-14 09:08 · ZDFheute
+fcbe2f · 2026-12-15 12:20 · SZ Eilmeldungen
 
-Wo die Schwachstellen der AfD-Regierung liegen
-https://www.zdfheute.de/politik/deutschland/sachsen-anhalt-afd-regierung-szenarien-politologe-muenkler-100.html
+Wortgefechte und Gesprächsangebote – so war Siegmunds erste Regierungserklärung
+https://www.sueddeutsche.de/politik/sachsen-anhalt-news-liveblog-afd-siegmund-regierungserklaerung-li.3591920
+Der rechtsextreme Ministerpräsident von der AfD kündigt im Landtag seine ersten Projekte an. Siegmunds Strategie wird klar, die Opposition reagiert scharf.
 
-a3e252 · 2026-12-14 09:00 · t-online
+e85f59 · 2026-12-15 12:17 · taz
 
-G20 bei Trump: Putin wird zugeschaltet – einer will ihn konfrontieren
-https://www.t-online.de/nachrichten/ukraine/id_101575198/g20-bei-trump-putin-wird-zugeschaltet-einer-will-ihn-konfrontieren.html
-Der Kreml-Autokrat kommt nicht zum G20-Gipfel – lässt sich dort aber zuschalten. Ein europäischer Regierungschef will diese Gelegenheit nutzen.
+Berechnung der Hans-Böckler-Stiftung: Reale Tariflöhne kaum noch gewachsen
+https://taz.de/Berechnung-der-Hans-Boecker-Stiftung/!6238703/
 
-edc727 · 2026-12-14 09:00 · taz
+0493df · 2026-12-15 12:12 · FAZ
 
-Debatte um SPD-Vorsitz: Stimmen für Heil mehren sich
-https://taz.de/Debatte-um-SPD-Vorsitz/!6238317/
+Baugesetzbuch: Städte sollen KI für Bebauungspläne nutzen
+https://www.faz.net/aktuell/wirtschaft/immobilien-wohnen/bauen-kaufen/bebauungsplaene-per-ki-bundestag-beschliesst-reform-des-baugesetzbuchs-accg-201759834.html
 
-e6d2b6 · 2026-12-14 08:47 · FAZ
+3354c0 · 2026-12-15 12:09 · FAZ
 
-Was Krankentransporte kosten: Die teuersten Fahrten der Republik
-https://www.faz.net/aktuell/wirtschaft/arm-und-reich/wie-das-gesundheitssystem-milliarden-bei-krankentransporten-sparen-koennte-accg-201755818.html
+London: Chinas neue Mega-Botschaft beunruhigt die Nachbarn
+https://www.faz.net/aktuell/wirtschaft/immobilien-wohnen/london-wieso-chinas-neue-mega-botschaft-die-anwohner-beunruhigt-accg-201751801.html
 
-b9a185 · 2026-12-14 08:43 · n-tv Politik
+ceb56a · 2026-12-15 12:07 · taz
 
-Aus für Saucenwerk besiegelt: Unternehmer Müller lässt AfD-Ministerpräsidenten abblitzen
-https://www.n-tv.de/politik/Unternehmer-Mueller-laesst-AfD-Ministerpraesidenten-abblitzen-id31642420.html
+Sachsen-Anhalts Umweltminister Beleites: Kein Geld für Verbände, die „gegen andere kämpfen“
+https://taz.de/AfD-Regierung-in-Sachsen-Anhalt/!6238476/
 
-011eca · 2026-12-14 08:41 · taz
+584cc3 · 2026-12-15 12:05 · Tagesschau
 
-\+++ Nachrichten im Ukrainekrieg +++: Russland kündigt Waffenruhe über Weihnachten an
-https://taz.de/-Nachrichten-im-Ukraine-Krieg-/!6238314/
+Dobrindt will Vergesellschaftungen per Gesetz erschweren
+https://www.tagesschau.de/inland/innenpolitik/dobrindt-gesetz-gegen-enteignung-von-wohnungen-100.html
 
-2d27ee · 2026-12-14 08:35 · t-online
+dcca0e · 2026-12-15 12:02 · DW Deutsch
 
-KI: Anthropic-Boss macht brisante Andeutung – Premier bittet um Hilfe
-https://www.t-online.de/nachrichten/ausland/internationale-politik/id_101575220/ki-anthropic-boss-macht-brisante-andeutung-premier-bittet-um-hilfe.html
-Australiens Premier Anthony Albanese fordert mehr Anstrengungen beim Schutz vor KI. Unterdessen macht Anthropic-Boss Amodei eine unheimliche Vorhersage.
+Milliardenauftrag zur Patriot-Raketenproduktion in Bayern
+https://www.dw.com/de/milliardenauftrag-zur-patriot-raketenproduktion-in-bayern/a-80228301
+Nach fast fünf Jahren Ukraine-Krieg sind die Vorräte an Flugabwehrraketen in Europa beträchtlich zusammengeschrumpft. Die Beschaffungsagentur der NATO steuert gegen.
 
-3a4421 · 2026-12-14 08:34 · Spiegel Politik
+92f883 · 2026-12-15 12:00 · taz
 
-AfD: Linke setzt auf antifaschistische Wirtschaftspolitik gegen Rechts
-https://www.spiegel.de/politik/deutschland/linke-will-mit-antifaschistischer-wirtschaftspolitik-gegenmacht-zur-afd-aufbauen-a-56d8ff22-bd17-40d5-80b7-78f43cdd1d7a
-Die Linke will mit besserer Sozialpolitik und gemeinsamer Arbeit in den Parlamenten wie auf der Straße die AfD bekämpfen. Das hat der Parteivorstand beschlossen – und dabei nicht nur die Rechtsextremen ins Visier genommen.
+Armenische Identität: Russisch als Fenster zur Welt
+https://taz.de/Russisch-ist-in-Armenien-weiterhin-mehr-als-eine-Fremdsprache-Was-macht-das-mit-dem-Land/!6237223/
 
-16eeb8 · 2026-12-14 08:31 · taz
+b46923 · 2026-12-15 11:59 · n-tv Politik
 
-Wildbiene des Jahres 2027: Ein Prädikat für Andersartigkeit
-https://taz.de/Wildbiene-des-Jahres-2027/!6238312/
+Erste Regierungserklärung: Siegmund will bei Abschiebung und Lehrplänen aufs Tempo drücken
+https://www.n-tv.de/politik/Siegmund-will-bei-Abschiebung-und-Lehrplaenen-aufs-Tempo-druecken-id31647325.html
 
-f99f6c · 2026-12-14 08:30 · ZDFheute
+36e115 · 2026-12-15 11:54 · taz
 
-G20-Gipfel: Merz bittet Xi um Einflussnahme in Moskau
-https://www.zdfheute.de/politik/ausland/g20-gipfel-merz-xi-ukraine-russland-100.html
+Außenbeauftragte Kallas besucht Israel: Brüssel hofft auf Neustart
+https://taz.de/EU-hofft-auf-Neustart-der-Beziehungen-zu-Israel/!6238685/
 
-b215ec · 2026-12-14 08:17 · FAZ
+f50fec · 2026-12-15 11:45 · Tagesschau
 
-Interstellare Raumfahrt: Auf dem Weg zu den Sternen
-https://www.faz.net/aktuell/wissen/weltraum/interstellare-raumfahrt-wie-weit-sind-wir-wirklich-von-reisen-zu-den-naechsten-sternen-entfernt-accg-201745619.html
+Sachsen-Anhalt: Siegmund will Gendersprache verbieten und viel sparen
+https://www.tagesschau.de/inland/innenpolitik/siegmund-regierungserklaerung-afd-magdeburg-100.html
 
-3bbcd5 · 2026-12-14 08:01 · Tagesschau
+90958e · 2026-12-15 11:45 · taz
 
-Ecuador ruft wegen El Niño Notstand aus
-https://www.tagesschau.de/ausland/ecuador-notstand-el-nino-100.html
+Maria-Lazar-Renaissance erreicht Lübeck: Flucht in reizvoller Lightshow
+https://taz.de/Maria-Lazar-Renaissance-erreicht-Luebeck/!6238358/
 
-b9107c · 2026-12-14 08:00 · t-online
+c735dc · 2026-12-15 11:41 · n-tv Politik
 
-Umsturz geplant? Kuba soll Donald Trumps Drohungen nicht mehr glauben
-https://www.t-online.de/nachrichten/ausland/usa/id_101573316/umsturz-geplant-kuba-soll-donald-trumps-drohungen-nicht-mehr-glauben.html
-Die US-Regierung versucht weiter, das kubanische Regime zum Einsturz zu bringen. Allerdings scheint Donald Trump nicht mehr zu wissen, wie.
+Ziviles Wahrzeichen im Visier: Militärkoalition vereitelt Huthi-Angriffe auf Riad
+https://www.n-tv.de/politik/Militaerkoalition-vereitelt-Huthi-Angriffe-auf-Riad-id31647421.html
 
-d4d96d · 2026-12-14 08:00 · taz
+55a148 · 2026-12-15 11:34 · ZDFheute
 
-Meteorologe über Klima-Anpassung: „Man könnte die Dächer weiß streichen“
-https://taz.de/Meteorologe-ueber-Klima-Anpassung/!6230708/
+Regierungserklärung Siegmund und Aussprache
+https://www.phoenix.de/regierungserklaerung-a-5254888.html
 
-0842b8 · 2026-12-14 07:57 · n-tv Politik
+574ef0 · 2026-12-15 11:33 · Tagesschau
 
-Angriff mit Drohnen und Raketen: Iran nimmt US-Militär in Kuwait unter Feuer
-https://www.n-tv.de/politik/Iran-nimmt-US-Militaer-in-Kuwait-unter-Feuer-id31642233.html
+G20-Gipfel in Florida endet - Energie und Innovation im Fokus
+https://www.tagesschau.de/ausland/amerika/g20-tag-zwei-zu-energie-handel-und-ki-100.html
 
-ae27fd · 2026-12-14 07:54 · n-tv Politik
+0c552b · 2026-12-15 11:32 · taz
 
-"Die beste Location": Trump lädt in kurioses goldenes Domizil zum G20-Gipfel
-https://www.n-tv.de/politik/Trump-laedt-in-kurioses-goldenes-Domizil-zum-G20-Gipfel-id31642286.html
+BSW will Rundfunk umbauen: Niemand hat die Absicht, den ÖRR zu zerschlagen
+https://taz.de/BSW-will-Rundfunk-umbauen/!6238613/
 
-0136a8 · 2026-12-14 07:53 · n-tv Politik
+0648cb · 2026-12-15 11:19 · Tagesschau
 
-Ihr Vater brachte sie ins Spiel: Ivanka Trump winkt ab - kein Interesse an UN-Topjob
-https://www.n-tv.de/politik/Ivanka-Trump-winkt-ab-kein-Interesse-an-UN-Topjob-id31642232.html
+Saturn verschwindet aus Innenstädten - Marke soll bleiben
+https://www.tagesschau.de/wirtschaft/unternehmen/saturn-filialen-verschwinden-aus-innenstaedten-100.html
 
-f2d73e · 2026-12-14 07:52 · t-online
+7994eb · 2026-12-15 11:10 · FAZ
 
-Ukraine-Krieg \| Britischer Geheimdienst warnt: Putin will uns schwächen
-https://www.t-online.de/nachrichten/ukraine/id_101564854/ukraine-krieg-britischer-geheimdienst-warnt-putin-will-uns-schwaechen.html
-Die US-Regierung hat die Ukraine nicht zum G20-Gipfel eingeladen. Die Ukraine baut ein neues Zentralkommando der Armee auf. Alle Nachrichten im Newsblog.
+Schafft Besinnlichkeit: Warum man vor Weihnachten aufräumen sollte
+https://www.faz.net/aktuell/rhein-main/wirtschaft/vor-weihnachten-aufraeumen-warum-ordnung-in-der-adventszeit-so-wichtig-ist-accg-201737889.html
 
-0b4946 · 2026-12-14 07:34 · Tagesschau
+4a0dfa · 2026-12-15 10:57 · n-tv Politik
 
-UN fordern Ausweitung der Winterhilfe für den Gazastreifen
-https://www.tagesschau.de/ausland/asien/un-gaza-winterhilfe-100.html
+RTL/ntv-Trendbarometer: AfD legt zu, Union verliert - der Abstand ist so groß wie nie
+https://www.n-tv.de/politik/AfD-legt-zu-Union-verliert-der-Abstand-ist-so-gross-wie-nie-id31647053.html
 
-b3db81 · 2026-12-14 07:30 · ZDFheute
+77a5e3 · 2026-12-15 10:49 · FAZ
 
-So leicht wird man Heilpraktiker
-https://www.zdfheute.de/wissen/heilpraktiker-beruf-pruefung-regeln-100.html
+Mathematik und KI: Jetzt wird es transzendent
+https://www.faz.net/aktuell/wissen/computer-mathematik/ki-modell-von-openai-beweist-unter-anderem-die-schanuel-und-die-abc-vermutung-accg-201774521.html
 
-a82de0 · 2026-12-14 07:27 · FAZ
+1830aa · 2026-12-15 10:48 · Tagesschau
 
-Europa im Weltall: Im großen All darf es keine Kleinstaaterei geben
-https://www.faz.net/aktuell/wirtschaft/unternehmen/iceye-will-avio-uebernehmen-im-grossen-all-darf-es-keine-kleinstaaterei-geben-201766602.html
+Wie AfD-Chefin Weidel von Siegmunds Erfolg profitieren will
+https://www.tagesschau.de/inland/innenpolitik/afd-sachsen-anhalt-weidel-siegmund-100.html
 
-94c12b · 2026-12-14 07:16 · taz
+07c7e8 · 2026-12-15 10:43 · Tagesschau
 
-Anti-Gewalt-Maßnahmen in Baltimore: Wie eine Stadt das Morden verlernt
-https://taz.de/Anti-Gewalt-Massnahmen-in-Baltimore/!6234365/
+Russland und Ukraine tauschen mehr als 3.000 Gefangene aus
+https://www.tagesschau.de/ausland/europa/gefangenenaustausch-ukraine-russland-110.html
 
-3fad48 · 2026-12-14 07:15 · Tagesschau
+2df8c3 · 2026-12-15 10:37 · t-online
 
-Australien gedenkt der Opfer des Anschlags am Bondi Beach
-https://www.tagesschau.de/ausland/gedenken-bondi-beach-102.html
+Krieg in der Ukraine: Putin droht Europa – und das ist teuer für Russland
+https://www.t-online.de/nachrichten/ukraine/id_101576256/krieg-in-der-ukraine-putin-droht-europa-und-das-ist-teuer-fuer-russland.html
+Russland greift ukrainische Städte an und droht Europa mit Krieg. Doch an der Front erleidet Russland hohe Verluste, ohne viel Gelände zu gewinnen. Putin schwächt sich mit seinem Eskalationskurs selbst.
 
-901b41 · 2026-12-14 07:15 · taz
+5727cf · 2026-12-15 10:35 · n-tv Politik
 
-Bund-Länder-Arbeitsgruppe: Ein AfD-Verbot wäre eine Verstümmelung der Demokratie
-https://taz.de/Bund-Laender-Arbeitsgruppe/!6238109/
+Produktion in Deutschland: Nato erteilt Milliardenauftrag für Flugabwehrraketen
+https://www.n-tv.de/politik/Nato-erteilt-Milliardenauftrag-fuer-Flugabwehrraketen-id31646483.html
 
-d2cb2d · 2026-12-14 07:14 · taz
+aa41c7 · 2026-12-15 10:34 · ZDFheute
 
-Recht für Indigene in Australien: Land für die, die darauf leben
-https://taz.de/Recht-fuer-Indigene-in-Australien/!6234321/
+Debatte im Europaparlament zum Automobilpaket
+https://www.phoenix.de/php/mediaplayer/vod_embed.php?cmsid=5255028
 
-1792c0 · 2026-12-14 07:00 · taz
+e3039e · 2026-12-15 10:32 · Tagesschau
 
-Jugendliche im Märkischen Viertel: In der Ruhe liegt die Wut
-https://taz.de/Jugendliche-im-Maerkischen-Viertel/!6236871/
+Nach tödlichem Unfall auf A24: Busfahrer kommt in Untersuchungshaft
+https://www.tagesschau.de/inland/regional/mecklenburgvorpommern/nach-busunglueck-auf-a24-fahrer-kommt-in-untersuchungshaft,flixbus-192.html
 
-e24243 · 2026-12-14 06:57 · Spiegel Politik
+1a5d98 · 2026-12-15 10:31 · ZDFheute
 
-Russland: Friedrich Merz will mit China gemeinsam Druck auf Kreml ausüben
-https://www.spiegel.de/politik/deutschland/friedrich-merz-will-mit-china-gemeinsam-druck-auf-russland-ausueben-a-ca8c6458-d207-41cd-8e4b-7e822ab3bcaf
-US-Präsident Trump lädt zum G20-Gipfel und hat ausschließlich Wirtschaftsthemen geplant. Kanzler Merz hingegen will über die Ukraine reden – und hofft auf einen mächtigen Verbündeten.
+Wann ein gebrochener Knöchel operiert werden muss
+https://www.zdfheute.de/ratgeber/gesundheit/sprunggelenk-gebrochen-op-sprunggelenksfraktur-heilung-100.html
 
-22ffac · 2026-12-14 06:43 · Tagesschau
+046476 · 2026-12-15 10:11 · ZDFheute
 
-Explosionen in Sprengstofffabrik: Große Trauer und viele Spekulationen
-https://www.tagesschau.de/ausland/europa/serbien-sprengstofffabrik-tote-100.html
+Clüver Ashbrook: "Da haben wir ihn wieder - den Außenkanzler"
+https://www.zdfheute.de/politik/ausland/g20-gipfel-friedrich-merz-putin-ukraine-cluever-ashbrook-100.html
 
-d31fc7 · 2026-12-14 06:38 · Spiegel Politik
+e19837 · 2026-12-15 10:06 · n-tv Politik
 
-AfD: Streit über V-Leute in der Partei spaltet Regierungskoalition
-https://www.spiegel.de/politik/deutschland/spd-und-cdu-uneins-ueber-umgang-mit-v-leuten-in-der-afd-a-a09231a2-aa8c-4764-822d-b12158ec2e06
-Der Verfassungsschutz erhält Kenntnisse über den Rechtsextremismus in der AfD auch über eingeschleuste V-Leute. Kommt ein Prüfverfahren, müssten diese wohl abgezogen werden – doch das ist in den Regierungsparteien umstritten.
+Neue Verfassungsschutz-Vorwürfe: AfD-Chef nennt das neue Gutachten "hanebüchen und großer Unsinn"
+https://www.n-tv.de/politik/AfD-Chef-nennt-das-neue-Gutachten-hanebuechen-und-grosser-Unsinn-id31646892.html
 
-b81e1e · 2026-12-14 06:28 · Tagesschau
+82574c · 2026-12-15 10:04 · FAZ
 
-2026 ist ein Rekordjahr für Fusionen und Übernahmen
-https://www.tagesschau.de/wirtschaft/unternehmen/fusionen-uebernahmen-jpmorgan-rekordjahr-100.html
+Plünderung nach Demonstration: Zwei Frauen gegen den Mob in der Frankfurter Krawallnacht
+https://www.faz.net/aktuell/rhein-main/frankfurt/anastasia-davari-hat-sich-pluenderern-in-frankfurt-entgegengestellt-accg-201772430.html
 
-310bc4 · 2026-12-14 06:24 · FAZ
+0a03b8 · 2026-12-15 10:00 · FAZ
 
-F.A.Z. exklusiv: Der Mittelstand fürchtet untragbare Stromkosten
-https://www.faz.net/aktuell/wirtschaft/klima-nachhaltigkeit/netzentgeltreform-15-verbaende-warnen-vor-hoeheren-stromkosten-fuer-den-mittelstand-accg-201771440.html
+ÜberwachungsKameras: Ganoven haben keine Geduld
+https://www.faz.net/aktuell/technik-motor/digital/ueberwachungskameras-im-test-so-schrecken-sie-ungebetene-besucher-ab-accg-201733525.html
 
-d1f64d · 2026-12-14 06:16 · DW Deutsch
+3eeab6 · 2026-12-15 09:59 · taz
 
-G20: Wie viel kann der Gipfel bewirken?
-https://www.dw.com/de/g20-wie-viel-kann-der-gipfel-bewirken/a-80200878
-Handelsstreit und geopolitische Spannungen nehmen zu. Experten halten die G20 trotzdem für entscheidend, wenn es um die globale Zusammenarbeit geht.
+\+++ Nachrichten im Ukrainekrieg +++: Trump lobt den deutschen Kanzler
+https://taz.de/-Nachrichten-im-Ukraine-Krieg-/!6238624/
 
-761323 · 2026-12-14 05:42 · Spiegel Politik
+3ed72f · 2026-12-15 09:56 · ARD
 
-News: G20-Gipfel in Miami, Donald Trump, SPD, Christine Lagarde
-https://www.spiegel.de/politik/deutschland/news-g20-gipfel-in-miami-spd-streitet-ueber-schwesigs-co-vorsitzenden-lagarde-stellt-neue-euro-scheine-vor-a-e02e5f0a-dbf4-4fb6-b7c7-a0439ace84fd
-In Miami lädt Trump zum G20-Gipfel. In der SPD macht man der designierten Co-Chefin Schwesig das Leben schon vor dem Start schwer. Und in Zukunft zahlen wir vielleicht mit Vögeln und Flüssen. Das ist die Lage am Montagmorgen.
+Aufgaben und Leistungen der ARD – Programm und Public Value
+https://www.ard.de/die-ard/aufgaben-der-ard/aufgaben-und-leistungen-der-ard-100.html
 
-d97078 · 2026-12-14 05:32 · FAZ
+fc102e · 2026-12-15 09:41 · n-tv Politik
 
-Frühstartrente: Wie aus 50 Euro im Monat eine Million wird
-https://www.faz.net/aktuell/finanzen/fruehstartrente-fuer-kinder-wie-aus-50-euro-im-monat-eine-million-wird-accg-201766230.html
+Kein Beschluss in diesem Jahr: Koalition muss Einkommensteuerreform wohl verschieben
+https://www.n-tv.de/politik/Koalition-muss-Einkommensteuerreform-wohl-verschieben-id31646665.html
 
-204f07 · 2026-12-14 05:28 · Tagesschau
+11c226 · 2026-12-15 09:35 · taz
 
-G20 in Miami - Trumps etwas anderer Gipfel
-https://www.tagesschau.de/ausland/amerika/usa-g20-gipfel-100.html
+Brasiliens bekanntester Indigener tot: Ein Leben für den Regenwald
+https://taz.de/Brasiliens-bekanntester-Indigene-ist-tot/!6238619/
 
-21ab4a · 2026-12-14 03:45 · n-tv Politik
+f1ae49 · 2026-12-15 09:18 · taz
 
-"Putin versucht, uns zu spalten": Britisches Militär erwartet mehr hybride Angriffe Russlands
-https://www.n-tv.de/politik/Britisches-Militaer-erwartet-mehr-hybride-Angriffe-Russlands-id31641974.html
+Gesetz gegen Enteignungen: Dobrindt macht Tempo gegen Rot-Grün-Rot
+https://taz.de/Gesetz-gegen-Enteignungen/!6238616/
 
-d49aba · 2026-12-14 03:43 · n-tv Politik
+d25d65 · 2026-12-15 09:09 · FAZ
 
-Trump für "respektvollen" Umgang: Britischer Premier will Putin bei G20-Gipfel mit Ukraine-Krieg konfrontieren
-https://www.n-tv.de/politik/Britischer-Premier-will-Putin-bei-G20-Gipfel-wegen-Ukraine-Krieg-zur-Rede-stellen-id31641858.html
+Immobilien vor Gericht: Kläger sägt überstehende Äste vom Baum des Nachbarn ab
+https://www.faz.net/aktuell/wirtschaft/immobilien-wohnen/garten/nachbarn-vor-gericht-wieso-eigenmaechtiges-saegen-nichts-bringt-accg-201663232.html
 
-caf21c · 2026-12-14 03:25 · Tagesschau
+e96f6a · 2026-12-15 09:01 · DW Deutsch
 
-G20-Treffen in Miami: Hoffnung auf Wachstum, Sorge vor Eskalation
-https://www.tagesschau.de/ausland/amerika/g20-miami-perspektive-china-100.html
+News kompakt: Merz kritisiert Putin bei G20-Gipfel
+https://www.dw.com/de/news-kompakt-merz-kritisiert-putin-bei-g20-gipfel/a-80226272
+Auf dem G20-Gipfel in Miami hat es scharfe Kritik an Russlands Präsidenten Putin und dem russischen Krieg gegen die Ukraine gegeben. Der brasilianische Umweltaktivist Raoni ist tot. Der DW-Nachrichtenüberblick.
 
-a7b781 · 2026-12-14 02:11 · Tagesschau
+faa7fa · 2026-12-15 08:53 · t-online
 
-Ausschreitungen im Libanon: Eine erbitterte Machtprobe
-https://www.tagesschau.de/ausland/asien/libanon-hisbollah-machtkampf-ausschreitungen-100.html
+G20-Gipfel: Trump lädt Jensen Huang zum Dinner ein – doch der sagt ab
+https://www.t-online.de/nachrichten/ausland/usa/id_101576914/g20-gipfel-trump-laedt-jensen-huang-zum-dinner-ein-doch-der-sagt-ab.html
+Trump empfängt die Welt in seiner Privatresidenz. Eingeladen ist offenbar auch ein mächtiger Techunternehmer. Doch der sagt seine Teilnahme in letzter Minute ab.
 
-6844af · 2026-12-14 02:00 · n-tv Politik
+4dc095 · 2026-12-15 08:49 · Tagesschau
 
-Rhein warnt vor "Blindflug": SPD-Vize sieht bei AfD-Verbot keinen Zwang zum V-Leute-Abzug
-https://www.n-tv.de/politik/SPD-Vize-sieht-bei-AfD-Verbot-keinen-Zwang-zum-V-Leute-Abzug-id31641872.html
+"Hidden Champions" an der Börse - das Beispiel Symrise
+https://www.tagesschau.de/wirtschaft/unternehmen/hidden-champions-dax-boerse-symrise-100.html
 
-dea984 · 2026-12-14 01:25 · n-tv Politik
+f07467 · 2026-12-15 08:20 · ZDFheute
 
-"Caren Miosga" zur AfD: Steinbrück will AfD-Politiker verbieten: "Würde bei Herrn Höcke anfangen"
-https://www.n-tv.de/politik/Steinbrueck-will-AfD-Politiker-verbieten-Wuerde-bei-Herrn-Hoecke-anfangen-id31641877.html
+Prien sichert Gedenkstätten "verlässliche Perspektive" zu
+https://www.zdfheute.de/politik/deutschland/sachsen-anhalt-prien-gedenkstaetten-100.html
 
-f88e8c · 2026-12-14 00:00 · Tagesschau
+147443 · 2026-12-15 08:13 · taz
 
-Freiburg siegt im Südwest-Duell bei Mainz
-https://www.sportschau.de/regional/swr/swr-abgezockter-sc-freiburg-siegt-im-suedwest-duell-beim-fsv-mainz-05-100.html
+Linksradikales Hausprojekt Rigaer94: Mit der Tür ins Haus gefallen
+https://taz.de/Linksradikales-Hausprojekt-in-Berlin/!6238590/
 
-965f4f · 2026-12-14 00:00 · Tagesschau
+255327 · 2026-12-15 08:06 · Spiegel Politik
 
-Hoffenheims Hlozek bestraft verunsicherte Bayern
-https://www.sportschau.de/fussball/bundesliga/hoffenheims-hlozek-bestraft-verunsicherte-bayern,spielbericht-hoffenheim-bayern-100.html
+CDU/CSU und SPD müssen Reformen von Einkommensteuer und Arbeitsrecht wohl verschieben
+https://www.spiegel.de/politik/deutschland/koalition-muss-reformen-bei-einkommensteuer-und-arbeitsrecht-wohl-verschieben-a-040a6972-06b1-4ea0-a69c-a93efc40babc
+Union und SPD wollten Erwerbstätige zu Beginn des kommenden Jahres spürbar entlasten. Doch nach SPIEGEL-Informationen hakt es massiv: Die Reform der Einkommensteuer dürfte sich genauso verzögern wie die Flexibilisierung des Arbeitsrechts.
 
-50c72d · 2026-12-14 00:00 · Tagesschau
+299be2 · 2026-12-15 07:46 · ZDFheute
 
-Leverkusen präsentiert sich in Bremen als echter Titelkandidat
-https://www.sportschau.de/fussball/bundesliga/leverkusen-praesentiert-sich-als-echter-titelkandidat,spielbericht-bremen-bayer-100.html
+USA und Indien beschließen Handelsabkommen
+https://www.zdfheute.de/politik/ausland/usa-indien-handelsabkommen-g20-100.html
 
-37e4c3 · 2026-12-13 23:32 · Tagesschau
+1dd229 · 2026-12-15 07:45 · Bundestag aktuell
+
+Friedenslicht aus Bethlehem erreicht den Deutschen Bundestag
+https://www.bundestag.de/dokumente/textarchiv/2026/kw51-advent-1245142
+Seit vielen Jahren gehört die Übergabe des Friedenslichts aus Bethlehem zur Vorweihnachtszeit im Deutschen Bundestag. Am Montag, 14. Dezember 2026, nahm Bundestagsvizepräsident Bodo Ramelow (Die Linke) die Flamme vom Ring deutscher Pfadfinder\*innenverbände e. V. entgegen. Die Begegnung stand in…
+
+91826f · 2026-12-15 07:43 · n-tv Politik
+
+Neue Ziele für Atomwaffen: Nordkorea droht mit "unvorstellbar radikalem Wandel"
+https://www.n-tv.de/politik/Nordkorea-droht-mit-unvorstellbar-radikalem-Wandel-id31646145.html
+
+5779df · 2026-12-15 07:43 · Tagesschau
+
+Klimaanpassung: Europas Wälder brauchen Milliarden neue Setzlinge
+https://www.tagesschau.de/ausland/europa/waelder-setzlinge-klimawandel-100.html
+
+b48e8e · 2026-12-15 07:38 · FAZ
+
+ETF oder aktiver Fonds: Wie man mit Anleihefonds den KI-Schock abfedert
+https://www.faz.net/premium/meine-finanzen/zinsen/anleihe-etf-oder-aktive-fonds-wie-man-den-ki-schock-abfedert-accg-201774796.html
+
+4944c6 · 2026-12-15 07:36 · FAZ
+
+Kryptowährung: Ist Bitcoin am Ende?
+https://www.faz.net/premium/meine-finanzen/bitcoin-im-krypto-winter-updates-sind-notwendig-accg-201775445.html
+
+232043 · 2026-12-15 07:34 · FAZ
+
+Hedgefonds: Das Etikett führt bei Hedgefonds in die Irre
+https://www.faz.net/premium/meine-finanzen/vermoegensaufbau/hedgefonds-warum-das-etikett-anleger-in-die-irre-fuehrt-accg-201774450.html
+
+676ca7 · 2026-12-15 07:21 · FAZ
+
+Musikhaus Thomann: Gegen diesen Mann hat selbst Amazon keine Chance
+https://www.faz.net/aktuell/karriere-hochschule/unternehmergespraech/thomann-musikhaus-gegen-diesen-mann-hat-selbst-amazon-keine-chance-accg-201698362.html
+
+b8ada2 · 2026-12-15 07:19 · n-tv Politik
+
+Auch Militärs betroffen: Venezuelas Präsidentin begnadigt 1200 Menschen
+https://www.n-tv.de/politik/Venezuelas-Praesidentin-begnadigt-1200-Menschen-id31646125.html
+
+e87671 · 2026-12-15 07:19 · n-tv Politik
+
+Geld soll ins Programm fließen: BSW will "neue Strukturen" des ÖRR mit AfD erarbeiten
+https://www.n-tv.de/politik/BSW-will-neue-Strukturen-des-OeRR-mit-AfD-erarbeiten-id31646173.html
+
+d8daeb · 2026-12-15 07:03 · taz
+
+Rechtsextremismus und Männlichkeit: Männer haben eine Wahl
+https://taz.de/Rechtsextremismus-und-Maennlichkeit/!6238416/
+
+9198a0 · 2026-12-15 07:02 · Tagesschau
+
+Merz attackiert russischen Außenminister Lawrow bei G20-Gipfel in Florida
+https://www.tagesschau.de/ausland/amerika/g20-merz-attackiert-lawrow-100.html
+
+aef9f2 · 2026-12-15 06:56 · taz
+
+Wirtschaftswachstum in Deutschland: Null Bock
+https://taz.de/Wirtschaftswachstum-in-Deutschland/!6238421/
+
+b0e200 · 2026-12-15 06:53 · taz
+
+Tschechisch-französischer Roman: Vom Sinn zum Unsinn und wieder zurück
+https://taz.de/Tschechisch-franzoesischer-Roman/!6237408/
+
+daf20c · 2026-12-15 06:50 · Spiegel Politik
+
+Prostitution: Wie eine Abgeordnete Sexkauf verbieten will
+https://www.spiegel.de/politik/deutschland/prostitution-wie-eine-abgeordnete-sexkauf-verbieten-will-a-01f47132-d611-4c53-8e0c-fd97c88a4266
+Die Unionsabgeordnete Anne König will Sexkauf per Gruppenantrag verbieten. SPD und Grüne ringen mit einer Position, die sie vor Jahren vertreten haben.
+
+65d908 · 2026-12-15 06:14 · DW Deutsch
+
+Terror-Gruppe HAYI: Die Spur führt zu Irans Schattennetzwerk
+https://www.dw.com/de/terror-gruppe-hayi-die-spur-f%C3%BChrt-zu-irans-schattennetzwerk/a-80200278
+Brandanschläge, Sprengstoffpläne, jüdische Ziele: Die Terror-Gruppe HAYI wird mit einer Anschlagsserie in Europa in Verbindung gebracht. Neue Ermittlungen werfen Fragen nach Teherans Rolle auf.
+
+c0e2b3 · 2026-12-15 05:46 · Spiegel Politik
+
+News: Friedrich Merz bei G20, Sachsen-Anhalt, Rigaer Straße 94 in Berlin
+https://www.spiegel.de/politik/deutschland/news-friedrich-merz-bei-g20-landtagsitzung-in-sachsen-anhalt-raeumung-rigaer-strasse-94-in-berlin-a-1000833c-c4a4-4749-9ba8-d49e5dff91d9
+Beim G20-Gipfel findet Friedrich Merz zu längst verloren geglaubter Stärke. In Magdeburg beginnt der rechtsextreme Regierungsalltag. Und in Berlin droht mal wieder Randale. Das ist die Lage am Dienstagmorgen.
+
+810ad4 · 2026-12-15 05:44 · FAZ
+
+Pacing bei ME/CFS: „Da ist eine offensichtliche, massive Störung der Sauerstoffnutzung im Spiel“
+https://www.faz.net/aktuell/gesellschaft/gesundheit/hilft-me-cfs-patienten-ein-30-sekunden-training-ein-sportmediziner-klaert-auf-accg-201156520.html
+
+9e5d4b · 2026-12-15 04:44 · n-tv Politik
+
+Kanzler kontert "Nazi"-Narrativ: Trump: Merz "kein großer Putin-Fan, aber andere Leute mögen ihn"
+https://www.n-tv.de/politik/Trump-Merz-kein-grosser-Putin-Fan-aber-andere-Leute-moegen-ihn-id31645684.html
+
+552056 · 2026-12-15 04:28 · FAZ
+
+G-20-Gipfel: Don Colossus oder: Wie Trump die Welt sieht
+https://www.faz.net/aktuell/politik/usa-unter-trump/g-20-gipfel-in-miami-wie-trump-die-welt-sieht-accg-201776190.html
+
+f12c7e · 2026-12-15 03:19 · t-online
+
+Russlands Angriffskrieg: Ukraine erobert Hunderte Quadrat-Kilometer zurück
+https://www.t-online.de/nachrichten/ukraine/id_101576410/russlands-angriffskrieg-ukraine-erobert-hunderte-quadrat-kilometer-zurueck.html
+Zehn Monate dauerte die ukrainische Offensive „Operation Wal“ im Südosten. Sie brachte Kremltruppen unter Druck und veränderte die Lage an einem wichtigen Frontabschnitt.
+
+f35ac3 · 2026-12-15 02:58 · Tagesschau
+
+USA schließen milliardenschwere Handelsabkommen mit Indien und Vietnam
+https://www.tagesschau.de/wirtschaft/weltwirtschaft/handelsabkommen-usa-indien-vietnam-100.html
+
+8fbcc8 · 2026-12-15 01:55 · ZDFheute
+
+"Wie viele Soldaten aus Russland wollen Sie denn noch opfern?"
+https://www.zdfheute.de/politik/ausland/g20-gipfel-ukraine-hauptthema-russland-trump-putin-merz-100.html
+
+78cd08 · 2026-12-15 01:03 · Spiegel Politik
+
+Alexander Dobrindt macht bei Gesetz gegen Vergesellschaftung Tempo
+https://www.spiegel.de/politik/deutschland/alexander-dobrindt-macht-bei-gesetz-gegen-vergesellschaftung-tempo-a-a94f80a7-2155-4d54-8a86-9db917e67dbd
+Der Bundesinnenminister will per Gesetz ausschließen, dass Landesregierungen privates Wohneigentum enteignen können. Am Mittwoch soll die Novelle laut einem Medienbericht im Kabinett vorliegen. Sie zielt primär auf ein Bundesland.
+
+3cefa5 · 2026-12-14 23:28 · Tagesschau
 
 tagesthemen
-https://www.tagesschau.de/tagesthemen/tt-13032.html
+https://www.tagesschau.de/tagesthemen/tt-13050.html
 
-18d73e · 2026-12-13 23:30 · n-tv Politik
+597adb · 2026-12-14 21:41 · DW Deutsch
 
-Treffen in Florida geplant: Israels neuer Regierungschef reist in wenigen Tagen zu Trump
-https://www.n-tv.de/politik/Israels-neuer-Regierungschef-reist-in-wenigen-Tagen-zu-Trump-id31641832.html
+Der Internationale Strafgerichtshof bekommt den Sacharow-Preis
+https://www.dw.com/de/der-internationale-strafgerichtshof-bekommt-den-sacharow-preis/a-80218028
+Das EU-Parlament würdigt den Internationalen Strafgerichtshof mit dem Sacharow-Preis. Die Auszeichnung für Menschenrechte erfolgt zu einer Zeit, in der US-Sanktionen die Arbeitsfähigkeit des Gerichts bedrohen.
 
-c8cad4 · 2026-12-13 23:03 · n-tv Politik
+6cde54 · 2026-12-14 21:28 · Spiegel Politik
 
-Angreifer flüchtet in die Menge: AfD-Youtuber bei linker Kundgebung in Sachsen niedergeschlagen
-https://www.n-tv.de/politik/AfD-Youtuber-bei-linker-Kundgebung-in-Sachsen-niedergeschlagen-id31641807.html
+G20-Gipfel: Wladimir Putin und Europäer durchkreuzen Trumps Pläne
+https://www.spiegel.de/politik/deutschland/g20-gipfel-in-miami-wladimir-putin-und-europaeer-durchkreuzen-trumps-plaene-a-68e14961-9ed4-4184-a59d-08d912acc127
+Donald Trump wollte Russlands Krieg gegen die Ukraine eigentlich aus seinem Protzgipfel in Florida heraushalten. Dass es ganz anders kam, hat vor allem mit dem per Video zugeschalteten Kremlchef zu tun.
 
-7ef623 · 2026-12-13 21:49 · n-tv Politik
+7a7c64 · 2026-12-14 21:17 · Tagesschau
 
-Wer wird SPD-Co-Vorsitzender?: Hubertus Heil bekommt Rückendeckung vom Arbeitnehmerflügel
-https://www.n-tv.de/politik/Hubertus-Heil-bekommt-Rueckendeckung-vom-Arbeitnehmerfluegel-id31641770.html
+Indigenen-Anführer Raoni Metuktire: Der Hüter des Amazonas ist tot
+https://www.tagesschau.de/ausland/amerika/brasilien-metuktire-amazonas-100.html
 
-9c073d · 2026-12-13 21:38 · ZDFheute
+5dc97c · 2026-12-14 20:38 · ZDFheute
 
-Söder: Dürfen nicht in "innere Hysterie verfallen"
-https://www.zdfheute.de/politik/deutschland/markus-soeder-friedrich-merz-union-cdu-csu-afd-reformen-koalition-100.html
+Feuern, kürzen, posten: Elon Musks kurze Zeit bei Doge
+https://www.zdfheute.de/politik/ausland/elon-musk-doge-donald-trump-regierung-kuerzung-entlassungen-100.html
 
-7b1969 · 2026-12-13 21:11 · DW Deutsch
+4d8c5b · 2026-12-14 20:15 · Tagesschau
 
-Wie Chinas Eintritt in die WTO die Welt verändert hat
-https://www.dw.com/de/wie-chinas-eintritt-in-die-wto-die-welt-ver%C3%A4ndert-hat/a-80212953
-Der Globalisierungsschock nach Pekings Beitritt zur Welthandelsorganisation (WTO) vor 25 Jahren ist immer noch zu spüren. Wer hat am meisten vom wachsenden Welthandel profitiert: China oder der Westen?
+Bilderstrecke: Die neuen Euro-Geldscheine mit Vögeln im Überblick
+https://www.tagesschau.de/wirtschaft/finanzen/euroscheine-dritte-serie-100.html
 
-6f3a4d · 2026-12-13 20:50 · ZDFheute
+f21e2e · 2026-12-14 20:15 · Tagesschau
 
-Missbrauch, Zwangsprostitution - jetzt kämpft sie für andere
-https://www.zdfheute.de/politik/ausland/tuerkei-gewalt-gegen-frauen-missbrauch-opfer-100.html
+Europäische Zentralbank: Vögel bald auf Euro-Scheinen
+https://www.tagesschau.de/wirtschaft/eu-euro-banknoten-100.html
 
-669097 · 2026-12-13 20:33 · Tagesschau
+ea0c16 · 2026-12-14 19:43 · Spiegel Politik
 
-tagesschau
-https://www.tagesschau.de/tagesschau_20_uhr/ts-82518.html
+Gerhard Schröder im Fokus neuer EU-Strafmaßnahmen gegen Russland
+https://www.spiegel.de/politik/deutschland/gerhard-schroeder-altkanzler-im-fokus-neuer-eu-strafmassnahmen-gegen-russland-a-654fe374-5141-4808-bd91-9cb8ef0934a3
+Seit Ende September sitzt Gerhard Schröder im Aufsichtsrat des russischen Ablegers der Supermarktkette Globus. Ein von der EU geplantes Sanktionspaket könnte ihn nun dazu zwingen, den Posten aufzugeben.
 
-7b3056 · 2026-12-13 20:17 · Spiegel Politik
+97d944 · 2026-12-14 19:38 · taz
 
-Schlacht-Reform von Alois Rainer: SPD wirft Agrarminister vor, Tierwohl zu gefährden
-https://www.spiegel.de/politik/deutschland/schlacht-reform-von-alois-rainer-spd-wirft-agrarminister-vor-tierwohl-zu-gefaehrden-a-c16e09f7-2b19-4498-bec3-a2258339e3aa
-CSU-Agrarminister Alois Rainer will Vorgaben für die Betäubung und Verarbeitung von Schlachttieren lockern. SPD und Grüne warnen vor den Folgen für das Tierwohl und fordern Änderungen.
+Verwaltung unter AfD-Regierung: „Wenn wir kündigen, setzt die AfD ihre Leute ein“
+https://taz.de/Verwaltung-unter-AfD-Regierung/!6237910/
 
-80d750 · 2026-12-13 20:15 · Spiegel Politik
+b02b10 · 2026-12-14 18:51 · Spiegel Politik
 
-Künstliche Intelligenz: Wovor wir uns wirklich fürchten sollten
-https://www.spiegel.de/politik/deutschland/die-apokalypse-ist-unser-geringstes-problem-a-843b35e3-fa57-4e43-b9d7-d1adc2008c2f
-Es braucht keine Superintelligenz, die alles Leben auslöschen könnte, damit einem angst und bange wird vor der Zukunft.
+Mietrecht: Empfehlungen zur Mietpreisbremse sorgen für Kritik
+https://www.spiegel.de/politik/deutschland/mietrecht-befriedigend-enttaeuschend-bedauerlich-geteilte-reaktionen-auf-vorschlaege-der-kommission-a-986f70fb-d037-42b6-b218-3f759098face
+Insbesondere die Mietpreisbremse ohne Bußgeld sorgt für Unmut: Kaum sind die Empfehlungen der Kommission bekannt, werden sie beanstandet. Die CDU bremst bei der Umsetzung, die Linke hat ein Gegengutachten vorgelegt.
 
-e478f2 · 2026-12-13 19:45 · Tagesschau
+7cc2e3 · 2026-12-14 18:30 · Spiegel Politik
 
-Serbien verstärkt Sicherheitsvorkehrungen an Militäreinrichtungen
-https://www.tagesschau.de/ausland/europa/serbien-sicherheitsvorkehrungen-sprengstofffabrik-explosionen-100.html
+Berlin: Mehrere SPD-Büros angegriffen
+https://www.spiegel.de/politik/deutschland/berlin-mehrere-spd-bueros-angegriffen-a-268d5294-2435-430d-b30f-8f913d9bbb09
+Noch unbekannte Täter haben mehrere Büros der Berliner SPD attackiert. Die Spuren des Angriffs führen zu einem teilweise besetzten Haus in der Rigaer Straße, der Staatsschutz ermittelt.
 
-3467f5 · 2026-12-13 19:42 · Tagesschau
+d9edef · 2026-12-14 18:23 · ZDFheute
 
-"Es war geil" - Deutschland selbst von Frankreich nicht zu stoppen
-https://www.sportschau.de/handball/frauen-em/deutschland-ringt-frankreich-im-em-krimi-nieder,spielbericht-frankreich-deutschland-100.html
+Vögel, Flüsse und EU-Institutionen auf neuen Euro-Scheinen
+https://www.zdfheute.de/wirtschaft/euro-banknoten-design-voegel-fluesse-100.html
 
-8cfead · 2026-12-13 19:36 · taz
+1c734c · 2026-12-14 18:09 · taz
 
-Zwangsräumung in Köln: Großaufgebot für eine 91-Jährige
-https://taz.de/Zwangsraeumung-in-Koeln/!6238091/
+Gender-Verbot im HR: Gendern ist over
+https://taz.de/Hessen-verbietet-OeR-Sender-HR-das-Gendern-Wen-juckt-dieser-Kulturkampf-ueberhaupt-noch/!6238341/
 
-802315 · 2026-12-13 19:35 · taz
+e10d0c · 2026-12-14 17:38 · Spiegel Politik
 
-Linkspartei nach Sachsen-Anhalt: „Die Antworten aus der Mitte reichen schon lange nicht mehr“
-https://taz.de/Linkspartei-nach-Sachsen-Anhalt/!6237950/
+News des Tages: Trumps Gipfelshow, Bundeswehr mustert, neue VIP-Jets
+https://www.spiegel.de/politik/deutschland/news-des-tages-trumps-gipfelshow-bundeswehr-mustert-neue-vip-jets-a-d286c05b-0385-478c-beb4-875e15259fcb
+In Miami beginnt Trumps Gipfelshow. Die Bundeswehr mustert jetzt im Einkaufszentrum. Und: Die Bundesregierung kauft neue VIP-Jets. Das ist die Lage am Montagabend.
 
-eda759 · 2026-12-13 19:34 · taz
+7d6287 · 2026-12-14 17:28 · t-online
 
-Gewalt in Israel: Proteste von der anderen Seite
-https://taz.de/Gewalt-in-Israel/!6238106/
-
-59fe6a · 2026-12-13 19:34 · taz
-
-Israels neue Regierung: Neuer Premier, neues Israel?
-https://taz.de/Israels-neue-Regierung/!6237960/
-
-a750e5 · 2026-12-13 19:33 · taz
-
-Gipfel-Treffen in Miami: G20 oder G2? Auf jeden Fall America first
-https://taz.de/Gipfel-Treffen-in-Miami/!6238094/
-
-ac6e87 · 2026-12-13 19:33 · taz
-
-Dramaturg über Transformation: „Die meisten Filme erzählen eine Welt ohne Klimakrise“
-https://taz.de/Dramaturg-ueber-Transformation/!6238096/
-
-997046 · 2026-12-13 19:32 · taz
-
-Polio-Bekämpfung in Afghanistan: Frauen müssen draußen bleiben
-https://taz.de/Polio-Bekaempfung-in-Afghanistan/!6238120/
-
-ef9901 · 2026-12-13 19:32 · taz
-
-Wolfram Höll am Schauspiel Leipzig: Ohne tanzende Wanzen wäre die Geschichte nicht zu ertragen
-https://taz.de/Wolfram-Hoell-am-Schauspiel-Leipzig/!6238102/
-
-46912c · 2026-12-13 19:31 · taz
-
-Undav und der Rolls-Royce-Streit: Klima? Kabinenklima!
-https://taz.de/Undav-und-der-Rolls-Royce-Streit/!6238100/
-
-4d28a6 · 2026-12-13 19:21 · ZDFheute
-
-Will Trump noch dieses Jahr gegen Kuba vorgehen?
-https://www.zdfheute.de/politik/ausland/kuba-usa-trump-moeglicher-angriff-100.html
-
-ce9f45 · 2026-12-13 19:19 · ZDFheute
-
-AfD-Regierung: Wie sich Vereine und Initiativen wappnen
-https://www.zdfheute.de/politik/deutschland/sachsen-anhalt-afd-landesregierung-vereine-initiativen-zivilgesellschaft-100.html
-
-e6c701 · 2026-12-13 18:53 · n-tv Politik
-
-"SS-Opa war vermutlich stolz": Polens Außenminister greift Weidel wegen Behauptung zu Zweitem Weltkrieg an
-https://www.n-tv.de/politik/Polens-Aussenminister-greift-Weidel-wegen-Behauptung-zu-Zweitem-Weltkrieg-an-id31641587.html
-
-3d7415 · 2026-12-13 18:30 · Spiegel Politik
-
-Hubertus Heil: SPD-Arbeitnehmerflügel will Ex-Arbeitsminister als Parteivorsitzenden
-https://www.spiegel.de/politik/deutschland/hubertus-heil-spd-arbeitnehmerfluegel-will-ex-arbeitsminister-als-parteivorsitzenden-a-21ce3409-fbf8-43ca-84a1-d9ff832feed2
-In der SPD ist ein Kampf darum entbrannt, wer künftig neben Manuela Schwesig die Partei führen soll. Nun stellt sich eine wichtige Gruppe nach SPIEGEL-Informationen hinter Hubertus Heil.
-
-213eae · 2026-12-13 18:00 · taz
-
-Räumung der Rigaer94: Nordkiez im Belagerungszustand
-https://taz.de/Raeumung-der-Rigaer94/!6238212/
-
-fe3c2d · 2026-12-13 17:56 · DW Deutsch
-
-Gadi Eisenkot will Verantwortung für 7. Oktober untersuchen lassen
-https://www.dw.com/de/gadi-eisenkot-will-verantwortung-f%C3%BCr-7-oktober-untersuchen-lassen/a-80212658
-Es war der schlimmste Anschlag in Israels Geschichte. Doch eine staatliche Untersuchungskommission gab es bislang nicht. Das soll sich nun ändern.
-
-4e7ce8 · 2026-12-13 17:32 · FAZ
-
-Sergej Lawrow: Privat mochte er das amerikanische Leben
-https://www.faz.net/aktuell/politik/ukraine/sergej-lawrow-er-sagt-was-putin-hoeren-will-201751825.html
-
-7682ed · 2026-12-13 17:29 · Tagesschau
-
-Sind die Migrationspläne der AfD in Sachsen-Anhalt rechtlich zulässig?
-https://www.tagesschau.de/inland/innenpolitik/afd-sachsen-anhalt-migration-102.html
-
-24f2dd · 2026-12-13 17:20 · n-tv Politik
-
-"Ein neuer Antifaschismus": Linke legt Strategie zu Umgang mit AfD vor
-https://www.n-tv.de/politik/Linke-legt-Strategie-zu-Umgang-mit-AfD-vor-id31641425.html
-
-c0c8e9 · 2026-12-13 16:59 · Spiegel Politik
-
-AfD-Proteste: Jetzt müssen alle auf die Straße – auch die CDU
-https://www.spiegel.de/politik/deutschland/afd-proteste-jetzt-muessen-alle-auf-die-strasse-auch-die-cdu-a-e02000f5-b52c-4c71-be74-5783bc90c6c2
-Am Samstag sind vergleichsweise wenig Menschen auf die Straße gegangen, um gegen die rechtsextreme Regierung in Magdeburg zu demonstrieren. Die Linken sollten aufhören, die CDU zu beschimpfen. Es braucht jetzt alle Demokraten.
-
-311499 · 2026-12-13 16:59 · taz
-
-Krise der deutschen Skispringer: Am Material liegt's, am Sprungstil und die Talente fehlen
-https://taz.de/Krise-der-deutschen-Skispringer/!6238075/
-
-91c79c · 2026-12-13 16:50 · Tagesschau
-
-"Ein Colt für alle Fälle"-Star Lee Majors ist tot
-https://www.tagesschau.de/kultur/lee-majors-gestorben-100.html
-
-6c7434 · 2026-12-13 16:21 · n-tv Politik
-
-Neuer israelischer Außenminister: Lapid erteilt Gründung von Palästinenser-Staat eine Absage
-https://www.n-tv.de/politik/Lapid-erteilt-Gruendung-von-Palaestinenser-Staat-eine-Absage-id31641255.html
-
-1c7790 · 2026-12-13 16:14 · Tagesschau
-
-Papst will sieben neue Kardinäle ernennen
-https://www.tagesschau.de/ausland/europa/papst-kardinaele-100.html
-
-1b3bd8 · 2026-12-13 16:13 · ZDFheute
-
-Vor allem kleine Händler klagen über schwachen Advent
-https://www.zdfheute.de/wirtschaft/handel-weihnachten-weihnachtsgeschaeft-haendler-umsatz-100.html
-
-6aecf4 · 2026-12-13 16:04 · taz
-
-Vertagter EU-Gipfel: Nichts mit Warten aufs Christkind
-https://taz.de/Vertagter-EU-Gipfel/!6238107/
-
-7b8e99 · 2026-12-13 16:01 · FAZ
-
-Meere: „Das Meer stand plötzlich vor meinem Fenster“
-https://www.faz.net/aktuell/wissen/leben-gene/das-meer-stand-ploetzlich-vor-meinem-fenster-meeresbiologin-ueber-el-nino-201762648.html
-
-3a747c · 2026-12-13 15:59 · ZDFheute
-
-Leipziger OB Jung als SPD-Co-Chef im Gespräch
-https://www.zdfheute.de/politik/deutschland/spd-vorsitz-burkhard-jung-leipzig-oberbuergermeister-100.html
+G20-Gipfel: Merz, Milei und Meloni übernachten in Trumps Hotel "Doral"
+https://www.t-online.de/nachrichten/ausland/internationale-politik/id_101576706/g20-gipfel-merz-milei-und-meloni-uebernachten-in-trumps-hotel-doral-.html
+Beim G20-Gipfel bietet der US-Präsident allen Delegationen Zimmer in seinem Luxusresort an. Viele lehnen ab, der Kanzler greift zu.
