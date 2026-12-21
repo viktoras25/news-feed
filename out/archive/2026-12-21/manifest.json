@@ -1,0 +1,36 @@
+{
+  "generated_at": "2026-12-21T07:49:22.708Z",
+  "generated_at_berlin": "2026-12-21 08:49",
+  "data_date": "2026-12-21",
+  "stale_after": "2026-12-21T23:00:00.000Z",
+  "window_hours": 25,
+  "window_from": "2026-12-20T06:49:22.708Z",
+  "entries_total": 436,
+  "entries_new": 421,
+  "entries_seen_before": 15,
+  "new_entries_by_group": {
+    "national": 278,
+    "ukraine_world": 17,
+    "economy": 43,
+    "tax_work": 0,
+    "tech_ai_labor": 56,
+    "leipzig_saxony": 24,
+    "good_news": 3
+  },
+  "files": [
+    "details/economy.md",
+    "details/good_news.md",
+    "details/leipzig_saxony.md",
+    "details/national.md",
+    "details/tax_work.md",
+    "details/tech_ai_labor.md",
+    "details/ukraine_world.md",
+    "health.md",
+    "index.md",
+    "manifest.json",
+    "news.json"
+  ],
+  "feeds_total": 53,
+  "feeds_dead": 0,
+  "feeds_empty": 0
+}
