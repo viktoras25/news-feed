@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-23T07:47:30.714Z",
-  "generated_at_berlin": "2026-12-23 08:47",
-  "data_date": "2026-12-23",
-  "stale_after": "2026-12-23T23:00:00.000Z",
-  "window_hours": 24,
-  "window_from": "2026-12-22T07:47:30.714Z",
-  "entries_total": 542,
-  "entries_new": 531,
-  "entries_seen_before": 11,
+  "generated_at": "2026-12-24T07:49:48.932Z",
+  "generated_at_berlin": "2026-12-24 08:49",
+  "data_date": "2026-12-24",
+  "stale_after": "2026-12-24T23:00:00.000Z",
+  "window_hours": 25,
+  "window_from": "2026-12-23T06:49:48.932Z",
+  "entries_total": 543,
+  "entries_new": 510,
+  "entries_seen_before": 33,
   "new_entries_by_group": {
-    "national": 321,
-    "ukraine_world": 11,
-    "economy": 57,
+    "national": 336,
+    "ukraine_world": 9,
+    "economy": 53,
     "tax_work": 1,
-    "tech_ai_labor": 99,
-    "leipzig_saxony": 37,
+    "tech_ai_labor": 78,
+    "leipzig_saxony": 28,
     "good_news": 5
   },
   "files": [
@@ -32,5 +32,5 @@
   ],
   "feeds_total": 53,
   "feeds_dead": 0,
-  "feeds_empty": 0
+  "feeds_empty": 1
 }
