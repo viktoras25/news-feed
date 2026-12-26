@@ -1,7 +1,7 @@
-# Health 2026-12-25 09:02 (Europe/Berlin)
+# Health 2026-12-26 08:46 (Europe/Berlin)
 
-Window: 25 h · feeds: 53 · dead: 0 · empty: 1
-Items: 359 · merged duplicates: by URL 17, by title 4 · entries: 338 (new 319, seen_before 19)
+Window: 24 h · feeds: 53 · dead: 0 · empty: 4
+Items: 340 · merged duplicates: by URL 16, by title 1 · entries: 323 (new 308, seen_before 15)
 
 ## Dead feeds
 
@@ -10,6 +10,9 @@ None.
 ## Empty feeds (no entries at all)
 
 - BFH Urteile [tax_work]: empty — https://www.bundesfinanzhof.de/de/precedent.rss
+- LVZ Politik regional [leipzig_saxony]: empty — https://www.lvz.de/arc/outboundfeeds/rss/category/politik/regional/
+- LVZ Wirtschaft regional [leipzig_saxony]: empty — https://www.lvz.de/arc/outboundfeeds/rss/category/wirtschaft/regional/
+- Sächsische Wirtschaft [leipzig_saxony]: empty — https://www.saechsische.de/arc/outboundfeeds/rss/category/wirtschaft/regional
 
 ## Injection guard
 
@@ -19,30 +22,30 @@ Nothing triggered.
 
 | Feed | Group | Status | In feed | In window | After cleaning | In output |
 |---|---|---|---|---|---|---|
-| Tagesschau | national | ok | 60 | 38 | 28 | 28 |
-| ZDFheute | national | ok | 176 | 33 | 18 | 18 |
+| Tagesschau | national | ok | 51 | 31 | 21 | 21 |
+| ZDFheute | national | ok | 184 | 31 | 21 | 21 |
 | ARD | national | quiet | 21 | 0 | 0 | 0 |
-| Spiegel | national | ok | 30 | 30 | 26 | 26 |
-| Spiegel Politik | national | ok | 20 | 3 | 3 | 3 |
-| Zeit | national | ok | 15 | 15 | 15 | 15 |
-| SZ Topthemen | national | ok | 15 | 5 | 5 | 5 |
-| SZ Eilmeldungen | national | ok | 15 | 1 | 1 | 1 |
-| SZ Politik | national | ok | 15 | 8 | 8 | 8 |
-| FAZ | national | ok | 160 | 63 | 42 | 42 |
-| Welt | national | ok | 30 | 30 | 26 | 26 |
-| taz | national | ok | 50 | 24 | 23 | 23 |
-| t-online | national | ok | 21 | 15 | 15 | 15 |
-| n-tv Politik | national | ok | 30 | 17 | 17 | 17 |
+| Spiegel | national | ok | 30 | 30 | 25 | 25 |
+| Spiegel Politik | national | ok | 20 | 4 | 4 | 4 |
+| Zeit | national | ok | 15 | 15 | 15 | 14 |
+| SZ Topthemen | national | ok | 15 | 2 | 2 | 2 |
+| SZ Eilmeldungen | national | quiet | 15 | 0 | 0 | 0 |
+| SZ Politik | national | ok | 15 | 5 | 5 | 5 |
+| FAZ | national | ok | 164 | 65 | 41 | 41 |
+| Welt | national | ok | 30 | 30 | 26 | 25 |
+| taz | national | ok | 50 | 20 | 20 | 20 |
+| t-online | national | ok | 21 | 13 | 13 | 13 |
+| n-tv Politik | national | ok | 30 | 21 | 21 | 21 |
 | Bundestag aktuell | national | quiet | 15 | 0 | 0 | 0 |
 | Deutschlandfunk | national | no_dates | 25 | 15 | 15 | 15 |
-| DW Deutsch | national | ok | 79 | 8 | 8 | 8 |
-| Spiegel Ausland | ukraine_world | ok | 20 | 19 | 19 | 19 |
-| Euractiv DE | ukraine_world | ok | 10 | 2 | 2 | 2 |
-| Spiegel Wirtschaft | economy | ok | 20 | 6 | 6 | 6 |
-| SZ Wirtschaft | economy | ok | 15 | 1 | 1 | 1 |
-| Manager Magazin | economy | ok | 29 | 5 | 5 | 5 |
-| n-tv Wirtschaft | economy | ok | 30 | 5 | 5 | 5 |
-| Stern Wirtschaft | economy | ok | 20 | 8 | 8 | 8 |
+| DW Deutsch | national | ok | 78 | 6 | 6 | 6 |
+| Spiegel Ausland | ukraine_world | ok | 20 | 16 | 16 | 16 |
+| Euractiv DE | ukraine_world | quiet | 10 | 0 | 0 | 0 |
+| Spiegel Wirtschaft | economy | ok | 20 | 4 | 4 | 4 |
+| SZ Wirtschaft | economy | quiet | 15 | 0 | 0 | 0 |
+| Manager Magazin | economy | ok | 32 | 5 | 5 | 5 |
+| n-tv Wirtschaft | economy | ok | 30 | 6 | 6 | 6 |
+| Stern Wirtschaft | economy | ok | 20 | 7 | 7 | 7 |
 | Destatis | economy | quiet | 10 | 0 | 0 | 0 |
 | Bundesbank (research) | economy | quiet | 10 | 0 | 0 | 0 |
 | BaFin Presse | economy | quiet | 20 | 0 | 0 | 0 |
@@ -51,84 +54,83 @@ Nothing triggered.
 | BFH Urteile | tax_work | empty | 0 | 0 | 0 | 0 |
 | BMAS | tax_work | quiet | 30 | 0 | 0 | 0 |
 | Manager Magazin ETF | tax_work | quiet | 50 | 0 | 0 | 0 |
-| heise | tech_ai_labor | ok | 150 | 11 | 10 | 10 |
-| Golem | tech_ai_labor | ok | 40 | 18 | 16 | 16 |
-| t3n | tech_ai_labor | ok | 20 | 5 | 5 | 5 |
-| Manager Magazin Führung | tech_ai_labor | ok | 20 | 1 | 1 | 1 |
-| Spiegel Netzwelt | tech_ai_labor | ok | 20 | 1 | 1 | 1 |
+| heise | tech_ai_labor | ok | 150 | 14 | 13 | 13 |
+| Golem | tech_ai_labor | ok | 40 | 14 | 13 | 13 |
+| t3n | tech_ai_labor | ok | 20 | 8 | 8 | 8 |
+| Manager Magazin Führung | tech_ai_labor | quiet | 20 | 0 | 0 | 0 |
+| Spiegel Netzwelt | tech_ai_labor | ok | 20 | 2 | 2 | 2 |
 | Computerwoche | tech_ai_labor | ok | 20 | 3 | 3 | 3 |
 | Basic Thinking | tech_ai_labor | quiet | 10 | 0 | 0 | 0 |
 | Leipzig.de (city) | leipzig_saxony | quiet | 30 | 0 | 0 | 0 |
-| L-IZ | leipzig_saxony | ok | 50 | 8 | 8 | 8 |
-| Sachsen Fernsehen | leipzig_saxony | ok | 10 | 1 | 0 | 0 |
-| LVZ Leipzig | leipzig_saxony | ok | 11 | 7 | 7 | 7 |
-| LVZ Stadtpolitik | leipzig_saxony | quiet | 2 | 0 | 0 | 0 |
-| LVZ Bauen/Wohnen | leipzig_saxony | quiet | 2 | 0 | 0 | 0 |
-| LVZ Politik regional | leipzig_saxony | ok | 3 | 2 | 2 | 2 |
-| LVZ Wirtschaft regional | leipzig_saxony | quiet | 1 | 0 | 0 | 0 |
-| Sächsische Sachsen | leipzig_saxony | ok | 12 | 7 | 2 | 2 |
-| Sächsische Leipzig | leipzig_saxony | ok | 2 | 1 | 1 | 1 |
-| Sächsische Wirtschaft | leipzig_saxony | quiet | 3 | 0 | 0 | 0 |
-| MDR | leipzig_saxony | ok | 43 | 21 | 3 | 3 |
-| Freie Presse Sachsen | leipzig_saxony | quiet | 30 | 0 | 0 | 0 |
+| L-IZ | leipzig_saxony | ok | 50 | 10 | 10 | 10 |
+| Sachsen Fernsehen | leipzig_saxony | ok | 10 | 2 | 0 | 0 |
+| LVZ Leipzig | leipzig_saxony | ok | 8 | 5 | 5 | 5 |
+| LVZ Stadtpolitik | leipzig_saxony | ok | 2 | 2 | 2 | 2 |
+| LVZ Bauen/Wohnen | leipzig_saxony | ok | 2 | 2 | 2 | 2 |
+| LVZ Politik regional | leipzig_saxony | empty | 0 | 0 | 0 | 0 |
+| LVZ Wirtschaft regional | leipzig_saxony | empty | 0 | 0 | 0 | 0 |
+| Sächsische Sachsen | leipzig_saxony | ok | 10 | 7 | 1 | 1 |
+| Sächsische Leipzig | leipzig_saxony | ok | 1 | 1 | 1 | 1 |
+| Sächsische Wirtschaft | leipzig_saxony | empty | 0 | 0 | 0 | 0 |
+| MDR | leipzig_saxony | ok | 42 | 21 | 3 | 3 |
+| Freie Presse Sachsen | leipzig_saxony | ok | 30 | 2 | 0 | 0 |
 | Good News Network | good_news | ok | 50 | 5 | 4 | 4 |
 
 ## Topic filter
 
 Dropped per feed (rules in markers.yml), and entries a drop rule matched but a keepWord saved:
 
-- ZDFheute: dropped 5 (soft sections 5) · kept by keepWords 0
-- Spiegel: dropped 4 (soft sections 4) · kept by keepWords 0
-- FAZ: dropped 18 (soft sections 18) · kept by keepWords 1
+- ZDFheute: dropped 3 (soft sections 3) · kept by keepWords 0
+- Spiegel: dropped 5 (soft sections 5) · kept by keepWords 0
+- FAZ: dropped 19 (soft sections 19) · kept by keepWords 0
 - Welt: dropped 4 (soft sections 4) · kept by keepWords 0
-- taz: dropped 1 (soft sections 1) · kept by keepWords 0
-- Sachsen Fernsehen: dropped 1 (outside Leipzig / state politics 1) · kept by keepWords 0
-- Sächsische Sachsen: dropped 5 (outside Leipzig / state politics 5) · kept by keepWords 0
-
-### Kept by keepWords
-
-- FAZ · regeln im Verkehr: Sie Weihnachtsmann · https://www.faz.net/aktuell/technik-motor/motor/weihnachtsmann-am-steuer-was-autofahrer-an-heiligabend-wissen-muessen-accg-201773818.html
+- Sachsen Fernsehen: dropped 2 (outside Leipzig / state politics 2) · kept by keepWords 0
+- Sächsische Sachsen: dropped 6 (outside Leipzig / state politics 6) · kept by keepWords 0
+- Freie Presse Sachsen: dropped 2 (outside Leipzig / state politics 2) · kept by keepWords 0
 
 ### Dropped
 
-- ZDFheute · soft sections · George Michael: Weitaus mehr als nur der "Last Christmas"-Hit · https://www.zdfheute.de/panorama/prominente/george-michael-10-todestag-100.html
-- ZDFheute · soft sections · Darts-WM: Wie groß kann die Party noch werden? · https://www.zdfheute.de/sport/darts-wm-2027-ally-pally-alexandra-stadium-100.html
-- ZDFheute · soft sections · Fußverletzung: WM-Aus für Mathis Häseler · https://www.zdfheute.de/sport/handball-gummersbach-fuechse-mathis-haeseler-verletzung-wm-aus-100.html
-- ZDFheute · soft sections · Skispringer Raimund wirbt um Geduld · https://www.zdfheute.de/sport/wintersport/blog-aktuelle-ergebnisse-news-124.html
-- ZDFheute · soft sections · David Beckham ist bereit für Heiligabend · https://www.zdfheute.de/panorama/prominente/stars-promi-news-dezember-2026-100.html
-- Spiegel · soft sections · Fair Fashion: Warum Vreni Jäckle ihr Projekt »Fashion Changers« beendet · https://www.spiegel.de/kultur/fair-fashion-warum-vreni-jaeckle-ihr-projekt-fashion-changers-beendet-a-1e34555d-b83a-4046-bb1f-ae8dd2a5ba5c
-- Spiegel · soft sections · Weihnachten: Was Sie aus übrig gebliebenen Süßigkeiten machen können · https://www.spiegel.de/effilee/weihnachten-was-sie-aus-uebrig-gebliebenen-suessigkeiten-machen-koennen-a-262982df-4bbe-4c10-b2f7-b3bfbbe3f929
-- Spiegel · soft sections · Genuss: Warum der erste Bissen immer am intensivsten schmeckt · https://www.spiegel.de/effilee/genuss-warum-der-erste-bissen-immer-am-intensivsten-schmeckt-a-868e0e74-c665-47ae-8edd-9ee88aeb9108
-- Spiegel · soft sections · Thomas Gottschalk: Moderator nennt 2026 »Jahr der Arzttermine und Physiotherapien« · https://www.spiegel.de/panorama/leute/thomas-gottschalk-moderator-nennt-2026-jahr-der-arzttermine-und-physiotherapien-a-ae57f85a-0b1b-43f5-ac4a-20d3a1020438
-- FAZ · soft sections · Ende des „Büchermarkts“: Ein Sender macht seine besten Jahre zunichte · https://www.faz.net/aktuell/feuilleton/buecher/deutschlandfunk-reform-was-mit-dem-buechermarkt-verloren-geht-accg-201765416.html
-- FAZ · soft sections · F.A.Z.-Jahresrückblick: Das sind die wichtigsten Serien des Jahres 2026 · https://www.faz.net/aktuell/feuilleton/medien-und-film/serien/das-sind-die-10-besten-serien-des-jahres-2026-accg-201729579.html
-- FAZ · soft sections · Rückläufige Geburtenrate: Die Welt ist aus den Fugen? Das ist kein Grund, keine Kinder zu kriegen · https://www.faz.net/aktuell/besser-leben/familie/geburtenrate-ruecklaeufig-warum-kinderlosigkeit-nicht-die-antwort-auf-die-probleme-der-welt-ist-accg-201777882.html
-- FAZ · soft sections · Sport an Weihnachten: Beschleunigung zur Entschleunigung · https://www.faz.net/aktuell/sport/mehr-sport/tannenbaumwerfen-sport-alternative-fuer-die-weihnachtszeit-glosse-201801624.html
-- FAZ · soft sections · Ungewöhnliches Hotel: Schlaflos in Florenz · https://www.faz.net/aktuell/reise/das-wohl-aelteste-hotel-von-florenz-porta-rossa-accg-201775464.html
-- FAZ · soft sections · Übersetzen in Straelen: Auf der Kuhstraße zur Weltliteratur · https://www.faz.net/aktuell/feuilleton/buecher/literatur/wiedereroeffnet-das-europaeische-uebersetzerkollegium-in-straelen-accg-201753486.html
-- FAZ · soft sections · Proust-Fragebogen: Ihr größter Fehler, Malakoff Kowalski? · https://www.faz.net/aktuell/feuilleton/musik-und-buehne/album/ihr-groesster-fehler-malakoff-kowalski-accg-201795049.html
-- FAZ · soft sections · Sheila Hicks: Was Stoff und Faden ihr alles erzählen · https://www.faz.net/aktuell/feuilleton/kunst-und-architektur/ausstellung/stoff-und-koerper-ausstellung-sheila-hicks-in-mailand-accg-201783758.html
-- FAZ · soft sections · Natur des Menschen: Der Markt kennt unsere Interessen nicht · https://www.faz.net/aktuell/feuilleton/buecher/sachbuch/gegen-den-subjektivismus-luca-hemmerich-ueber-objektive-interessen-accg-201665196.html
-- FAZ · soft sections · Tipps für Feiertage: So essen Leistungssportler auch an Weihnachten richtig · https://www.faz.net/aktuell/sport/sport-tipps/ernaehrung-fuer-profis-was-wettkampf-sportler-an-weihnachten-essen-accg-201804217.html
-- FAZ · soft sections · Transferticker: Pochettino fordert „Krieger“ für kriselndes Manchester United · https://www.faz.net/aktuell/sport/fussball/fussball-transferticker-mauricio-pochettino-will-krieger-fuer-manchester-united-faz-18134600.html
-- FAZ · soft sections · The Ocean Race: Boris Herrmann vor Start: „Ich mache mir Sorgen ums Rennen“ · https://www.faz.net/aktuell/sport/mehr-sport/boris-herrmann-startet-mit-malizia-4-bei-the-ocean-race-in-alicante-accg-201804104.html
-- FAZ · soft sections · Handball-Heimturnier: Verletzung sorgt für WM-Aus von Nationalspieler Häseler · https://www.faz.net/aktuell/sport/handball-wm/handball-wm-2027-mathis-haeseler-fehlt-deutschland-nach-verletzung-accg-201804366.html
-- FAZ · soft sections · Bei Hofe: Andrew wird belästigt und muss vor Gericht aussagen · https://www.faz.net/aktuell/gesellschaft/menschen/prinz-andrew-wird-belaestigt-und-bedroht-angreifer-schuldig-gesprochen-accg-201801428.html
-- FAZ · soft sections · Gesellschaftsspiele: Der Spieleautor, dem die Ideen nie ausgehen · https://www.faz.net/aktuell/besser-leben/stil/reiner-knizia-der-spieleautor-dem-die-ideen-nie-ausgehen-accg-201762409.html
-- FAZ · soft sections · Infotainment Genesis G80: Höchst unterhaltsam · https://www.faz.net/aktuell/technik-motor/motor/oberklassenlimousine-mit-hohem-anspruch-der-genesis-electrified-g80-im-test-accg-201737576.html
-- FAZ · soft sections · Weihnachtsstadt Wien: Vier Engel in dunkler Nacht · https://www.faz.net/aktuell/reise/weihnachten-in-wien-accg-201779233.html
-- FAZ · soft sections · So isst Politik: Driving Home with Cookies · https://www.faz.net/aktuell/besser-leben/essen/so-isst-politik-stollen-kekse-und-die-reise-nach-hause-accg-201798270.html
-- Welt · soft sections · Nur eine Sportart nimmt es mit dem Fußball auf · https://www.welt.de/sport/article6b2a2f87369371d2290f1672/tv-quoten-2026-nur-eine-sportart-nimmt-es-mit-dem-fussball-auf.html
-- Welt · soft sections · „Wer mental schwach ist, kommt nicht an die Spitze“ · https://www.welt.de/sport/darts/article6a9ace9fdde98c9236181e45/gian-van-veen-blickt-in-die-zukunft-des-darts-es-wird-keine-tabus-mehr-geben.html
-- Welt · soft sections · Mit Karacho durch den Eiskanal – was La Plagne außer Skifahren bietet · https://www.welt.de/reise/article6b044e525842ff528b9e5d72/wintersporturlaub-in-frankreich-skifahren-bobfahren-und-rodeln-in-la-plagne.html
-- Welt · soft sections · Das waren die besten Opernpremieren des Jahres – und so kann man sie noch einmal erleben · https://www.welt.de/kultur/plus6b2a450b9418357c2b2fc72a/das-waren-die-besten-opernpremieren-2026-und-so-kann-man-sie-noch-einmal-erleben.html
-- taz · soft sections · Die Wahrheit: Schneeflöckchen des Grauens · https://taz.de/Die-Wahrheit/!6235285/
-- Sachsen Fernsehen · outside Leipzig / state politics · Dresdens Straßen im Check · https://www.sachsen-fernsehen.de/dresdens-strassen-im-check-2349302/
+- ZDFheute · soft sections · Die Halbjahresbilanz der Fußball-Bundesliga · https://www.zdfheute.de/sport/fussball-bundesliga/bundesliga-halbjahres-bilanz-100.html
+- ZDFheute · soft sections · Vierschanzentournee 2026/27: Das müssen Sie wissen · https://www.zdfheute.de/sport/wintersport/vierschanzentournee-2026-27-faq-100.html
+- ZDFheute · soft sections · Weihnachtsgottesdienst ohne Queen Camilla · https://www.zdfheute.de/panorama/prominente/stars-promi-news-dezember-2026-100.html
+- Spiegel · soft sections · Antarktis: Jüngste Südpol-Soloexpedition – Einsamkeit und Extremerfahrungen · https://www.spiegel.de/sport/antarktis-juengste-suedpol-soloexpedition-einsamkeit-und-extremerfahrungen-a-8bf8d745-c5f9-455d-862d-8e5230e8f234
+- Spiegel · soft sections · Anke Engelke in »Eine halbe Stunde ist viel Zeit«: Slapstick als Kunstform · https://www.spiegel.de/kultur/tv/anke-engelke-in-eine-halbe-stunde-ist-viel-zeit-slapstick-als-kunstform-a-9361ce58-0709-41dd-a91f-5cd17b5b73a7
+- Spiegel · soft sections · Hilary Swank: Oscarpreisträgerin ist wieder Mutter geworden – mit 52 · https://www.spiegel.de/panorama/leute/hilary-swank-oscarpreistraegerin-ist-wieder-mutter-geworden-mit-52-a-4812cf7f-864b-42cb-a4f8-db812a9b74a8
+- Spiegel · soft sections · Gender und Serien: Gucken Männer wirklich anderes Fernsehen als Frauen? · https://www.spiegel.de/kultur/tv/gender-und-serien-gucken-maenner-wirklich-anderes-fernsehen-als-frauen-a-0db56402-75c9-44e3-a06c-213b44bdac29
+- Spiegel · soft sections · Großbritannien: Königin Camilla fehlt krank beim royalen Weihnachtstermin · https://www.spiegel.de/panorama/leute/grossbritannien-koenigin-camilla-fehlt-krank-beim-royalen-weihnachtstermin-a-33dada71-3a37-447b-b8a6-f0042c569fb4
+- FAZ · soft sections · Sterilisation mit 22: „Diese Entscheidung hat mir wirklich Freiheit gegeben“ · https://www.faz.net/aktuell/besser-leben/familie/sterilisation-mit-22-jahren-warum-emily-greppmair-den-schritt-keine-sekunde-bereut-accg-201259658.html
+- FAZ · soft sections · Historische Forschung: Ein Jesus, wie er gewesen sein könnte · https://www.faz.net/aktuell/feuilleton/buecher/sachbuch/jesus-von-nazareth-was-wir-ueber-sein-leben-wissen-koennen-201709706.html
+- FAZ · soft sections · pranzo di natale: Sant’Egidio lädt in Rom zum Weihnachtsmahl · https://www.faz.net/aktuell/gesellschaft/menschen/sant-egidio-weihnachtsmahl-fuer-obdachlose-und-beduerftige-accg-201805368.html
+- FAZ · soft sections · Mkit 52 Jahren: Hilary Swank zum dritten Mal Mutter geworden · https://www.faz.net/aktuell/gesellschaft/menschen/hollywood-schauspielerin-hilary-swank-mit-52-wieder-mutter-accg-201805710.html
+- FAZ · soft sections · NBA: Starker Wembanyama: Spurs feiern Prestigeerfolg · https://www.faz.net/aktuell/sport/mehr-sport/starker-wembanyama-spurs-feiern-prestigeerfolg-bei-den-knicks-accg-201805674.html
+- FAZ · soft sections · Olympia, WM und mehr: Wie viel wissen Sie noch vom Sportjahr 2026? · https://www.faz.net/aktuell/sport/mehr-sport/olympia-und-fussball-wm-im-sport-jahr-2026-testen-sie-ihr-wissen-im-quiz-accg-201796467.html
+- FAZ · soft sections · Lichtverschmutzung: Für den Steinmarder wird es ungemütlich · https://www.faz.net/aktuell/feuilleton/buecher/kinderbuch/wie-lichtverschmutzung-der-tierwelt-schadet-accg-201706788.html
+- FAZ · soft sections · Lea Ypis „Frei“ als Hörspiel: Über Tausende tote Körper hinweg · https://www.faz.net/aktuell/feuilleton/medien-und-film/fernsehfilm/wie-gelungen-ist-lea-ypis-frei-als-hoerspiel-201796181.html
+- FAZ · soft sections · film aus singapur: Vier Fremde in einer Sozialwohnung · https://www.faz.net/aktuell/feuilleton/medien-und-film/kino/anthony-chens-we-are-all-strangers-im-kino-201797673.html
+- FAZ · soft sections · Weihnachtsbrauch: Wie Adam und Eva den Christbaum erfanden · https://www.faz.net/aktuell/feuilleton/kunst-und-architektur/was-der-christbaum-mit-dem-suendenbaum-der-bibel-zu-tun-hat-accg-201784690.html
+- FAZ · soft sections · Junge Fußballer: Vom College in die Bundesliga? · https://www.faz.net/aktuell/sport/rhein-main-sport/fussball-stipendium-in-den-usa-so-sieht-das-leben-als-sportler-aus-accg-201795391.html
+- FAZ · soft sections · Clarence Munyai: Südafrikanischer Sprinter stirbt mit 28 Jahren an Heiligabend · https://www.faz.net/aktuell/sport/mehr-sport/clarence-munyai-olympia-sprinter-aus-suedafrika-stirbt-mit-28-jahren-accg-201805411.html
+- FAZ · soft sections · Victor Wembanyama: Der Mann, der anders denkt · https://www.faz.net/aktuell/sport/mehr-sport/victor-wembanyama-warum-der-nba-star-im-shaolin-kloster-trainierte-accg-201756335.html
+- FAZ · soft sections · Six Kings Slam: „Interessiert niemanden“: Jahr endet mit Tennis-Showturnier · https://www.faz.net/aktuell/sport/mehr-sport/alexander-zverev-bei-six-kings-slam-in-saudi-arabien-tennis-jahr-endet-accg-201805316.html
+- FAZ · soft sections · Strafantrag zurückgezogen: Jens Spahn geht nicht weiter gegen Ski Aggu vor · https://www.faz.net/aktuell/gesellschaft/menschen/strafantrag-zurueckgezogen-jens-spahn-geht-nicht-weiter-gegen-ski-aggu-vor-accg-201805601.html
+- FAZ · soft sections · Erster Weihnachtstag: Die königliche Familie feiert den Weihnachtsgottesdienst · https://www.faz.net/aktuell/gesellschaft/menschen/charles-william-und-kate-feiern-weihnachten-in-der-kirche-accg-201805556.html
+- FAZ · soft sections · Jürgen Michaelsen für Dior: „Er fragte: Was suchen Sie in Paris? Ich sagte: das Glück!“ · https://www.faz.net/aktuell/besser-leben/stil/wie-juergen-michaelsen-von-christian-dior-einen-neuen-namen-bekam-201760356.html
+- FAZ · soft sections · Am Start: Nissan skyline: Hand ans Herz · https://www.faz.net/aktuell/technik-motor/motor/mit-v6-und-handschaltung-nissan-legt-neuen-skyline-auf-accg-201785309.html
+- FAZ · soft sections · Weihnachtsbeleuchtung: Wie Blachère Städte in aller Welt zum Leuchten bringt · https://www.faz.net/aktuell/reise/blachere-illumination-eine-manufaktur-fuer-weihnachtsbeleuchtung-accg-201785872.html
+- Welt · soft sections · Die Pflege als Verbrechen an alten, sparsamen Menschen · https://www.welt.de/kultur/stuetzen-der-gesellschaft/plus6b2ecf72a11b8fcd3184907d/deutsch-russisches-roulette-die-pflege-als-verbrechen-an-alten-sparsamen-menschen.html
+- Welt · soft sections · Ronaldos trauriges Karriereende in der Wüste · https://www.welt.de/sport/fussball/article6b28f39dd2f7b28c0d09f320/wenige-fans-kaum-erfolg-das-traurige-karriereende-von-cristiano-ronaldo-in-der-wueste.html
+- Welt · soft sections · Betten rücken, Duschgel mopsen – So weit dürfen Hotelgäste gehen · https://www.welt.de/reise/article6afefc46c1e8003ef73c4742/hotel-knigge-wenn-das-benehmen-der-zimmergaeste-zu-weit-geht.html
+- Welt · soft sections · „Lauter Kriegsfilme. Ein sehr guter dabei, über ein Schiff voller Flüchtlinge“ · https://www.welt.de/kultur/plus6b1275daddca4313c1252a1c/doppeldenk-2026-lauter-kriegsfilme-ein-sehr-guter-dabei-ueber-ein-schiff-voller-fluechtlinge.html
+- Sachsen Fernsehen · outside Leipzig / state politics · Brand in Gefängniszelle – Feuerwehr rettet Gefangenen · https://www.sachsen-fernsehen.de/brand-in-gefaengniszelle-feuerwehr-rettet-gefangenen-2350340/
+- Sachsen Fernsehen · outside Leipzig / state politics · 89-Jähriger stirbt bei Autounfall im Vogtland · https://www.sachsen-fernsehen.de/89-jaehriger-stirbt-bei-autounfall-im-vogtland-2350337/
+- Sächsische Sachsen · outside Leipzig / state politics · Rückblick 2026: Die besten guten Nachrichten aus Sachsen · https://www.saechsische.de/sachsen/rueckblick-2026-die-besten-guten-nachrichten-aus-sachsen-TWJSVXXKPVGS5OGFU6YDH5TEIY.html
+- Sächsische Sachsen · outside Leipzig / state politics · Wenn der Weihnachtsbaum vom Trabi fliegt: die kuriosesten Leser-Geschichten · https://www.saechsische.de/sachsen/wenn-der-weihnachtsbaum-vom-trabi-fliegt-die-kuriosesten-leser-geschichten-ZGSKDUUFJRAGFCB6L7PQHJ2ZOM.html
+- Sächsische Sachsen · outside Leipzig / state politics · Kuriose Polizeieinsätze 2026 in Sachsen: Beklaute Stars, festsitzender Intimschmuck · https://www.saechsische.de/sachsen/kuriose-polizeieinsaetze-2026-in-sachsen-beklaute-stars-festsitzender-intimschmuck-32PFQQQ6INDDVJQRGEVBCQUUJM.html
+- Sächsische Sachsen · outside Leipzig / state politics · Großenhainer Krippenspielkinder mit Eiern beworfen · https://www.saechsische.de/lokales/meissen-lk/grossenhain/grossenhainer-krippenspielkinder-mit-eiern-beworfen-SUTIVHLNAZAERFXTKWPMM6ITN4.html
 - Sächsische Sachsen · outside Leipzig / state politics · Fliegerhorst Holzdorf wächst: Hofft Torgau vergeblich auf neue Soldaten? · https://www.saechsische.de/lokales/nordsachsen/fliegerhorst-holzdorf-waechst-hofft-torgau-vergeblich-auf-neue-soldaten-QHLWTRUDURA2ZG4S4IDRBHBOZ4.html
-- Sächsische Sachsen · outside Leipzig / state politics · Neun Episoden zu „Drei Haselnüsse für Aschenbrödel“, die Sie garantiert überraschen · https://www.saechsische.de/lokales/meissen-lk/radebeul/neun-episoden-zu-drei-haselnuesse-fuer-aschenbroedel-die-sie-garantiert-ueberraschen-4JAYX3U3GNG4HD2KYMLPIESKDY.html
-- Sächsische Sachsen · outside Leipzig / state politics · Leere Hände zu Heiligabend? Diese Dresden-Geschenke retten jedes Fest · https://www.saechsische.de/lokales/dresden/leere-haende-zu-heiligabend-diese-dresden-geschenke-retten-jedes-fest-BUEBTQCO45FYFHYGJ74BPNO6JU.html
-- Sächsische Sachsen · outside Leipzig / state politics · Wetter in Sachsen am 23.12.2026: Wind und Regen zu Weihnachten · https://www.saechsische.de/sachsen/wetter-in-sachsen-am-23-12-2026-wind-und-regen-zu-weihnachten-IEEULRYR5AFWQ5Y6BTF4WQFIUE.html
-- Sächsische Sachsen · outside Leipzig / state politics · Weihnachtsmann im Landkreis Meißen: Seit 45 Jahren im roten Mantel unterwegs · https://www.saechsische.de/lokales/meissen-lk/grossenhain/weihnachtsmann-im-landkreis-meissen-seit-45-jahren-im-roten-mantel-unterwegs-MDX5LM6RP5BRLDYM4XSRDUOWPI.html
+- Sächsische Sachsen · outside Leipzig / state politics · Zehn Verletzte nach Explosion in Wohnhaus im Erzgebirge · https://www.saechsische.de/sachsen/zehn-verletzte-nach-explosion-in-wohnhaus-im-erzgebirge-CCDL6QNI6BHKJNFFFT76SPSVCA.html
+- Freie Presse Sachsen · outside Leipzig / state politics · KI im Bewerbungsgespräch: Sitzt uns künftig eine Maschine gegenüber? · https://www.freiepresse.de/nachrichten/sachsen/ki-im-bewerbungsgespraech-sitzt-uns-kuenftig-eine-maschine-gegenueber-artikel14523964
+- Freie Presse Sachsen · outside Leipzig / state politics · Eierwurf-Eklat bei Krippenspiel in Großenhain: Kinder in Aufregung · https://www.freiepresse.de/nachrichten/sachsen/eierwurf-eklat-bei-krippenspiel-in-grossenhain-kinder-in-aufregung-artikel14533055
 
 ## Last 7 days per feed
 
@@ -136,56 +138,56 @@ Archive days and this run. Entries: distinct URLs from the feed; shared: merged 
 
 | Feed | Entries | Unique | Shared | Most shared with |
 |---|---|---|---|---|
-| Tagesschau | 244 | 244 | 0 |  |
-| ZDFheute | 178 | 176 | 2 | SZ Topthemen (1) |
-| ARD | 2 | 2 | 0 |  |
-| Spiegel | 188 | 79 | 109 | Spiegel Ausland (62) |
-| Spiegel Politik | 77 | 52 | 25 | Spiegel (24) |
-| Zeit | 118 | 117 | 1 | Stern Wirtschaft (1) |
-| SZ Topthemen | 102 | 57 | 45 | SZ Politik (35) |
-| SZ Eilmeldungen | 23 | 3 | 20 | SZ Topthemen (18) |
-| SZ Politik | 104 | 69 | 35 | SZ Topthemen (35) |
-| FAZ | 374 | 374 | 0 |  |
-| Welt | 190 | 189 | 1 | t-online (1) |
-| taz | 313 | 313 | 0 |  |
-| t-online | 136 | 134 | 2 | Spiegel Politik (1) |
-| n-tv Politik | 180 | 180 | 0 |  |
-| Bundestag aktuell | 15 | 15 | 0 |  |
+| Tagesschau | 230 | 230 | 0 |  |
+| ZDFheute | 170 | 168 | 2 | SZ Topthemen (1) |
+| ARD | 1 | 1 | 0 |  |
+| Spiegel | 189 | 86 | 103 | Spiegel Ausland (63) |
+| Spiegel Politik | 62 | 43 | 19 | Spiegel (18) |
+| Zeit | 117 | 116 | 1 | Stern Wirtschaft (1) |
+| SZ Topthemen | 89 | 50 | 39 | SZ Politik (30) |
+| SZ Eilmeldungen | 18 | 2 | 16 | SZ Topthemen (16) |
+| SZ Politik | 94 | 64 | 30 | SZ Topthemen (30) |
+| FAZ | 371 | 371 | 0 |  |
+| Welt | 189 | 188 | 1 | t-online (1) |
+| taz | 286 | 286 | 0 |  |
+| t-online | 134 | 132 | 2 | Spiegel Politik (1) |
+| n-tv Politik | 171 | 171 | 0 |  |
+| Bundestag aktuell | 7 | 7 | 0 |  |
 | Deutschlandfunk | 120 | 120 | 0 |  |
-| DW Deutsch | 83 | 82 | 1 | SZ Topthemen (1) |
-| Spiegel Ausland | 129 | 67 | 62 | Spiegel (62) |
-| Euractiv DE | 36 | 36 | 0 |  |
-| Spiegel Wirtschaft | 80 | 61 | 19 | Spiegel (19) |
-| SZ Wirtschaft | 68 | 58 | 10 | SZ Topthemen (8) |
-| Manager Magazin | 74 | 74 | 0 |  |
-| n-tv Wirtschaft | 92 | 92 | 0 |  |
-| Stern Wirtschaft | 106 | 105 | 1 | Zeit (1) |
-| Destatis | 15 | 15 | 0 |  |
+| DW Deutsch | 76 | 75 | 1 | SZ Topthemen (1) |
+| Spiegel Ausland | 127 | 64 | 63 | Spiegel (63) |
+| Euractiv DE | 27 | 27 | 0 |  |
+| Spiegel Wirtschaft | 67 | 48 | 19 | Spiegel (19) |
+| SZ Wirtschaft | 53 | 46 | 7 | SZ Topthemen (7) |
+| Manager Magazin | 59 | 59 | 0 |  |
+| n-tv Wirtschaft | 86 | 86 | 0 |  |
+| Stern Wirtschaft | 93 | 92 | 1 | Zeit (1) |
+| Destatis | 14 | 14 | 0 |  |
 | Bundesbank (research) | 0 | 0 | 0 |  |
-| BaFin Presse | 29 | 29 | 0 |  |
+| BaFin Presse | 24 | 24 | 0 |  |
 | BMWE Pressemitteilungen | 1 | 1 | 0 |  |
-| Bundesfinanzhof | 1 | 1 | 0 |  |
+| Bundesfinanzhof | 0 | 0 | 0 |  |
 | BFH Urteile | 7 | 7 | 0 |  |
-| BMAS | 7 | 7 | 0 |  |
+| BMAS | 4 | 4 | 0 |  |
 | Manager Magazin ETF | 0 | 0 | 0 |  |
-| heise | 265 | 264 | 1 | Spiegel Netzwelt (1) |
-| Golem | 179 | 179 | 0 |  |
-| t3n | 115 | 115 | 0 |  |
+| heise | 224 | 223 | 1 | Spiegel Netzwelt (1) |
+| Golem | 164 | 164 | 0 |  |
+| t3n | 104 | 104 | 0 |  |
 | Manager Magazin Führung | 1 | 1 | 0 |  |
-| Spiegel Netzwelt | 18 | 13 | 5 | Spiegel (4) |
-| Computerwoche | 29 | 29 | 0 |  |
-| Basic Thinking | 17 | 17 | 0 |  |
-| Leipzig.de (city) | 16 | 15 | 1 | L-IZ (1) |
-| L-IZ | 76 | 75 | 1 | Leipzig.de (city) (1) |
-| Sachsen Fernsehen | 11 | 11 | 0 |  |
-| LVZ Leipzig | 53 | 39 | 14 | LVZ Bauen/Wohnen (5) |
-| LVZ Stadtpolitik | 12 | 6 | 6 | LVZ Leipzig (5) |
-| LVZ Bauen/Wohnen | 10 | 4 | 6 | LVZ Leipzig (5) |
-| LVZ Politik regional | 44 | 24 | 20 | Sächsische Sachsen (11) |
-| LVZ Wirtschaft regional | 18 | 1 | 17 | Sächsische Wirtschaft (15) |
-| Sächsische Sachsen | 21 | 5 | 16 | LVZ Politik regional (11) |
+| Spiegel Netzwelt | 18 | 14 | 4 | Spiegel (3) |
+| Computerwoche | 26 | 26 | 0 |  |
+| Basic Thinking | 13 | 13 | 0 |  |
+| Leipzig.de (city) | 9 | 8 | 1 | L-IZ (1) |
+| L-IZ | 74 | 73 | 1 | Leipzig.de (city) (1) |
+| Sachsen Fernsehen | 9 | 9 | 0 |  |
+| LVZ Leipzig | 45 | 32 | 13 | LVZ Stadtpolitik (6) |
+| LVZ Stadtpolitik | 11 | 5 | 6 | LVZ Leipzig (6) |
+| LVZ Bauen/Wohnen | 10 | 5 | 5 | LVZ Leipzig (4) |
+| LVZ Politik regional | 36 | 19 | 17 | Sächsische Sachsen (10) |
+| LVZ Wirtschaft regional | 13 | 1 | 12 | Sächsische Wirtschaft (11) |
+| Sächsische Sachsen | 17 | 5 | 12 | LVZ Politik regional (10) |
 | Sächsische Leipzig | 11 | 5 | 6 | LVZ Leipzig (5) |
-| Sächsische Wirtschaft | 35 | 18 | 17 | LVZ Wirtschaft regional (15) |
+| Sächsische Wirtschaft | 26 | 14 | 12 | LVZ Wirtschaft regional (11) |
 | MDR | 23 | 23 | 0 |  |
-| Freie Presse Sachsen | 13 | 13 | 0 |  |
+| Freie Presse Sachsen | 11 | 11 | 0 |  |
 | Good News Network | 31 | 31 | 0 |  |
