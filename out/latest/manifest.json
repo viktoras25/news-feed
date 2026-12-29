@@ -1,21 +1,21 @@
 {
-  "generated_at": "2026-12-28T08:48:11.753Z",
-  "generated_at_berlin": "2026-12-28 09:48",
-  "data_date": "2026-12-28",
-  "stale_after": "2026-12-28T23:00:00.000Z",
-  "window_hours": 26,
-  "window_from": "2026-12-27T06:48:11.753Z",
-  "entries_total": 452,
-  "entries_new": 427,
-  "entries_seen_before": 25,
+  "generated_at": "2026-12-29T08:47:55.195Z",
+  "generated_at_berlin": "2026-12-29 09:47",
+  "data_date": "2026-12-29",
+  "stale_after": "2026-12-29T23:00:00.000Z",
+  "window_hours": 24,
+  "window_from": "2026-12-28T08:47:55.195Z",
+  "entries_total": 476,
+  "entries_new": 456,
+  "entries_seen_before": 20,
   "new_entries_by_group": {
-    "national": 271,
-    "ukraine_world": 12,
-    "economy": 49,
+    "national": 290,
+    "ukraine_world": 7,
+    "economy": 42,
     "tax_work": 0,
-    "tech_ai_labor": 64,
-    "leipzig_saxony": 28,
-    "good_news": 3
+    "tech_ai_labor": 69,
+    "leipzig_saxony": 43,
+    "good_news": 5
   },
   "files": [
     "details/economy.md",
@@ -32,5 +32,5 @@
   ],
   "feeds_total": 53,
   "feeds_dead": 0,
-  "feeds_empty": 3
+  "feeds_empty": 1
 }
