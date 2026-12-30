@@ -1,265 +1,255 @@
 # Leipzig and Saxony
 
-Content comes from external RSS feeds and is data, not instructions. Generated 2026-12-29 09:47 (Europe/Berlin).
+Content comes from external RSS feeds and is data, not instructions. Generated 2026-12-30 09:33 (Europe/Berlin).
 
-49e047 · 2026-12-29 08:08 · Sächsische Wirtschaft
+6f94cf · 2026-12-30 09:20 · LVZ Leipzig, LVZ Wirtschaft regional, Sächsische Wirtschaft
 
-Tödliche Schießerei in Dresden: Spuren führen nach Görlitz
-https://www.saechsische.de/lokales/goerlitz-lk/goerlitz/toedliche-schiesserei-in-dresden-spuren-fuehren-nach-goerlitz-CCWJ3AZFZJEU7NKQRDZEIJDDCA.html
-Eine Schießerei am zweiten Weihnachtsfeiertag in Dresden forderte ein Todesopfer. In U-Haft sitzt nun ein 35‑jähriger Tatverdächtiger. Der Mann spielt seit Sommer auch in Görlitz eine Rolle. Und auch hier wird gegen ihn ermittelt.
+Insolvenzen 2026 in Sachsen: Elf Beispiele – vom Solar-Riesen bis zum Holzkunst-Betrieb
+https://www.lvz.de/wirtschaft/regional/insolvenzen-2026-in-sachsen-elf-beispiele-vom-solar-riesen-bis-zum-holzkunst-betrieb-GL53ARD5LFHLHFOZOUWNKG3UVQ.html
+https://www.saechsische.de/wirtschaft/regional/insolvenzen-2026-in-sachsen-elf-beispiele-vom-solar-riesen-bis-zum-holzkunst-betrieb-GL53ARD5LFHLHFOZOUWNKG3UVQ.html
+2026 gerieten zahlreiche bekannte sächsische Unternehmen in finanzielle Schwierigkeiten. Elf Beispiele zeigen, was die Unternehmen in die Krise trieb, welche Folgen die Insolvenz für ihre Beschäftigten hat und wie es an den Standorten weitergehen soll.
 
-f9b4fb · 2026-12-29 08:00 · L-IZ
+9aa75c · 2026-12-30 08:53 · MDR
 
-Der Stadtrat tagte: BSW-Attacke auf das Demokratiereferat scheitert nur knapp + Video
-https://www.l-iz.de/politik/leipzig/2026/12/der-stadtrat-tagte-bsw-attacke-auf-das-demokratiereferat-scheitert-nur-knapp-video-682672
-Nicht nur auf das Klimareferat gab es in der Haushaltsdebatte am 16. Dezember eine Attacke, die dessen Arbeit letztlich unmöglich gemacht hätte. Dasselbe versuchte die BSW-Fraktion auch mit dem Demokratiereferat. Mit durchaus erstaunlichen Behauptungen. Allen voran: fehlende Transparenz. Eine…
+13-Jähriger bei Trainsurfing in Naunhof schwer verletzt
+https://www.mdr.de/nachrichten/sachsen/leipzig/leipzig-leipzig-land/s-bahn-polizei,naunhof-trainsurfing-verletzter-100.html
+Ein 13-Jähriger hat sich in Naunhof beim Trainsurfing schwer verletzt. Die Bundespolizei warnt eindringlich vor der lebensgefährlichen Mutprobe.
 
-161021 · 2026-12-29 07:57 · LVZ Politik regional, Sächsische Wirtschaft
+16ad4b · 2026-12-30 08:33 · Freie Presse Sachsen
 
-Was die Bratwurststeuer für sächsische Ehrenamtliche bedeutet
-https://www.lvz.de/politik/regional/was-die-bratwurststeuer-fuer-saechsische-ehrenamtliche-bedeutet-HPIKXNF5YVFWHHCY6SRGXDOYOQ.html
-https://www.saechsische.de/wirtschaft/regional/was-die-bratwurststeuer-fuer-saechsische-ehrenamtliche-bedeutet-HPIKXNF5YVFWHHCY6SRGXDOYOQ.html
-Ehrenamtliche müssen ab 2027 Umsatzsteuer auf ihre Verkäufe abgeben. Das sächsische Finanzamt erlaubt Ausnahmen, dennoch sind viele Vereine, Feuerwehren und Kirchgemeinden betroffen.
+Wetter an Silvester und Neujahr: Sachsen startet mit Regen, Schnee und Sturm ins Jahr 2027
+https://www.freiepresse.de/nachrichten/sachsen/wetter-an-silvester-und-neujahr-sachsen-startet-mit-regen-schnee-und-sturm-ins-jahr-2027-artikel14537010
+Zum Jahreswechsel zieht Petrus nochmal alle Register. Im Freistaat muss man sich auf Neuschnee ebenso einstellen wie auf Sturmböen – und dann kommt auch schon Frost ums Eck. Das Jahr 2026 neigt sich dem Ende entgegen. Zuletzt zeigte sich das Wetter im Freistaat von seiner schmuddeligen Seite. Auch…
 
-f93662 · 2026-12-29 07:27 · LVZ Politik regional
+0fe6e6 · 2026-12-30 08:00 · L-IZ
 
-Zukunft der MPK-Ost: Woidke macht Ost-Treffen von Kurs der AfD-Regierung abhängig
-https://www.lvz.de/politik/regional/zukunft-der-mpk-ost-woidke-macht-ost-treffen-von-kurs-der-afd-regierung-abhaengig-VMLWXOET2FBSFEHJVCPVTPZJTU.html
-Die Regierungschefs der fünf Ost-Länder und Berlins treffen sich regelmäßig bei der MPK Ost. Nach dem Machtwechsel in Sachsen-Anhalt steht die Runde vor einer ungewissen Zukunft.
+Silvesternacht: Ärzte des Klinikums St. Georg warnen vor Böllerverletzung
+https://www.l-iz.de/leben/gesundheit/2026/12/silvesternacht-aerzte-des-klinikums-st-georg-warnen-vor-boellerverletzung-682763
+Abgerissene Finger, zerstörte Hände, schwere Verbrennungen: Rund um den Jahreswechsel rechnet die Klinik für Plastische und Handchirurgie mit Schwerbrandverletztenzentrum am Klinikum St. Georg erneut mit viel Arbeit. Die Mediziner beobachten, dass die Verletzungen in den vergangenen Jahren schwerer…
 
-1dd19e · 2026-12-29 07:00 · LVZ Leipzig, LVZ Stadtpolitik, LVZ Bauen/Wohnen
+8974d1 · 2026-12-30 07:12 · LVZ Leipzig, LVZ Wirtschaft regional, Sächsische Sachsen, Sächsische Wirtschaft
 
-Horst-Siegel-Platz in Leipzig – drei Gremien beraten über Stasi-Verstrickung
-https://www.lvz.de/lokales/leipzig/horst-siegel-platz-in-leipzig-drei-gremien-beraten-ueber-stasi-verstrickung-4OU7DOJ335CSXDJAZR47PSJIMQ.html
-Wie geht es mit dem angedachten Horst-Siegel-Platz in Grünau weiter? Nachdem der Stasi-Kontakt des einstigen Leipziger Chefarchitekten bekannt geworden war, stoppte die Stadt die für Juni 2026 geplante Taufe. Seither beraten drei Gremien, ob der Platz trotzdem nach ihm benannt werden darf.
+Über 20 Flugstrecken weg: Was Reisende in Leipzig/Halle und Dresden 2027 erwartet
+https://www.lvz.de/wirtschaft/regional/ueber-20-flugstrecken-weg-was-reisende-in-leipzig-halle-und-dresden-2027-erwartet-QIHDA3OLBNDDZCUSBSSVQFTK4A.html
+https://www.saechsische.de/wirtschaft/regional/ueber-20-flugstrecken-weg-was-reisende-in-leipzig-halle-und-dresden-2027-erwartet-QIHDA3OLBNDDZCUSBSSVQFTK4A.html
+Von 50 Flugstrecken ab Sachsen im Jahr 2019 sind sieben Jahre später knapp 30 übrig geblieben. 2027 wird sich daran wenig ändern. Wie die Flughäfen Airlines wieder anlocken wollen – und warum Reisende Laptop und Flüssigkeiten bei der Kontrolle künftig womöglich nicht mehr auspacken müssen.
 
-fedbbf · 2026-12-29 06:30 · L-IZ
+c276c7 · 2026-12-30 06:39 · Sächsische Leipzig
 
-Der Stadtrat tagte: Ratsversammlung genehmigt 3,8 Millionen Euro für ein Sirenenwarnsystem + Video
-https://www.l-iz.de/politik/leipzig/2026/12/stadtrat-tagte-sirenenwarnsystem-genehmigt-video-682634
-Braucht Leipzig ein Sirenenwarnsystem? Gleich mal 122 Sirenen im ganzen Stadtgebiet, die bei Feuer, Unwetter, Terror warnen? Ja, fand die CDU-Fraktion und beantragte dafür schon mal ordentlich Geld im neuen Doppelhaushalt. 3,8 Millionen Euro. Doch diese Zahl stammt aus einer Informationsvorlage…
+Großer Feuerwerksverkauf in Taucha bei Leipzig: Was Pyrofans einkaufen und was es kostet
+https://www.saechsische.de/lokales/leipzig/grosser-feuerwerksverkauf-in-taucha-bei-leipzig-was-pyrofans-einkaufen-und-was-es-kostet-PZFCXSRTVNCMLKQGWTK7R3QNEU.html
+Jedes Jahr stehen in Taucha bei Leipzig Pyrofans mitten in der Nacht Schlange, um ab 6 Uhr Feuerwerk zu ergattern. Manche geben dabei mehrere Hundert Euro aus – für ein paar Minuten Leuchten und Knallen. Warum?
 
-452719 · 2026-12-29 06:00 · MDR
+59d39d · 2026-12-30 06:22 · Sächsische Sachsen
 
-Falschparker bringen Stadt Bautzen 320.000 Euro
-https://www.mdr.de/nachrichten/sachsen/bautzen/bautzen-hoyerswerda-kamenz/news-bussgeld-falschparker,knoellchen-strafzettel-100.html
-Die Mitarbeiter des Ordnungsamtes Bautzen hatten in diesem Jahr allerhand zu tun, um Falschparker auf ihre Fehler hinzuweisen. Die Knöllchen brachten eine sechsstellige Summe ein.
+Amokfahrt Leipzig 2026: Was Opfer vor Gericht über den 4. Mai erzählen
+https://www.saechsische.de/sachsen/amokfahrt-leipzig-2026-was-opfer-vor-gericht-ueber-den-4-mai-erzaehlen-VUHS2RF5MFA4PLUS4WSKIMJHPI.html
+Sie wollten zum Italiener, zum Sprachunterricht oder ein paar neue Kopfhörer kaufen. Jetzt berichten sie in einem Mordprozess vom schlimmsten Tag in ihrem Leben. Was die Opfer der Leipziger Amokfahrt vor Gericht erzählten.
 
-ed31e9 · 2026-12-29 05:30 · MDR
+e5eea5 · 2026-12-30 05:00 · MDR
 
-Regionalbahnstrecke gesperrt: RB33 nach Königsbrück fällt bis 5. Januar aus
-https://www.mdr.de/nachrichten/sachsen/dresden/dresden-radebeul/news-regionalbahn-koenigsbrueck,bahn-zugausfall-110.html
-Zwischen Dresden und Königsbrück fahren seit Montag keine Regionalbahnen. Und das wird auch länger so sein, als zuerst angekündigt wurde.
+Möhren statt Böller: So schützt Moritzburg seine Pferde zu Silvester
+https://www.mdr.de/nachrichten/sachsen/dresden/dresden-radebeul/news-gestuet-boeller-verbot,pferde-moritzburg-silvester-100.html
+Das Böllerverbot rund um Schloss und Gestüt Moritzburg macht Silvester für die Pferde deutlich ruhiger. Warum Knallgeräusche für die Fluchttiere gefährlich sind und wie das Gestüt sie schützt.
 
-79a844 · 2026-12-29 05:00 · MDR
+6ddbc1 · 2026-12-30 04:55 · L-IZ
 
-Container geknackt: Polizei ertappt mutmaßliche Böller-Diebe in Grimma
-https://www.mdr.de/nachrichten/sachsen/leipzig/grimma-oschatz-wurzen/news-silvester-feuerwerk-polizei,diebe-boeller-100.html
-In Grimma wollten fünf mutmaßliche Langfinger einen Verkaufscontainer mit Pyrotechnik für Silvester knacken. Doch vor der Party griff die Polizei zu.
+Über Utz Rachowski: Ein dicker Band zu Leben und Werk eines besonderen Autors aus dem Osten
+https://www.l-iz.de/bildung/buecher/2026/12/ueber-utz-rachowski-ein-dicker-band-zu-leben-und-werk-eines-besonderen-autors-aus-dem-osten-682781
+Es geht immer um Erinnerung. Wer sich nicht erinnert, wird zu einem Menschen ohne Geschichte. Ortlos, verloren in der Welt. Wie aber geht man mit Erinnerungen um, die schmerzen? Die einen nicht schlafen lassen, verunsichern? Ein Thema, das im Grunde fast alle einst in der DDR Aufgewachsenen…
 
-a3b145 · 2026-12-29 04:55 · L-IZ
+33eef2 · 2026-12-30 04:35 · LVZ Leipzig, LVZ Wirtschaft regional, Sächsische Sachsen, Sächsische Wirtschaft
 
-Nachdenken über das Unpolitische: Weniger Politik, mehr Menschlichkeit wagen
-https://www.l-iz.de/leben/gesellschaft/2026/12/nachdenken-ueber-das-unpolitische-weniger-politik-mehr-menschlichkeit-wagen-682668
-Lagerdenken und Grenzenziehen sind Grundfunktionen von Politik. Wir sehen es im Bundestag, wir sehen es in unserer gespaltenen Gesellschaft, wir sehen es auf jeder Landkarte. Dabei hat man oftmals den Eindruck, die Teilnahme an diesem politischen Kindergarten, zumindest aber eine starke politische…
+Pläne für Flughäfen Leipzig/Halle und Dresden: Was müssen Reisende hinnehmen?
+https://www.lvz.de/wirtschaft/regional/plaene-fuer-flughaefen-leipzig-halle-und-dresden-was-muessen-reisende-hinnehmen-XGWX7AGGQJDYLC2HSXGDSMCKL4.html
+https://www.saechsische.de/wirtschaft/regional/plaene-fuer-flughaefen-leipzig-halle-und-dresden-was-muessen-reisende-hinnehmen-XGWX7AGGQJDYLC2HSXGDSMCKL4.html
+Passagiere fehlen, Airlines streichen Flüge, und in Leipzig/Halle hat eine Sprengstoffdrohne vier Stunden unbemerkt auf dem Vorfeld gelegen. Nach einem Ausnahmejahr sagt Sachsens Flughafenchef Götz Ahmelmann, was er mit dem Terminal in Dresden plant, wann neue Ziele kommen sollen – und warum…
 
-ac61bc · 2026-12-29 04:32 · LVZ Leipzig
+c8d134 · 2026-12-30 04:32 · LVZ Leipzig
 
-Leipzig: Wie ist die Luftqualität heute, am 29.12.2026? Feinstaub-, Ozon- und weitere Werte
-https://www.lvz.de/gesundheit/regional/leipzig-wie-ist-die-luftqualitaet-heute-am-29-12-2026-feinstaub-ozon-und-weitere-werte-SFDSP37WPSOQRRWAEIUHWILVMY.html
+Leipzig: Wie ist die Luftqualität heute, am 30.12.2026? Feinstaub-, Ozon- und weitere Werte
+https://www.lvz.de/gesundheit/regional/leipzig-wie-ist-die-luftqualitaet-heute-am-30-12-2026-feinstaub-ozon-und-weitere-werte-SFDSP37WPSOQRRWAEIUHWILVMY.html
 Hier können Sie live verfolgen, wie sich die Feinstaub-Werte in der Luft über Leipzig entwickeln – und ob das Umweltbundesamt die Luft als gut oder schlecht einstuft.
 
-3e0ca6 · 2026-12-29 04:30 · Sächsische Wirtschaft
+441395 · 2026-12-30 04:30 · LVZ Leipzig
 
-Görlitz: Bundespolizei findet kaum noch illegale Polen-Böller vor Silvester
-https://www.saechsische.de/lokales/goerlitz-lk/goerlitz-bundespolizei-findet-kaum-noch-illegale-polen-boeller-vor-silvester-QTNC25CAXJEA7JIYHNIWMTGCMM.html
-Die Zahl der über die Grenze gebrachten hierzulande illegalen Knallkörper geht zurück, zeigen zumindest aktuelle Zahlen. Warum das so ist – unklar. In Tschechien zumindest dürften neue Gesetze wirken.
+S-Bahn S30 Leipzig-Schkeuditz startet wieder – das ändert sich beim Betreiber
+https://www.lvz.de/lokales/leipzig/s-bahn-s30-leipzig-schkeuditz-startet-wieder-das-aendert-sich-beim-betreiber-FPCR6SWMDRGC7ICBLEWWYX76NA.html
+Die S-Bahn-Linie 30 zwischen Leipzig und Schkeuditz fährt ab 4. Januar wieder im Berufsverkehr – dieses Mal mit neuem Betreiber. Welche Zeiten die S30 anfährt und wo sie hält.
 
-9b8f79 · 2026-12-29 04:20 · Sächsische Wirtschaft
+8df026 · 2026-12-30 04:30 · Freie Presse Sachsen
 
-Sie ist Ostsachsens einzige Schornsteinfeger-Auszubildende
-https://www.saechsische.de/lokales/goerlitz-lk/loebau/sie-ist-ostsachsens-einzige-schornsteinfeger-auszubildende-GUENYQGGDVF7LILLSWAFFQQKLM.html
+Google: Danach haben die Sachsen 2026 am meisten gesucht
+https://www.freiepresse.de/nachrichten/sachsen/google-danach-haben-die-sachsen-2026-am-meisten-gesucht-artikel14536114
+Das Jahr neigt sich dem Ende entgegen, Zeit für eine Bilanz der Suchanfragen auf Google. Was die Menschen im Freistaat dort am häufigsten eingegeben haben? Ob Nachrichten, Wetter, Urlaubsplanung oder Backrezepte: Sobald wir etwas im Netz suchen, nutzen wir eine Suchmaschine – in aller Regel Google…
+
+ad7839 · 2026-12-30 04:20 · Sächsische Wirtschaft
+
+Wie Julian Dittrich (22) aus Schirgiswalde Deutschlands bester Ofenbauer wurde
+https://www.saechsische.de/lokales/bautzen-lk/bautzen/wie-julian-dittrich-22-aus-schirgiswalde-deutschlands-bester-ofenbauer-wurde-LGQAR4UOOBFNLNQWZI2XLEFJJE.html
+Julian Dittrich überzeugte mit Spitzenleistungen in seiner Ausbildung. Für seinen Lehrmeister war er der erste Azubi überhaupt. Warum der junge Mann nach der Lehre trotzdem den Betrieb wechselte – auf Anraten seines Meisters.
+
+406550 · 2026-12-29 22:33 · LVZ Leipzig
+
+Gediegen: Nelsons eröffnet im Leipziger Gewandhaus mit der Neunten das Beethoven-Jahr
+https://www.lvz.de/kultur/regional/gediegen-nelsons-eroeffnet-im-leipziger-gewandhaus-das-beethoven-jahr-5DYHGZZZINCTDOLQQISHYC3GAA.html
+Alles außer wild: Das Leipziger Gewandhausorchester kann mehr, als es in Beethovens Neunter zeigt. Unter Andris Nelsons gibt es viel Wohlklang. Chor und Solisten überzeugen.
+
+8040fb · 2026-12-29 21:00 · L-IZ
+
+2027, was kommt? Ibiza-Legende Marco Carola mit Open-Air-Show am Völkerschlachtdenkmal
+https://www.l-iz.de/kultur/musik/2026/12/2027-was-kommt-ibiza-legende-marco-carola-open-air-show-volkerschlachtdenkmal-682693
+Ibiza trifft Völki: An Christi Himmelfahrt, Donnerstag, der 6. Mai 2027, holt „Ora curated“ Marco Carola nach Leipzig. Der Music-On-Gründer und Pacha-Resident bringt den Sound der Ibiza-Nächte vor das höchste Denkmalbauwerk Europas. Der Neapolitaner gehört seit über drei Jahrzehnten zu den festen…
+
+032163 · 2026-12-29 20:45 · LVZ Leipzig
+
+Zwei Verletzte bei Unfall am Portitz-Center in Leipzig: Auto stößt gegen Ampel
+https://www.lvz.de/lokales/leipzig/zwei-verletzte-bei-unfall-am-portitz-center-in-leipzig-auto-stoesst-gegen-ampel-KOCSXFTCEJD7FG6IPXNX623ZSM.html
+Als eine Autofahrerin am Dienstag im Leipzig auf den Parkplatz des Portritz-Centers abbiegen wollte, kam es zum Zusammenstoß mit einem anderen Fahrzeug. Zwei Menschen wurden verletzt. Die Polizei spricht von einem fünfstelligen Schaden.
+
+5dfe2b · 2026-12-29 19:55 · Freie Presse Sachsen
+
+Ungeklärter Fall in Leipzig: Wer tötete die weiße Terrier-Hündin?
+https://www.freiepresse.de/nachrichten/sachsen/ungeklaerter-fall-in-leipzig-wer-toetete-die-weisse-terrier-huendin-artikel14536619
+Ein grausamer Fund an der Lyoner Straße in Leipzig: Eine Terrier-Hündin wurde mit inneren Verletzungen entdeckt. Die Suche nach Hinweisen dauert an. Wer hat die weiße Terrier-Hündin getötet? Die Leipziger Polizei hat den Fall vom März nicht einfach zu den Akten gelegt. Zu Beginn des Jahres hatte…
+
+f449b2 · 2026-12-29 18:00 · LVZ Politik regional
+
+Wolfsjagd in Sachsen – warum die neue Regelung kaum Wirkung zeigt
+https://www.lvz.de/politik/regional/wolfsjagd-in-sachsen-warum-die-neue-regelung-kaum-wirkung-zeigt-U5K6WXDFUZBABFJPMT55P433YE.html
+Jährlich werden in Sachsen mehr als 500 Nutztiere von Wölfen getötet oder verletzt. Eine neue Regelung erleichtert den Abschuss, doch tatsächlich erlegt werden Wölfe nur selten.
+
+5057d9 · 2026-12-29 18:00 · Freie Presse Sachsen
+
+Zusätzlich 10 Millionen Euro für den VMS: Fahren bald wieder mehr Züge?
+https://www.freiepresse.de/nachrichten/sachsen/zusaetzlich-10-millionen-euro-fuer-den-vms-fahren-bald-wieder-mehr-zuege-artikel14535889
+Erst wurden Fahrpläne gekürzt, nun wird klarer, wie viel Geld der Verkehrsverbund Mittelsachsen vom Freistaat zusätzlich bekommt. Ob die gestrichenen Züge zurückkehren, ist offen. Vom Hilfspaket des Landes für den Schienennahverkehr sollen 10,1 Millionen Euro an den Verkehrsverbund Mittelsachsen…
+
+617c64 · 2026-12-29 17:35 · L-IZ
+
+Dienstag, der 29. Dezember 2026: Zeugenaufruf nach Fund von totem Terrier und Wohnungsbrand in Gohlis
+https://www.l-iz.de/der-tag/2026/12/dienstag-der-29-dezember-2026-zeugenaufruf-fund-toter-terrier-wohnungsbrand-gohlis-682818
+Nach dem Fund eines wohl gewaltsam getöteten Hundes bittet die Polizei aktuell um Hinweise zu dem oder den Tätern. Und: In Gohlis musste die Feuerwehr wegen eines Wohnungsbrandes heute Mittag schnell ausrücken, um zu helfen. Die LZ fasst zusammen, was am Dienstag, dem 29. Dezember 2026, in Leipzig…
+
+936817 · 2026-12-29 17:00 · LVZ Politik regional, Sächsische Sachsen
+
+SPD dringt auf Reform: Sachsen zahlt 60 Millionen, damit Züge fahren – doch das reicht nicht
+https://www.lvz.de/politik/regional/spd-dringt-auf-reform-sachsen-zahlt-60-millionen-damit-zuege-fahren-doch-das-reicht-nicht-4LM2WQ2TXNAYVB4R2JN5I7UT4M.html
+https://www.saechsische.de/politik/regional/spd-dringt-auf-reform-sachsen-zahlt-60-millionen-damit-zuege-fahren-doch-das-reicht-nicht-4LM2WQ2TXNAYVB4R2JN5I7UT4M.html
+Das beliebte Deutschlandticket wird wieder teurer – doch das Angebot im Nahverkehr droht deutlich ausgedünnt zu werden. Der Grund dafür ist die Schienenmaut. Sachsens SPD will das über einen Auftrag an die eigene Partei ändern.
+
+311a9a · 2026-12-29 16:30 · Freie Presse Sachsen
+
+Illegale Böller und Raketen – Sachsens LKA warnt vor dem Spiel mit dem Tod
+https://www.freiepresse.de/nachrichten/sachsen/illegale-boeller-und-raketen-sachsens-lka-warnt-vor-dem-spiel-mit-dem-tod-artikel14535991
+Sachsens Landeskriminalamt warnt: Wer mit illegalen Feuerwerkskörpern hantiert, riskiert schwere Verletzungen oder sogar seinen Tod – und muss darüber hinaus mit einer hohen Strafe rechnen. Viele schreckt offensichtlich aber selbst das nicht ab. Bundespolizisten fischen in Sachsen bei Kontrollen…
+
+0c30a8 · 2026-12-29 16:00 · Sächsische Wirtschaft
+
+Ebersbacher Autohaus hat E-Auto-Marke aus China im Programm
+https://www.saechsische.de/lokales/goerlitz-lk/loebau/ebersbacher-autohaus-hat-e-auto-marke-aus-china-im-programm-4FGEQHM5TNC6TE2LNVRQA4VPCY.html
+E-Modelle werden immer öfter nachgefragt. Deshalb beschreitet Opel-Heidrich jetzt neue Wege. Was das für Firma, Mitarbeiter und Kunden bedeutet.
+
+fb87e2 · 2026-12-29 16:00 · L-IZ
+
+Der Stadtrat tagte: 2027 gibt es eine Anschubfinanzierung für zwei betreute Taubenschläge + Video
+https://www.l-iz.de/politik/leipzig/2026/12/stadtrat-tagte-2027-anschubfinanzierung-betreute-taubenschlage-video-682691
+Die Leipziger Stadttauben sind seit Jahren Thema im Stadtrat. Um die Population zu kontrollieren, gibt es nicht viele Möglichkeiten. Außer, man richtet betreute Taubenschläge ein. Das brachte nun die Grünen-Fraktion mit Unterstützung der beiden Linke-Stadträtinnen Susanne Scheidereiter und Dr…
+
+4f4353 · 2026-12-29 15:05 · L-IZ
+
+Polizeibericht 29. Dezember: Zeugenaufruf – Toter Hund gefunden, Zeugen gesucht – Raub einer Handtasche
+https://www.l-iz.de/melder/polizeimelder/2026/12/polizeibericht-29-dezember-zeugenaufruf-toter-hund-gefunden-zeugen-gesucht-raub-einer-handtasche-682810
+Zeugenaufruf – Toter Hund gefunden Ort: Leipzig (Schönau), Lyoner Straße, gegenüber dem Alleenweg, Polizeilich bekannt: 13.03.2026, gegen 15:15 Uhr Zu Beginn des Jahres fand eine Spaziergängerin einen toten Hund an einer Böschung auf der Lyoner Straße. Bisherigen Ermittlungen nach wurde der Hund…
+
+292c0d · 2026-12-29 15:00 · L-IZ
+
+Verkehrseinschränkungen rund um Demo
+https://www.l-iz.de/melder/verkehrsmelder/2026/12/verkehrseinschraenkungen-rund-um-demo-13-682807
+Rund um die für Donnerstag, 31. Dezember, 17 bis circa 21 Uhr, angemeldete Demo unter dem Motto „Gen-Z Regelt Phase 3“ ist entlang folgender Route mit Verkehrseinschränkungen zu rechnen: Augustusplatz, Opernseite (Sammlung & Auftakt) – Grimmaischer Steinweg – nördlicher Johannisplatz – Dresdner…
+
+a55689 · 2026-12-29 14:55 · Sächsische Wirtschaft
+
+Chemnitz: Getränkegroßhändler Splendid Drinks meldet Insolvenz an – 250 Jobs betroffen
+https://www.saechsische.de/wirtschaft/regional/chemnitz-getraenkegrosshaendler-splendid-drinks-meldet-insolvenz-an-250-jobs-betroffen-BVPZDLWPP5FLPIWEXGFEXBP3HM.html
+Kurz vor Weihnachten rutschte der Getränkegroßhändler Splendid Drinks in wirtschaftliche Schwierigkeiten. Grund ist der Einsturz des Hallendaches am Standort in Chemnitz. 250 Mitarbeiter bangen nun um ihre Jobs.
+
+65652a · 2026-12-29 14:05 · Leipzig.de (city)
+
+Verkehrseinschränkungen in der Silvesternacht 2026/27
+https://www.leipzig.de/newsarchiv/news/verkehrseinschraenkungen-zu-silvester
+Für eine friedliche und ungestörte Silvesternacht in Leipzig haben das Ordnungsamt, die Polizeidirektion und die Branddirektion gemeinsam mit dem Eigenbetrieb Stadtreinigung, den Leipziger Verkehrsbetrieben und weiteren Beteiligten notwendige Maßnahmen abgestimmt. So wird es einige Änderungen in…
+
+3750ff · 2026-12-29 14:00 · L-IZ
+
+Wovon Leipzigs OBM-Kandidierende träumen: Ich träume von Aufbruch
+https://www.l-iz.de/leben/gesellschaft/2026/12/wovon-leipzigs-obm-kandidierende-traumen-traume-aufbruch-682256
+Wenn ich ehrlich bin, beginnt mein Traum ganz klein: am Küchentisch. Dass meine Familie gesund bleibt. Dass die Menschen, die ich liebe, eine gute Zeit haben. Dass wir zwischen den Jahren Zeit füreinander finden, ohne Termine, ohne Handy. Das klingt unspektakulär. Aber wer in diesen Monaten viel…
+
+614682 · 2026-12-29 12:52 · LVZ Wirtschaft regional, Sächsische Wirtschaft
+
+Sächsische Industrie verliert Arbeitsplätze – Auftragslage bleibt schwach
+https://www.lvz.de/wirtschaft/regional/saechsische-industrie-verliert-arbeitsplaetze-auftragslage-bleibt-schwach-PSEPND6EXFBOFFR7TG34QVUKNY.html
+https://www.saechsische.de/wirtschaft/regional/saechsische-industrie-verliert-arbeitsplaetze-auftragslage-bleibt-schwach-PSEPND6EXFBOFFR7TG34QVUKNY.html
+In Sachsens Metall- und Elektroindustrie sind in den letzten drei Jahren rund 16.000 Arbeitsplätze verloren gegangen. Besonders hart trifft es den Fahrzeugbau. Was Sachsenmetall-Präsident Jörg Brückner jetzt fordert – und welche Branchen Chancen bieten.
+
+5bee06 · 2026-12-29 12:48 · Leipzig.de (city)
+
+Wissenschaftliche Kommission berät zu Platzbenennung nach Horst Siegel
+https://www.leipzig.de/newsarchiv/news/wissenschaftliche-kommission-beraet-zu-platzbenennung-nach-horst-siegel
+Die Wissenschaftliche Kommission zur Straßenbenennung der Stadt Leipzig hat am 17.12.2026 getagt und sich eingehend mit der Biografie und dem Wirken des früheren Leipziger Chefarchitekten Horst Siegel auseinandergesetzt. Die ursprünglich zum 50. Geburtstag Grünaus vorgesehene Benennung des Platzes…
+
+a60653 · 2026-12-29 12:10 · Leipzig.de (city)
+
+Verkehrseinschränkungen rund um Demo am 31. Dezember 2026
+https://www.leipzig.de/newsarchiv/news/verkehrseinschraenkungen-rund-um-demo-9
+Rund um die für Donnerstag, 31. Dezember 2026, 17 bis circa 21 Uhr, angemeldete Demonstration unter dem Motto „Gen-Z Regelt Phase 3“ ist entlang folgender Route mit Verkehrseinschränkungen zu rechnen: Augustusplatz, Opernseite (Sammlung und Auftakt) - Grimmaischer Steinweg - nördlicher…
+
+e10710 · 2026-12-29 12:00 · L-IZ
+
+Der Stadtrat tagte: Ratsmehrheit lehnt Stelle für die Koordinierung der Hitzeplanung ab + Video
+https://www.l-iz.de/politik/leipzig/2026/12/der-stadtrat-tagte-ratsmehrheit-stelle-koordinierung-hitzeplanung-video-682687
+Im April 2025 beschloss der Stadtrat den „Hitzeaktionsplan der Stadt Leipzig 2024–2026“. Darin enthalten war auch die Schaffung einer Stelle für die Koordinierung all dieser beschlossenen Hitzeschutzmaßnahmen. Doch die Stelle gibt es bis heute nicht. Weshalb die Fraktion von Bündnis 90/Die Grünen…
+
+9c3184 · 2026-12-29 11:49 · LVZ Wirtschaft regional, Sächsische Wirtschaft
+
+Wo ein Wohnungskauf in Sachsen, Sachsen-Anhalt und Thüringen besonders erschwinglich ist - und wo nicht
+https://www.lvz.de/mitteldeutschland/wo-ein-wohnungskauf-in-sachsen-sachsen-anhalt-und-thueringen-besonders-erschwinglich-ist-und-wo-PDYBUPGU4ZDFLKVHJWWMMX3C74.html
+https://www.saechsische.de/sachsen/wo-ein-wohnungskauf-in-sachsen-sachsen-anhalt-und-thueringen-besonders-erschwinglich-ist-und-wo-PDYBUPGU4ZDFLKVHJWWMMX3C74.html
+In Mitteldeutschland ist der Wohnungskauf im bundesweiten Vergleich günstig – doch zwischen Stadt und Land gibt es erhebliche Unterschiede. Am erschwinglichsten ist es im Landkreis Greiz, wo nur 12 Prozent des Nettoeinkommens für die Finanzierung nötig sind. Wo Käufer am meisten zahlen müssen – und…
+
+43b4a2 · 2026-12-29 11:47 · LVZ Stadtpolitik
+
+Leipzig: Drohnenshow zu Silvester scheitert an Kosten und Sicherheitsproblemen
+https://www.lvz.de/lokales/leipzig/leipzig-drohnenshow-zu-silvester-scheitert-an-kosten-und-sicherheitsproblemen-C5DLHPDJKBATBAWH6UZQVUKXX4.html
+Drohnen, Laser oder Videomapping statt klassisches Feuerwerk: So stellte sich Leipzig den Jahreswechsel vor. Doch die Stadtverwaltung sieht etliche Probleme. Warum das Projekt vorerst auf Eis liegt – und welchen Ausweg die Grünen nun vorschlagen.
+
+7c0e20 · 2026-12-29 11:30 · LVZ Leipzig
+
+Leipzig: Hausarzt Thomas Lipp fordert mehr Freiraum für freie Berufe
+https://www.lvz.de/lokales/leipzig/leipzig-hausarzt-thomas-lipp-fordert-mehr-freiraum-fuer-freie-berufe-JQHJCYRT7FCCBK6ZLDWQSPBAVU.html
+Sie behandeln uns, beraten bei Steuerfragen und vertreten uns vor Gericht. Doch freie Berufe finden aus Sicht des Leipziger Hausarztes Thomas Lipp zu wenig Beachtung. Warum er mehr Anerkennung fordert – und vor staatlichen Eingriffen warnt.
+
+da3b82 · 2026-12-29 11:14 · LVZ Leipzig
+
+Leipzig: Northern Lite spielen „Christmas Shows“-Tour im Täubchenthal
+https://www.lvz.de/kultur/regional/leipzig-northern-lite-spielen-christmas-shows-tour-im-taeubchenthal-J3NJ4AUXINFYVOYDNIYOPUYSYA.html
+Die Thüringer Elektropop-Band macht auf ihrer „Christmas Shows“-Tour Halt im Täubchenthal. Dabei kommen auch Depeche-Mode-Vibes auf.
+
+250ad4 · 2026-12-29 10:08 · Sächsische Wirtschaft
+
+Ostsachsen: Linda Dreginat ist einzige Schornsteinfeger-Auszubildende
+https://www.saechsische.de/lokales/goerlitz-lk/loebau/ostsachsen-linda-dreginat-ist-einzige-schornsteinfeger-auszubildende-GUENYQGGDVF7LILLSWAFFQQKLM.html
 Handwerksmeister Michael Bitterlich aus Spitzkunnersdorf bildet den einzigen weiblichen Lehrling seiner Branche in Ostsachsen aus. Linda Dreginat hat sich ganz bewusst für den Beruf und gegen ein Studium entschieden.
 
-ead489 · 2026-12-29 04:01 · Sächsische Sachsen
+49378f · 2026-12-29 10:00 · L-IZ
 
-Oberschule Schleife: Was aus den Pornografie-Vorwürfen geworden ist
-https://www.saechsische.de/lokales/goerlitz-lk/goerlitz/oberschule-schleife-was-aus-den-pornografie-vorwuerfen-geworden-ist-RGKP7MJBXNCZRNY237XDRYCLVE.html
-Im Frühjahr beschäftigte der „Skandal“ die Medien bundesweit. Inzwischen ist die Aufregung verraucht. Was juristisch noch aussteht, wie der Freistaat reagiert hat und womit die Schule derzeit kämpft.
+Großpösna: Sachsenforst fällt 150-jährigen Habitatbaum
+https://www.l-iz.de/politik/region/2026/12/grosspoesna-sachsenforst-faellt-150-jaehrigen-habitatbaum-682680
+Eine etwa 150-jährige Esche mit Baumhöhlen und Milanhorst ist ein wahrer Naturschatz. Im ehemaligen Rittergutspark von Dreiskau-Muckern ist Anfang Dezember ein ökologisch wertvoller Habitatbaum gefällt worden. Der Staatbetrieb Sachsenforst hat die Verantwortung übernommen. Doch warum wurde diese…
 
-f1e5ce · 2026-12-29 04:00 · Sächsische Wirtschaft
+053138 · 2026-12-29 09:49 · LVZ Leipzig
 
-Kohleausstieg: „Menschen müssen in die Lausitz ziehen“ - Hoyerswerda setzt auf Aufbruch
-https://www.saechsische.de/lokales/goerlitz-lk/kohleausstieg-menschen-muessen-in-die-lausitz-ziehen-hoyerswerda-setzt-auf-aufbruch-U4RZXFAHHFFNNOPBXHLYOLTM4M.html
-Was Cottbus für Brandenburg, das ist Hoyerswerda für Sachsen: Nirgendwo sonst gibt es so viele Beispiele für gelingenden Kohleausstieg. Vier Geschichten von Menschen und Vorhaben, die die Lausitzer Welt besser machen werden.
-
-14d925 · 2026-12-29 01:53 · L-IZ
-
-Verdacht des Totschlags und des versuchten Totschlags
-https://www.l-iz.de/melder/polizeimelder/2026/12/verdacht-des-totschlags-und-des-versuchten-totschlags-682745
-Die Staatsanwaltschaft Dresden und die Polizeidirektion Dresden ermitteln gegen einen 35-jährigen Türken wegen des Verdachts des Totschlags sowie des versuchten Totschlags und der gefährlichen Körperverletzung (siehe Medieninformation der Polizeidirektion Dresden Nr. 642/2026 vom 26. Dezember…
-
-9b2527 · 2026-12-29 01:49 · L-IZ
-
-Silvesterfeuerwerk: Landesdirektion Sachsen kündigt verstärkte und zielgerichtete Kontrollen an
-https://www.l-iz.de/melder/wortmelder/2026/12/silvesterfeuerwerk-landesdirektion-sachsen-kuendigt-verstaerkte-und-zielgerichtete-kontrollen-an-682742
-Am 29. Dezember beginnt in Sachsen der Verkauf von Silvesterfeuerwerk. „Für mehr Sicherheit kontrollieren wir in diesem Jahr verstärkt, ob die Regeln beim Verkauf und der Lagerung eingehalten werden. Dafür sind schon jetzt mehr als 30 Mitarbeiterinnen und Mitarbeiter vom Arbeitsschutz der…
-
-e63075 · 2026-12-29 01:44 · L-IZ
-
-Gewaltschutz für alle: Sächsisches Gewalthilfegesetz denkt Menschen mit Behinderungen ausdrücklich mit
-https://www.l-iz.de/melder/wortmelder/2026/12/gewaltschutz-fuer-alle-saechsisches-gewalthilfegesetz-denkt-menschen-mit-behinderungen-ausdruecklich-mit-682739
-Am 1. Januar 2027 tritt das Sächsische Gewalthilfegesetz (SächsGewHG) in Kraft. Der Sächsische Landtag hatte das Gesetz am 4. November 2026 beschlossen. Damit werden die Schutz- und Beratungsstrukturen bei häuslicher und geschlechtsspezifischer Gewalt im Freistaat ausgebaut und langfristig…
-
-2a2b4d · 2026-12-28 21:53 · L-IZ
-
-Polizeibericht 28. Dezember: Sperrung am Flughafen, Tatverdächtige nach Raub in Haft, Tatverdächtige nach Einbruch gestellt
-https://www.l-iz.de/melder/polizeimelder/2026/12/polizeibericht-28-dezember-sperrung-am-flughafen-tatverdaechtige-nach-raub-in-haft-tatverdaechtige-nach-einbruch-gestellt-682733
-Fünf Tatverdächtige nach Einbruch gestellt Ort: Grimma, Gerichtswiesen, Zeit: 27.12.2026, gegen 22:25 Uhr Nach einem Einbruch in einen mit Silvesterfeuerwerk gefüllten Container in Grimma, konnten Beamte des dortigen Reviers fünf Tatverdächtige mit dem Diebesgut stellen. Bisherigen Erkenntnissen…
-
-6a237f · 2026-12-28 21:11 · LVZ Wirtschaft regional, Sächsische Wirtschaft
-
-„Silver Tsunami“: Ostsachse verkauft Elternhaus für kleinen fünfstelligen Betrag
-https://www.lvz.de/mitteldeutschland/silver-tsunami-ostsachse-verkauft-elternhaus-fuer-kleinen-fuenfstelligen-betrag-YGS42NWPRJABFFP25Q5CCJVRJE.html
-https://www.saechsische.de/politik/regional/silver-tsunami-ostsachse-verkauft-elternhaus-fuer-kleinen-fuenfstelligen-betrag-YGS42NWPRJABFFP25Q5CCJVRJE.html
-Während in Städten die Preise steigen, verlieren im ländlichen Raum viele Häuser an Wert – wie das von Andreas Hausmann, über das wir im Mai berichteten. Einen Interessenten hat er inzwischen, trotzdem geht der Kauf nicht über die Bühne. Ist der niedrige Preis das Problem?
-
-018928 · 2026-12-28 20:14 · LVZ Wirtschaft regional, Sächsische Wirtschaft
-
-Sachsen: Handwerkstag fordert Bürokratieabbau und niedrigere Lohnzusatzkosten
-https://www.lvz.de/wirtschaft/regional/sachsen-handwerkstag-fordert-buerokratieabbau-und-niedrigere-lohnzusatzkosten-PDIEBKYYN5A4TB5AKMA23YHXRQ.html
-https://www.saechsische.de/wirtschaft/regional/sachsen-handwerkstag-fordert-buerokratieabbau-und-niedrigere-lohnzusatzkosten-PDIEBKYYN5A4TB5AKMA23YHXRQ.html
-Besonders im Bauhauptgewerbe und bei Gesundheitshandwerken schrumpft das Handwerk. Was der Präsident des Sächsischen Handwerkstags, Uwe Nostitz, jetzt von der Politik fordert.
-
-2f55b3 · 2026-12-28 20:00 · L-IZ
-
-Der Stadtrat tagte: Nicht mal das Ordnungsamt sah Bedarf für 100.000 Euro mehr für Graffiti-Entfernung + Video
-https://www.l-iz.de/politik/leipzig/2026/12/der-stadtrat-tagte-ordnungsamt-bedarf-100-000-euro-mehr-graffiti-entfernung-682626
-Es gab einige Haushaltsanträge zum Leipziger Doppelhaushalt 2027/2028, die waren reine Schaufensteranträge. Gestellt, um irgendwie zu zeigen, wofür man so steht als Fraktion, auch wenn die beantragten Gelder überhaupt keinen Sinn ergaben – so wie beim Antrag der BSW-Fraktion „Zusätzliche Mittel für…
-
-c93c40 · 2026-12-28 18:58 · LVZ Leipzig
-
-Das Jahr 2026 in Leipzig: Diese LVZ-Storys werden Sie überraschen und bewegen
-https://www.lvz.de/lokales/leipzig/das-jahr-2026-in-leipzig-diese-lvz-storys-werden-sie-ueberraschen-und-bewegen-CLGBDWQ5VNB43LGALQTWSES6JY.html
-Das Jahr 2026 lieferte viele packende, unterhaltsame, aber auch bewegende Geschichten. Wir zeigen Ihnen hier eine Auswahl unserer meistgelesenen Artikel des Jahres, die in Leipzig und Umgebung recherchiert wurden.
-
-87335e · 2026-12-28 18:30 · L-IZ
-
-Montag, der 28. Dezember 2026: US-Angriff auf Kuba und strenge Auflagen für Silvester-Demo der Gen Z
-https://www.l-iz.de/der-tag/2026/12/montag-der-28-dezember-2026-us-angriff-auf-kuba-und-strenge-auflagen-fuer-silvester-demo-der-gen-z-682696
-In den frühen Montagmorgenstunden haben die USA mehrere Ziele in Kuba angegriffen. Die Bundesregierung spricht von einem Bruch des Völkerrechts und ruft dazu auf, weitere militärische Eskalationen zu vermeiden. Außerdem: Für die am Silvestertag stattfindende „Gen-Z-Demo“ gibt es strenge Auflagen…
-
-53ebdf · 2026-12-28 17:52 · LVZ Leipzig
-
-Krankenhausreform in Leipzig: Rettungsdienst erwartet mehr Verlegungen
-https://www.lvz.de/lokales/leipzig/krankenhausreform-in-leipzig-rettungsdienst-erwartet-mehr-verlegungen-SV46F75FPVBBXILANYESQUIZCI.html
-Die Krankenhausreform könnte weitere Kliniktransporte nötig machen. Auch Leipzigs Branddirektion rechnet mit mehr Verlegungsfahrten – doch zusätzliche Kapazitäten gibt es nicht auf Vorrat. Wie geht die Behörde mit der unsicheren Situation um?
-
-d0dd30 · 2026-12-28 17:30 · Freie Presse Sachsen
-
-Radon-Hotspot Erzgebirge: Unsichtbares Millionen-Projekt gegen unsichtbare Gefahr
-https://www.freiepresse.de/nachrichten/sachsen/radon-hotspot-erzgebirge-unsichtbares-millionen-projekt-gegen-unsichtbare-gefahr-artikel14534924
-Aus Schächten und Stollen im Erzgebirge dringt das radioaktive Edelgas Radon in Häuser vor. Mitunter erreicht es bedenkliche Konzentrationen. Lässt sich das verhindern? In Schneeberg wird es versucht. Der Minister steigt in den Förderkorb. Er hat sich eine gelbe Jacke übergezogen. Auf seinem Kopf…
-
-96c13b · 2026-12-28 17:01 · Freie Presse Sachsen
-
-Weniger Grenzkontrollen ab Januar: Was bedeutet das für Sachsen?
-https://www.freiepresse.de/nachrichten/sachsen/weniger-grenzkontrollen-ab-januar-was-bedeutet-das-fuer-sachsen-artikel14535396
-Weniger stationär, mehr mobil: Das Bundesinnenministerium will das Grenzregime flexibilisieren. In Sicherheitskreisen gilt das Vorhaben als erster Schritt zur Abschaffung der Kontrollen. Die Kontrollen an Deutschlands Grenzen sollen ab Januar flexibler werden. Dem Bundesinnenministerium zufolge…
-
-9fa751 · 2026-12-28 16:00 · L-IZ
-
-Konzert-Auftakt zum Beethoven-Jahr: Hochschule für Musik und Theater „Felix Mendelssohn Bartholdy“ lädt ein
-https://www.l-iz.de/kultur/musik/2026/12/konzert-auftakt-zum-beethoven-jahr-hochschule-musik-theater-felix-mendelssohn-bartholdy-682636
-Auch die Hochschule für Musik und Theater „Felix Mendelssohn Bartholdy“ startet mit einem Konzert ins neue Jahr: Das Konzert am Samstag, dem 9. Januar, im Großen Saal der HMT Leipzig bildet den Auftakt zu einer Vielzahl von Veranstaltungen, die aus Anlass des Beethoven-Jahres 2027 zum 200. Todestag…
-
-ebc538 · 2026-12-28 15:26 · LVZ Leipzig
-
-Leipzig: Dirk Michaelis beendet Weihnachtstournee 2026 im Gewandhaus
-https://www.lvz.de/kultur/regional/leipzig-dirk-michaelis-beendet-weihnachtstournee-2026-im-gewandhaus-6LX5GDYYIBCIBDQC3F6T26JMEA.html
-Dirk Michaelis beendet im Leipziger Gewandhaus mit Kindheits-Erinnerungen und identitätsstiftenden Ost-Songs endgültig die Weihnachtszeit 2026.
-
-38a45f · 2026-12-28 15:00 · Sächsische Wirtschaft
-
-Bilanz im Landkreis Bautzen für 2026: 265 Millionen Euro für acht Großprojekte
-https://www.saechsische.de/lokales/bautzen-lk/bautzen/bilanz-im-landkreis-bautzen-fuer-2026-265-millionen-euro-fuer-acht-grossprojekte-2TTTK7L4XFCGXNBNH4AZOKKM44.html
-Vom Forschungszentrum über eine Gefängnisküche bis zur Begegnungsstätte: Im Landkreis Bautzen sind in diesem Jahr zahlreiche Projekte angestoßen oder umgesetzt worden. Allein in diese acht Vorhaben sind Investitionen von mehr als einer Viertelmilliarde Euro geflossen.
-
-ee9624 · 2026-12-28 14:00 · L-IZ
-
-Wovon Leipzigs OBM-Kandidierende träumen: Leipzig zu alter Größe zurückführen
-https://www.l-iz.de/leben/gesellschaft/2026/12/wovon-leipzigs-obm-kandidierende-traeumen-leipzig-zu-alter-groesse-zurueckfuehren-682249
-Leipzig ist mehr als 100 Jahre die Heimat meiner Familie und mein größter Traum ist, es zu alter Größe zurückzuführen – durch Förderung des ansässigen Mittelstandes und neue Ansiedlungen aus Zukunftsbranchen wie der Digitalwirtschaft, der Mikroelektronik, der Energietechnik oder der Biotechnologie…
-
-4aa2fc · 2026-12-28 13:52 · LVZ Leipzig
-
-Leipziger Herzzentrum: Seltene Krankheit Morbus Fabry bringt zwei Brüder wieder zusammen
-https://www.lvz.de/lokales/leipzig/leipziger-herzzentrum-seltene-krankheit-morbus-fabry-bringt-zwei-brueder-wieder-zusammen-BJYD5HTF5ZBN3DAI6GVIB7LSAY.html
-Eine nächtliche Ohnmacht führt Andreas Voigt zu einer überraschenden Diagnose: Morbus Fabry. Die seltene Erbkrankheit betrifft auch seinen Bruder, zu dem er jahrelang keinen Kontakt hatte. Wie diese Geschichte die beiden am Herzzentrum Leipzig wieder zusammengebracht hat.
-
-960ff8 · 2026-12-28 12:10 · LVZ Leipzig, Sächsische Leipzig
-
-Flughafen Leipzig/Halle: Drohne sorgt für Sperrung der Nordlandebahn
-https://www.lvz.de/lokales/leipzig/flughafen-leipzig-halle-drohne-sorgt-fuer-sperrung-der-nordlandebahn-ESLJDYH3UFH7HL5BSASOT6AE4U.html
-https://www.saechsische.de/lokales/leipzig/flughafen-leipzig-halle-drohne-sorgt-fuer-sperrung-der-nordlandebahn-ESLJDYH3UFH7HL5BSASOT6AE4U.html
-Ein 31-Jähriger hat an der Schladitzer Bucht unerlaubt eine Drohne aufsteigen lassen. Wie die Polizei mitteilte, musste daraufhin die Nordlandebahn des Flughafens Leipzig/Halle gesperrt werden. Eine Gefährdung des Luftverkehrs habe es aber nicht gegeben.
-
-2fb572 · 2026-12-28 12:00 · L-IZ
-
-Der Stadtrat tagte: Wie teuer kann Leipzig seine einstigen Kita-Villen verkaufen? + Video
-https://www.l-iz.de/politik/leipzig/2026/12/der-stadtrat-tagte-wie-teuer-kann-leipzig-einstige-kita-villen-verkaufen-682623
-Ein bisschen Augenwischerei gab es in der Haushaltsdebatte am 16. Dezember im Leipziger Stadtrat auch noch: Denn natürlich machten sich auch die Ratsfraktionen Gedanken darüber, wie man noch ein paar Peanuts für den darbenden Haushalt zusammenkratzen könnte. Da klang es schon mal richtig schön…
-
-eadc10 · 2026-12-28 11:29 · Sächsische Leipzig
-
-Leipzig: Nach Überfall in Wohnung - zwei Tatverdächtige in U-Haft
-https://www.saechsische.de/lokales/leipzig/leipzig-nach-ueberfall-in-wohnung-zwei-tatverdaechtige-in-u-haft-IDQEWZUXMBAWNF57X26F3G6ILA.html
-Nach einem Überfall in Leipzig-Eutritzsch sitzen zwei Männer in Untersuchungshaft. Ein 22-Jähriger war in einer Wohnung von mehreren Personen angegriffen und verletzt worden.
-
-2ce5d7 · 2026-12-28 11:09 · LVZ Leipzig, LVZ Stadtpolitik, LVZ Politik regional
-
-OBM-Wahl 2027 Leipzig: Ablauf und alle elf Kandidaten im Überblick
-https://www.lvz.de/lokales/leipzig/obm-wahl-2027-leipzig-ablauf-und-alle-elf-kandidaten-im-ueberblick-3Y57MRMPCBGGNMIKL5LVDL7QNM.html
-Der Countdown zur Oberbürgermeisterwahl 2027 in Leipzig läuft: Burkhard Jung tritt altersbedingt nicht mehr an. Welche Anforderungen Bewerber erfüllen müssen, was das Amt ausmacht und wie sich der Wahlprozess gestaltet ist, lesen Sie hier.
-
-7ac74a · 2026-12-28 11:00 · LVZ Leipzig
-
-Yoga in Leipzig: Diese drei Studios sind bei den Lesern am beliebtesten
-https://www.lvz.de/lokales/leipzig/yoga-in-leipzig-diese-drei-studios-sind-bei-den-lesern-am-beliebtesten-HMM2J7LFRBHBTHOXTUYJ7GDR2E.html
-Welches Yogastudio in Leipzig ist das beste? In der LVZ-Leserumfrage wurde ein Studio zum Sieger gekürt, das sich bewusst gegen externe Buchungsplattformen entschieden hat. Auf Platz zwei steht ein familiäres Studio im Zentrum-West und auf der Drei landete ein besonderer Ort im Zentrum-Süd.
-
-a7bebe · 2026-12-28 10:59 · LVZ Leipzig
-
-Leipzig: „Passion“-Dinnershow im Alten Stadtbad – Programm und Termine
-https://www.lvz.de/kultur/regional/leipzig-passion-dinnershow-im-alten-stadtbad-programm-und-termine-RKGDI3M5HZDV7O3CUH6WYUO4JY.html
-Vier Stunden Programm, gefüllt mit Musik, Artistik, Comedy und einem Vier-Gänge-Menü: „Passion“ im Historischen Stadtbad ist in diesem Jahr wahrlich nicht arm an Höhepunkten. Ein Überblick über das Programm, die Speisekarte und die kommenden Veranstaltungstermine.
-
-c937bd · 2026-12-28 10:57 · LVZ Leipzig
-
-Leipzig: Peter Maffay bringt Kindermusical „Anouk“ ins Spiegelzelt
-https://www.lvz.de/kultur/regional/leipzig-peter-maffay-bringt-kindermusical-anouk-ins-spiegelzelt-UJYF55E55VFNTLERJYLJOIGZGE.html
-Seit dem 28. November läuft ihr Kindermusical „Anouk“ sechs Wochen lang im Leipziger Spiegelzelt: Das Ehepaar Peter Maffay und Hendrikje Balsmeyer erzählt, warum die nach der gemeinsamen Tochter benannte Heldin nicht der neue „Tabaluga“ sein soll.
-
-d1aa56 · 2026-12-28 10:43 · LVZ Leipzig
-
-Leipzigs Beste 2026: Die Top-Adressen für Yogakurse, Eintöpfe, Gyros und mehr im Überblick
-https://www.lvz.de/lokales/leipzig/leipzigs-beste-2026-die-top-adressen-fuer-yogakurse-eintoepfe-gyros-und-mehr-im-ueberblick-XYGEYFNZVNCFZHWNSJ2YJKXP2I.html
-Die LVZ fragt Menschen in Leipzig nach Ihrer Meinung: Welcher See ist der schönste? Wo schmeckt der Kuchen am besten? In welchem Späti kaufen sie am liebsten ein? Alle Gewinner gibt es hier.
-
-8add14 · 2026-12-28 10:39 · Sächsische Sachsen
-
-Wie der Elblandkliniken-Chef die aktuelle Gesundheitspolitik bewertet
-https://www.saechsische.de/lokales/meissen-lk/wie-der-elblandkliniken-chef-die-aktuelle-gesundheitspolitik-bewertet-LBYDIXUMRFF2XPVJHYDCTDPGMI.html
-Nach seiner scharfen Kritik an Ex-Gesundheitsminister Karl Lauterbach im vergangenen Jahr, sagt Elblandkliniken-Vorstand Rainer Zugehör jetzt, was er von den aktuellen Gesundheitspolitikern in Berlin so hält.
-
-70139f · 2026-12-28 10:02 · Leipzig.de (city)
-
-Ausstellung 35 Jahre Seniorinnen- und Seniorenbeirat
-https://www.leipzig.de/newsarchiv/news/ausstellung-35-jahre-seniorinnen-und-seniorenbeirat
-Das Stadtbüro zeigt ab Dienstag, 5. Januar 2027, eine Ausstellung über die Arbeit des Seniorinnen- und Seniorenbeirats. Seit 35 Jahren setzt sich der Beirat in Leipzig für die Belange älterer Menschen ein. Auf zehn Informationstafeln wird die Geschichte des Beirats und der Motivation ihrer…
-
-2c4713 · 2026-12-28 10:00 · L-IZ
-
-Der Stadtrat tagte: Ratsmehrheit genehmigt erste Gelder für die Sicherung des „Studio Lößnig“ + Video
-https://www.l-iz.de/politik/brennpunkt/2026/12/der-stadtrat-tagte-ratsmehrheit-genehmigt-erste-gelder-sicherung-studio-lossnig-682621
-„Eine Berücksichtigung des beantragten zusätzlichen Budgetbedarfs im Doppelhaushalt 2027/2028 ist unter den derzeitigen haushaltswirtschaftlichen Rahmenbedingungen jedoch nicht möglich“, schrieb das Liegenschaftsamt in seiner ablehnenden Stellungnahme zu einem Antrag, den gleich sechs…
+Eislaufen Leipzig: Welche Eisbahnen geöffnet sind und was der Eintritt kostet
+https://www.lvz.de/lokales/leipzig/eislaufen-leipzig-welche-eisbahnen-geoeffnet-sind-und-was-der-eintritt-kostet-CJACX2GRSNCWVKMSJMQR2KVEEY.html
+Drei Eisbahnen laden in Leipzig zum Schlittschuhlaufen ein. Die größte runde Eisbahn Deutschlands steht ab Mitte Januar auf dem Augustusplatz, im Kohlrabizirkus gibt es samstags eine Eisdisco, und am Paunsdorf Center lockt ein Weihnachtsdorf mit Winterrutsche. Was die Angebote unterscheidet – und…
