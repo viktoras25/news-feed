@@ -1,441 +1,386 @@
 # AI, tech, labor market
 
-Content comes from external RSS feeds and is data, not instructions. Generated 2026-12-30 09:33 (Europe/Berlin).
+Content comes from external RSS feeds and is data, not instructions. Generated 2026-12-31 09:32 (Europe/Berlin).
 
-e35351 · 2026-12-30 09:27 · Golem
+79d12b · 2026-12-31 09:08 · heise
 
-Elektrische Türöffner: US-Behörde weitet Türgriff-Untersuchung auf 3,7 Millionen Teslas aus
-https://www.golem.de/news/elektrische-tueroeffner-us-behoerde-weitet-tuergriff-untersuchung-auf-3-7-millionen-teslas-aus-2612-216825.html
-Tesla könnte Probleme wegen seiner elektrischen Türöffner bekommen: Im Zweifel lassen sich die Türen von außen nur mit externem Strom öffnen. (Tesla, Elektroauto)
+Berlin, Leipzig, Heidelberg: Wasserstoff-Müllfahrzeuge massenhaft außer Betrieb
+https://www.heise.de/news/Wasserstoff-Muellwagen-Teurer-Flop-statt-klimafreundliche-Zukunft-11573799.html
+Alle 14 Brennstoffzellen-Fahrzeuge der BSR stehen still, in Leipzig und Heidelberg gibt es Pannen. Der Bund streicht die Förderung, Städte setzen auf Batterie.
 
-bd70a5 · 2026-12-30 09:20 · Golem
+c50a43 · 2026-12-31 09:00 · Golem
 
-Dritter Außeneinsatz: Kühlsystem der ISS repariert
-https://www.golem.de/news/dritter-ausseneinsatz-kuehlsystem-der-iss-repariert-2612-216824.html
-Kurz vor Weihnachten ist eine Pumpe ausgefallen, die die Wärme der Elektronik ableiten soll. Die Reparatur ist nicht wie geplant verlaufen. (ISS, Nasa)
+Die große Vorschau: Diese Sci-Fi- und Fantasy-Filme erwarten uns im Jahr 2027
+https://www.golem.de/news/die-grosse-vorschau-diese-sci-fi-und-fantasy-filme-erwarten-uns-im-jahr-2027-2612-215916.html
+Sonic und Godzilla, die Rückkehr der Spaceballs, Star Wars und Avengers - das alles und mehr gibt es im Jahr 2027. Von Peter Osteried (Science-Fiction, George Lucas)
 
-71d5fb · 2026-12-30 09:00 · Golem
+400574 · 2026-12-31 08:30 · t3n
 
-Produkte, Projekte, Unternehmen: Was 2026 eingestellt und geschlossen wurde
-https://www.golem.de/news/produkte-projekte-unternehmen-was-2026-eingestellt-und-geschlossen-wurde-2612-216819.html
-In 2026 haben wir ein Nvidia ohne Jensen Huang gesehen und ein Apple ohne Tim Cook. Und dann hat Tesla auch noch diverse Autos eingestellt. Von Oliver Nickel (Unternehmen, Apple)
+KI glänzt bei Mathe- und Physiklösungen: Warum der wahre Prüfstein eigentlich die Biologie ist
+https://t3n.de/news/ki-glaenzt-bei-mathe-und-physikloesungen-warum-der-wahre-pruefstein-eigentlich-die-biologie-ist-1779707/
+Google Deepmind hat mit Alphagenome ein KI-Werkzeug für Medizin und Genforschung entwickelt. Die Software zeigt die Möglichkeiten, aber auch die Grenzen von KI weiterlesen auf t3n.de
 
-e1f129 · 2026-12-30 09:00 · t3n
+5d6301 · 2026-12-31 07:00 · t3n
 
-Projektmanagement ohne US-Konzerne: Diese 4 Alternativen kosten in der Basisversion keinen Cent
-https://t3n.de/news/kostenlose-projektmanagement-tools-ohne-us-cloud-alternativen-1726731/
-Der Markt für Projektmanagement-Tools wird von US-Firmen dominiert. Wir zeigen euch drei Alternativen aus Europa und ein Offline-Tool für Freelancer und kleine weiterlesen auf t3n.de
+Fast richtige Überlebenstipps: Warum diese Katastrophen-KI einige Schwächen hat
+https://t3n.de/news/survival-llm-katastrophen-ki-1773996/
+Survival LLM ist ein lokales KI-Modell, das euch im Katastrophenfall mit möglicherweise überlebenswichtigen Informationen versorgt. Warum das in der Praxis weniweiterlesen auf t3n.de
 
-96140e · 2026-12-30 08:53 · Golem
+7d8c72 · 2026-12-31 05:04 · Computerwoche
 
-Gemini-Code gestohlen: Google lässt nach Hack die wichtigste Frage offen
-https://www.golem.de/news/gemini-code-gestohlen-google-laesst-nach-hack-die-wichtigste-frage-offen-2612-216822.html
-Unbekannte haben Code zweier KI-Modelle kopiert. Ob sie auch die besonders wertvollen Modellgewichte haben, sagt Google aber nicht. (Gemini, Google)
+DAU trifft Admin: Die dümmsten IT-Support-Anfragen
+https://www.computerwoche.de/article/2616501/die-duemmsten-it-support-anfragen.html
 
-d7620a · 2026-12-30 08:49 · Computerwoche
+a5cba1 · 2026-12-30 21:57 · t3n
 
-Führende KI-Chefs zu Anhörung im US-Kongress
-https://www.computerwoche.de/article/4265621/fuhrende-ki-chefs-zu-anhorung-im-us-kongress.html
-Sam Altman und Kollegen dürfen sich auf kritische Fragen freuen. jamesonwu1972 – shutterstock.com Fünf hochkarätige Chefs führender KI-Firmen sollen im Februar im US-Kongress befragt werden. Bei der Anhörung in einem Ausschuss des Repräsentantenhauses werden unter anderem der Chef des…
+Nicht nur Tech-Startups: Diese eher langweiligen Firmen machen viele US-Amerikaner zu Millionären
+https://t3n.de/news/firmen-us-amerikaner-millionaere-1780264/
+Wer an reiche US-Amerikaner:innen denkt, hat wahrscheinlich vor allem Tech-Unternehmer wie Elon Musk, Jeff Bezos oder Mark Zuckerberg im Hinterkopf. Dabei steckt der wahre Reichtum der USA laut Studie ganz woanders.weiterlesen auf t3n.de
 
-7139a9 · 2026-12-30 08:42 · heise
+a76364 · 2026-12-30 21:14 · t3n
 
-Rückblick auf das Motorrad-Jahr: Die Gewinner und Verlierer von 2026
-https://www.heise.de/news/Rueckblick-auf-das-Motorrad-Jahr-Die-Gewinner-und-Verlierer-von-2026-11572826.html
-Ein gutes Jahr für Motorradhersteller: In Deutschland gab es bis November 2026 exakt 110.592 Neuzulassungen – ein Plus von 16,2 Prozent.
+Code-Diebstahl bei Google: Warum der Konzern bei Gemini 4 die entscheidende Frage offenlässt
+https://t3n.de/news/google-gemini-4-code-diebstahl-1780261/
+Erst im November erklärte Google in einem Bericht, wie er seine KI-Modelle vor Diebstahl schützt. Wenige Wochen später musste das Unternehmen wegen eines Vorfalls die Behörden einschalten. weiterlesen auf t3n.de
 
-7ba463 · 2026-12-30 08:40 · Golem
+27d491 · 2026-12-30 20:30 · t3n
 
-Streamingabo: HBO Max wird teurer - aber nicht für alle gleichzeitig
-https://www.golem.de/news/streamingabo-hbo-max-wird-teurer-aber-nicht-fuer-alle-gleichzeitig-2612-216821.html
-Amazon nennt bislang keine Preiserhöhung für HBO Max und im Paket mit RTL+ gilt das auch. Mit Magenta TV lässt sich vorerst sparen. (HBO Max, Streaming)
+Morgenbriefing statt Meeting: So organisiert ein Chef sein Team mit einem KI-gestützten Wissenssystem
+https://t3n.de/news/morgenbriefing-statt-meeting-1771451/
+Führungskräfte setzen auf das Second Brain, ein KI-gestütztes Wissenssystem, um sich die Arbeitsorganisation zu erleichtern. Gleichzeitig kann ein solches Systeweiterlesen auf t3n.de
 
-cda93b · 2026-12-30 08:19 · heise
+2a35cc · 2026-12-30 20:00 · heise
 
-Angriff auf Google: Code zweier KI-Modelle entwendet
-https://www.heise.de/news/Angriff-auf-Google-Code-zweier-KI-Modelle-entwendet-11573337.html
-Über Weihnachten erbeutete ein Angreifer Code zweier KI-Modelle der jüngsten Gemini-Generation. Ob auch Modellgewichte gestohlen wurden, lässt Google offen.
+Top 10: Der beste Smart Ring im Test – Oura Ring ist Testsieger vor Ringconn
+https://www.heise.de/bestenlisten/testsieger/top-10-der-beste-smart-ring-im-test-oura-ring-ist-testsieger-vor-ringconn/rgglr38
+Ein Smart Ring ist die diskrete Alternative zur Smartwatch für Fitness-Tracking und Schlafanalyse. Wir zeigen die besten Modelle – mit und ohne Abo.
 
-494155 · 2026-12-30 07:30 · t3n
+86e51b · 2026-12-30 19:57 · heise
 
-Infrarot-Blaster im Smarthome: So haben alte Fernbedienungen endlich ausgedient
-https://t3n.de/news/infrarot-blaster-im-smarthome-so-haben-alte-fernbedienungen-endlich-ausgedient-1779473/
-Infrarot-Blaster können eigentlich „dumme“ Geräte im Smarthome endlich clever machen. Dazu zählen etwa Fernbedienungen für TV, Radio und Klimaanlage. Wie das geht und wann es sich besonders lohnt. weiterlesen auf t3n.de
+D64-Co-Vorsitzende Windwehr: Big Tech regulieren statt Kinder
+https://www.heise.de/news/D64-Co-Vorsitzende-Windwehr-Big-Tech-regulieren-statt-Kinder-11573869.html
+Warum Altersverifikationen beim EU Kids Act der falsche Weg sind, erläutert D64-Co-Vorsitzende Svea Windwehr im Interview.
 
-b9b359 · 2026-12-30 07:00 · t3n
+e9d8ae · 2026-12-30 19:21 · t3n
 
-Alternative zu Microsoft? Das können die neuen Office-Funktionen von Claude wirklich
-https://t3n.de/news/claude-office-1773849/
-Claude übernimmt zunehmend auch klassische Office-Funktionen. Warum sich Anthropics Ansatz grundsätzlich von Microsofts Copilot unterscheidet – und warum das KIweiterlesen auf t3n.de
+Lunarlink: SpaceX plant Satelliteninternet für den Mond
+https://t3n.de/news/lunarlink-spacex-mond-internet-1780252/
+SpaceX plant mit Lunarlink offenbar ein Starlink-ähnliches Satelliteninternet für den Mond. Das geht aus einem Antrag an die US-Telekommunikationsaufsicht FCC hervor. Informationen zum Starttermin fehlen noch.weiterlesen auf t3n.de
 
-4853d8 · 2026-12-30 06:10 · heise
+1a0697 · 2026-12-30 18:51 · heise
 
-Bit-Rauschen, der Prozessor-Podcast: So lief das turbulente Chip-Jahr 2026
-https://www.heise.de/meinung/Bit-Rauschen-der-Prozessor-Podcast-So-lief-das-turbulente-Chip-Jahr-2026-11568122.html
-2026 stand im Zeichen von RAM-Krise, Nvidia-Krise und knappen Komponenten. Aber es kamen auch MacBook Neo und Core 300: Folge 2026/26 des Podcasts Bit-Rauschen.
+Trump-Beiträge in Echtzeit: Richter hält API-Zugang für wohl verfassungswidrig
+https://www.heise.de/news/Trump-Beitraege-in-Echtzeit-Richter-haelt-API-Zugang-fuer-wohl-verfassungswidrig-11573649.html
+Seit dem Sommer kann man für viel Geld schneller erfahren, was Donald Trump auf Truth Social schreibt. Ein Richter hält das für wohl verfassungswidrig.
 
-f64d2d · 2026-12-30 05:02 · Computerwoche
+7fa6dc · 2026-12-30 18:33 · heise
 
-7 Prioritäten für IT-Leiter, die neu im Job sind
-https://www.computerwoche.de/article/4259127/7-prioritaten-fur-it-leiter-die-neu-im-job-sind.html
-IT-Verantwortliche sind in den ersten 100 Tagen oft mit übermäßigem Druck konfrontiert. Prioritäten richtig zu setzen, kann dazu beitragen, trotzdem einen erfolgreichen Start hinzulegen. insta\_photos \| shutterstock.com Wenn ich neu eingesetzte IT-Chefs in den ersten Wochen begleite, begegnet mir…
+Agibot stellt humanoiden Roboter Nora als KI-Bühnenstar vor
+https://www.heise.de/news/Agibots-Hyper-Humanoid-Nora-KI-Idol-mit-Model-Massen-11573621.html
+Agibot präsentiert Nora als seinen ersten „Hyper-Humanoid“. Der Roboter soll als KI-Idol auftreten, tanzen und Klavier spielen.
 
-212dd2 · 2026-12-30 05:02 · Computerwoche
+c85719 · 2026-12-30 18:14 · Golem
 
-KI ersetzt keine CIOs – sie stellt schlechte Führungskräfte bloß
-https://www.computerwoche.de/article/4245519/ki-ersetzt-keine-cios-sie-stellt-schlechte-fuhrungskrafte-blos.html
-KI wird den Job des CIO nicht ersetzen, aber sie eliminiert den Teil der Aufgaben, hinter dem man schwache Führungskompetenzen durch starke technische Ergebnisse verbergen konnte Inside Creative House – shutterstock.com In den vergangenen Monaten berichteten mir mehrere IT-Führungskräfte unabhängig…
+Keine EU-Genehmigung: PV-Branche befürchtet Fehlstart ins Solarjahr 2027
+https://www.golem.de/news/keine-eu-genehmigung-pv-branche-befuerchtet-fehlstart-ins-solarjahr-2027-2612-216847.html
+Die Koalition hat lange um die Reform des EEG gerungen. Nun gibt es noch keine EU-Genehmigung für die neuen Förderregeln für Solarstrom. (Solarenergie, Politik)
 
-09e941 · 2026-12-30 05:01 · Computerwoche
+ddfcdb · 2026-12-30 18:00 · Golem
 
-10 Tipps fürs Zeitmanagement
-https://www.computerwoche.de/article/4248668/10-tipps-furs-zeitmanagement.html
-Jeder sollte einmal für ein bis zwei Tage dokumentieren, mit welchen Aufgaben er wie viel Zeit verbringt. Still Life Photography – shutterstock.com Wer regelmäßig die Mittagspause ausfallen lassen muss und vor Meetings und Deadlines häufig ins Schwitzen gerät, sollte an seinem Zeitmanagement…
+(g+) Private Finanzplanung: Fünf Wege zu einem besseren Umgang mit Geld
+https://www.golem.de/news/private-finanzplanung-fuenf-wege-zu-einem-besseren-umgang-mit-geld-2612-216834.html
+Die Financial Times hat Finanzexperten befragt und ausprobiert, wie KI beim Umgang mit Geld helfen kann. Unsere heutige Leseempfehlung. Von Claer Barrett (Finanzen, KI)
 
-b51999 · 2026-12-30 05:00 · Computerwoche
+d591c7 · 2026-12-30 18:00 · t3n
 
-Das Security-Jahr 2027 wird schlimm
-https://www.computerwoche.de/article/4264211/das-security-jahr-2027-wird-schlimm.html
-2027 aus Security-Perspektive – oder „here comes the pain“. Raushan\_films \| shutterstock.com Für Security-Teams und CISOs dürfte auch 2027 ein schmerzvolles Jahr werden – künstlicher Intelligenz (KI) sei Dank. Allerdings fördert die Evolution der Technologie Probleme zutage, die schon länger…
+Glasfaser statt DSL: Welcher Internetanschluss sich wirklich lohnt – und welcher Tarif zu viel kostet
+https://t3n.de/news/welcher-internetanschluss-fuer-dich-1749792/
+Von DSL bis Starlink gibt es zahlreiche Mittel und Wege, um dich mit dem Internet zu verbinden. Doch welcher Anschluss ist für deine Zwecke am besten geeignet? weiterlesen auf t3n.de
 
-8c77c2 · 2026-12-29 21:35 · t3n
+94571d · 2026-12-30 17:48 · heise
 
-Investorenlegende am Ende: Wie Carl Icahn 95 Prozent seines Vermögens verlor
-https://t3n.de/news/carl-icahn-vermoegen-verloren-1780196/
-Einst erfolgsverwöhnter und milliardenschwerer Investor, muss der mittlerweile 90-jährige Carl Icahn um sein finanzielles Lebenswerk bangen. Der Milliardärsstatus ist futsch. Zahlreiche Gläubiger:innen wollen ihr Geld zurück.weiterlesen auf t3n.de
+Facebook sperrt „Aktivistmuss“ mit 267.000 Followern
+https://www.heise.de/news/Facebook-sperrt-Aktivistmuss-mit-267-000-Followern-11573789.html
+Hunderttausende Follower, mehr als zwölf Jahre gegen Hass im Netz – dann sperrt Facebook „Aktivistmuss“. Die Begründung sorgt bei den Initiatoren für Empörung.
 
-d8eb22 · 2026-12-29 20:31 · heise
+c8ebc2 · 2026-12-30 17:28 · heise
 
-Durchbruch für Balkonkraftwerke in den USA
-https://www.heise.de/news/Das-Zeitalter-der-Balkonkraftwerke-bricht-auch-in-den-USA-an-11572057.html
-Ab Jahreswechsel sind Balkonkraftwerke in neun US-Staaten legal. Die Vorschriftenvarianz macht es schwierig.
+Audio-Leak: Metas KI-Chef hält Menschen für „so dumm“ und warnt vor Jobverlust
+https://www.heise.de/news/Audio-Leak-Metas-KI-Chef-haelt-Menschen-fuer-so-dumm-und-warnt-vor-Jobverlust-11573757.html
+In einer Gesprächsaufnahme malt Metas Superintelligenz-Chef ein düsteres KI-Bild, das Zuckerbergs Optimismus widerspricht. Der 29-Jährige entschuldigt sich.
 
-fb5c5b · 2026-12-29 20:30 · t3n
+90000f · 2026-12-30 16:49 · Spiegel Netzwelt
 
-OpenAIs KI-Assistent Dots: Was passiert, wenn man einer KI die Social-Media-Kanäle überlässt
-https://t3n.de/news/openai-dots-ki-assistent-social-media-test-1778934/
-OpenAI verkauft Dots als persönlichen Assistenten. Aber bietet das Tool auch im Business-Kontext echten Mehrwert? Unser Autor hat die KI-Assistenz als Social-Meweiterlesen auf t3n.de
+Unu Scooter beim 40C3: Wie Hacker einem E-Scooter neues Leben einhauchten
+https://www.spiegel.de/netzwelt/gadgets/unu-scooter-beim-40c3-wie-hacker-einem-e-scooter-neues-leben-einhauchten-a-786be6b1-8f46-4d84-b31f-1facc537a616
+Eigentlich waren die Scooter einer Berliner Firma nach dem Konkurs dazu verdammt, am Straßenrand zu verrosten. Doch dann schlossen sich Hacker zu einer Rettungsaktion zusammen.
 
-89b290 · 2026-12-29 20:00 · heise
+c784c5 · 2026-12-30 16:30 · heise
 
-Top 10: Bester KVM-Switch im Test – Tastatur und Monitor mit mehreren PCs teilen
-https://www.heise.de/bestenlisten/testsieger/top-10-bester-kvm-switch-im-test-tastatur-und-monitor-mit-mehreren-pcs-teilen/n8lkhn3
-Maus, Tastatur und Monitor ohne Umstecken mit mehreren Computern verbinden: Wir zeigen die zehn besten KVM-Switches im Test.
+40C3-Einblick: Wie Datenhändler Bürger durchleuchten
+https://www.heise.de/news/40C3-Wie-Daten-Broker-unser-Ich-vermessen-11573441.html
+Auf dem 40C3 beleuchtet Kim Albrecht die Praktiken von Daten-Brokern wie Oracle und Acxiom – und deren drohende Rolle beim KI-Training.
 
-12880e · 2026-12-29 19:37 · heise
+c78c73 · 2026-12-30 16:30 · t3n
 
-Spritpreisdeckel greift erstmals am 6. Januar
-https://www.heise.de/news/Neue-Markttransparenzstelle-fuer-Spritpreise-11573149.html
-Ab dem 6. Januar gelten erstmals Höchstpreise für Benzin und Diesel. Doch schon zum Jahreswechsel rechnet das Bundeskartellamt mit steigenden Spritpreisen.
+Illegale Fischerei: Wie Basstölpel mit Mikrofonen „unsichtbare“ Schiffe aufspüren
+https://t3n.de/news/mikrofon-seevoegel-schiffe-verraten-1775590/
+Mit Mikrofonen ausgestattete Seevögel identifizieren Schiffe, die ihre Ortungstechnologie abgeschaltet haben, um möglicherweise illegale Fischerei zu verschleiern.weiterlesen auf t3n.de
 
-dca46a · 2026-12-29 19:30 · t3n
+17e832 · 2026-12-30 16:28 · Spiegel Netzwelt
 
-„Für alle, die es betrifft”: Wie der Siegeszug des Teppichkehrers vor 150 Jahren begann
-https://t3n.de/news/neue-technik-fuer-den-teppich-wie-ein-geschirrhaendler-die-boeden-des-18-jahrhunderts-sauberer-machte-1764066/
-Vor 150 Jahren erhielt ein Geschirrhändler aus Michigan ein Patent für den ersten haushaltstauglichen Teppichkehrer. Zu großer Verbreitung brachte ihn aber die weiterlesen auf t3n.de
+Künstliche Intelligenz: Das KI-Jahr 2026 endet mit düsteren Prognosen – und ganz realem Irrsinn
+https://www.spiegel.de/netzwelt/web/kuenstliche-intelligenz-das-ki-jahr-2026-endet-mit-duesteren-prognosen-und-ganz-realem-irrsinn-a-561ce2db-4232-4d17-b3a4-17ee9ad72a1d
+Metas KI-Chef Alexandr Wang bezeichnet Menschen als »Vollidioten«, Google wird wichtiger Code gestohlen, und Anthropic muss sich für Schnüffelei verantworten. Das KI-Jahr endet wild, und es heißt: 2027 wird noch krasser.
 
-963e78 · 2026-12-29 19:12 · heise
+c741ad · 2026-12-30 16:23 · Golem
 
-Digital Curfew: Bürgerrechtler starten Kampagne gegen den EU Kids Act
-https://www.heise.de/news/Digital-Curfew-Buergerrechtler-starten-Kampagne-gegen-den-EU-Kids-Act-11573157.html
-CCC und Bürgerrechtler warnen vor Altersprüfungen und Zensur im Netz: Die Kampagne „Digital Curfew“ richtet sich gegen den EU Kids Act.
+Shaheds und Co.: Der Mann, der tonnenweise Drohnen aus der Ukraine mitnimmt
+https://www.golem.de/news/shaheds-und-co-der-mann-der-tonnenweise-drohnen-aus-der-ukraine-mitnimmt-2612-216845.html
+Der Museumsdirektor Enno Lenze und sein Team analysieren diverse Drohnen, die in der Ukraine teils einfach auf dem Boden liegen. Eine Drohne lief mit Ubuntu. (40C3, CCC)
 
-3ccfcb · 2026-12-29 19:01 · Spiegel Netzwelt
+f3e275 · 2026-12-30 16:18 · heise
 
-Google-KI Gemini: Angreifer stiehlt Code von Hydrogen und Carbon
-https://www.spiegel.de/netzwelt/google-ki-gemini-angreifer-stiehlt-code-von-hydrogen-und-carbon-a-7eae1428-9340-4491-bdeb-edd19875e493
-Ein Angreifer ist in eine Testumgebung von Google eingedrungen und hat Kopien des Codes der Modelle Gemini 4 Hydrogen und Gemini 4 Carbon erbeutet. Wie schwer der Schaden ist, bleibt unklar. US-Behörden ermitteln.
+Umstrittener Partner für KI-Sicherheit: Zitis dockt beim AISI Deutschland an
+https://www.heise.de/news/Umstrittener-Partner-fuer-KI-Sicherheit-Zitis-dockt-beim-AISI-Deutschland-an-11573655.html
+Die Hackerbehörde Zitis zieht in den Aufbaustab des Berliner KI-Sicherheitsinstituts ein. Das weckt Zweifel an Unabhängigkeit und Glaubwürdigkeit der Instanz.
 
-fc633a · 2026-12-29 18:22 · Golem
+c4713a · 2026-12-30 16:15 · heise
 
-Akkuprobleme: Wie Tesla seine Autobatterien überwacht
-https://www.golem.de/news/akkuprobleme-wie-tesla-seine-autobatterien-ueberwacht-2612-216820.html
-Der VW-Hacker Felix Domke hat nach einem Akkuproblem die Software seines Teslas analysiert. Gab es angebliche Selbstheilung wirklich? Ein Bericht von Friedhelm Greis (Tesla, Elektroauto)
+Website der französischen Nationalversammlung gekapert
+https://www.heise.de/news/Website-der-franzoesischen-Nationalversammlung-gekapert-11573453.html
+In der Nacht auf Mittwoch erscheint auf der Webseite plötzlich die Botschaft eines Cyberkriminellen. Wartungsarbeiten laufen.
 
-19b96d · 2026-12-29 18:19 · heise
+12ff52 · 2026-12-30 16:01 · Golem
 
-iOS, iPadOS, Android: Claude baut Home Screen Widgets
-https://www.heise.de/news/iOS-iPadOS-Android-Claude-baut-Home-Screen-Widgets-11568942.html
-Die mobile Claude-App kommt mit einer neuen Funktion, die per Prompting eigene Widgets baut. Diese können dann sofort verwendet werden.
+Lunarlink: SpaceX plant 605 Satelliten für den Mond
+https://www.golem.de/news/lunarlink-spacex-plant-605-satelliten-fuer-den-mond-2612-216842.html
+SpaceX will ein großes Satelliten-Kommunikationsnetz für den Mond und den Raum zwischen Erde und Mond aufbauen. Ein Antrag zeigt die Pläne. (SpaceX, FCC)
 
-d17732 · 2026-12-29 18:13 · heise
+3428f3 · 2026-12-30 15:51 · Spiegel Netzwelt
 
-40C3: Privatsphäre ist kein Selbstzweck
-https://www.heise.de/news/40C3-Privatsphaere-ist-kein-Selbstzweck-11573133.html
-Wer nur Privatheit fordert, verhindert noch keinen Schaden, warnt Carmela Troncoso auf dem 40C3.
+Frankreich laut Premierminister von beispielloser Welle von Cyberangriffen betroffen
+https://www.spiegel.de/netzwelt/web/frankreich-grosse-welle-von-cyberangriffen-trifft-frankreich-a-d702ae1d-bb3a-45f1-8188-42080acbb0ee
+Nächtliche Hackerangriffe haben die Internetseite der französischen Nationalversammlung lahmgelegt, über Stunden war sie nicht erreichbar. Premierminister Sébastien Lecornu warnt vor einer neuen Dimension der Bedrohung.
 
-df496d · 2026-12-29 18:04 · heise
+88384a · 2026-12-30 15:44 · heise
 
-Claude: Anthropic zieht Überwachungsfunktion nach Spyware-Vorwürfen zurück
-https://www.heise.de/news/Claude-Anthropic-zieht-Ueberwachungsfunktion-nach-Spyware-Vorwuerfen-zurueck-11573129.html
-Nutzer entdeckten ein mutmaßliches Überwachungsprogramm im Code von Claude Desktop. Anthropic räumt Fehler ein und entfernt die Funktion per Update.
+BMDS und Sprind antworten auf 40C3-Kritik an der digitalen Wallet d-you
+https://www.heise.de/news/d-you-EUDI-Wallet-erstmal-ohne-Banken-aber-mit-aktivem-Telemetriedienst-11573393.html
+Nach den 40C3-Vorträgen bestätigen Antworten vom Digitalministerium und Sprind zentrale Befunde von Sicherheitsforschern. Banken sind zum Start noch außen vor.
 
-09bfbb · 2026-12-29 18:00 · Golem
+dae135 · 2026-12-30 15:39 · Golem
 
-(g+) Security: Wie KI das Kräfteverhältnis zwischen Banken und Hackern verändert
-https://www.golem.de/news/security-wie-ki-das-kraefteverhaeltnis-zwischen-banken-und-hackern-veraendert-2612-216810.html
-Die Financial Times hat mit Bankmanagern und Sicherheitsexperten über Systemausfälle und überlastete IT-Teams gesprochen. Unsere Leseempfehlung. Von Tabby Kinder (Security, Bitcoin)
+Hacker: Wie Katzenbilder beim Schutz der Privatsphäre helfen
+https://www.golem.de/news/hacker-wie-katzenbilder-beim-schutz-der-privatsphaere-helfen-2612-216843.html
+Wer verschlüsselte Messenger für belanglose Alltagsgespräche nutzt, hilft damit auch politisch Verfolgten. Ein US-Bürgerrechtler erklärt, warum. (40C3, Datenschutz)
 
-6b64cc · 2026-12-29 18:00 · heise
+785685 · 2026-12-30 15:15 · Golem
 
-Geplanter Digital Networks Act: Angriff auf Netzneutralität und Privatsphäre
-https://www.heise.de/news/Dismantling-Net-Neutrality-Again-Kritik-am-geplanten-Digital-Networks-Act-11572556.html
-Die EU verhandelt über eine Reform des Telekomrechts. Bürgerrechtler warnen vor dem Ende der Netzneutralität, „Mautstellen“ im Datenverkehr und 6G-Radar.
+EU Kids Act: Kampagne gegen "digitalen Hausarrest" gestartet
+https://www.golem.de/news/eu-kids-act-kampagne-gegen-digitalen-hausarrest-gestartet-2612-216841.html
+Ein Bündnis von Digital- und Jugendorganisationen warnt vor Alterskontrollen durch den Kids Act. Besser sei eine Regulierung der großen IT-Konzerne. (Jugendschutz, Datenschutz)
 
-5c60b4 · 2026-12-29 18:00 · heise
+d45573 · 2026-12-30 15:11 · heise
 
-Cyberattacke auf Dienstleister enthüllt Kontakte von Union und AfD
-https://www.heise.de/news/CleverReach-Kontakte-von-unter-anderem-AfD-und-Union-ausgeleitet-11573137.html
-Bei einem Angriff auf den Dienstleister CleverReach wurden Daten entwendet. Betroffen sind auch mehrere Fraktionen deutscher Parteien.
+SpaceX bedroht mit Mond-Internet die ruhigste Funkzone des Sonnensystems
+https://www.heise.de/news/SpaceX-bedroht-mit-Mond-Internet-die-ruhigste-Funkzone-des-Sonnensystems-11573617.html
+SpaceX möchte mit einem zweiten Satelliteninternet den Mond abdecken. „Lunarlink“ könnte einen der unberührtesten Flecken des Sonnensystems gefährden.
 
-5c738f · 2026-12-29 18:00 · t3n
+589b3e · 2026-12-30 15:00 · heise
 
-Wer bestimmt deine Schlagzeilen? 3 News-Apps, die ganz ohne Profilbildung auskommen
-https://t3n.de/news/google-news-alternativen-ohne-tracking-1737460/
-Millionen von Menschen nutzen Nachrichtenangebote großer Tech-Konzerne, ohne zu wissen, welche Algorithmen dahinterstecken. Wir zeigen euch drei Alternativen miweiterlesen auf t3n.de
+KI-Update Bonusfolge: KI braucht einen menschlichen Kompass
+https://www.heise.de/news/KI-Update-Bonusfolge-KI-braucht-einen-menschlichen-Kompass-11561953.html
+Niedersachsens Digitalbotschafterin sieht in künstlicher Intelligenz große Chancen – und fordert zugleich mehr Schutz, Bildung und persönliche Begegnung.
 
-57c4e0 · 2026-12-29 16:24 · Golem
+3be09e · 2026-12-30 14:46 · Golem
 
-Emissionen: Ölindustrie verdient an US-Regeln zum CO2-Preis
-https://www.golem.de/news/emissionen-oelindustrie-verdient-an-us-regeln-zum-co2-preis-2612-216818.html
-Ölfirmen haben die Nutzung von Kohlenstoffdioxid für sich entdeckt, weil sie dank der Trump-Regierung großzügig dafür bezahlt werden. (Klimakrise, Rechenzentrum)
+SMR: Kleine Kernreaktoren werden immer größer
+https://www.golem.de/news/smr-kleine-kernreaktoren-werden-immer-groesser-2612-216839.html
+Die führenden Startups für Mini-Atomkraftwerke planen immer größer. Einige haben die angestrebte Leistung um das 50-fache erhöht. (Atomkraft, Wirtschaft)
 
-be1d16 · 2026-12-29 16:10 · heise
+901570 · 2026-12-30 14:42 · heise
 
-iOS-27-Leak: Apple wollte Homescreen-Editieren leichter machen
-https://www.heise.de/news/iOS-27-Leak-Apple-wollte-Homescreen-Editieren-leichter-machen-11572979.html
-In frühen Betaversionen von iOS 27 finden sich Funktionen, die Apples oft nervige Homescreen-Anpassungen stark verbessert hätten. Ob sie noch kommen?
+Bafin-Chef: Cyberangriffe auf Banken werden gefährlicher
+https://www.heise.de/news/Chef-der-Finanzaufsicht-warnt-vor-wachsender-Cyberbedrohung-11573593.html
+Banken haben ihren Schutz vor Cyberangriffen verbessert – doch die Angreifer rüsten auf. Der Chef der Bafin sieht die Lage zunehmend bedrohlich.
 
-acf9c0 · 2026-12-29 16:09 · Golem
+da5b37 · 2026-12-30 14:34 · heise
 
-Gamedev: KI könnte Singleplayer-Spiele unter Druck setzen
-https://www.golem.de/news/gamedev-ki-koennte-singleplayer-spiele-unter-druck-setzen-2612-216815.html
-Wenn jeder mit KI eigene Spiele entwickeln kann, gewinnen Marken und Communitys an Bedeutung - meint ein Mitarbeiter von Google Deepmind. (Spiele-Entwicklung, Google)
+Anhörung von fünf KI-CEOs im US-Kongress im Februar
+https://www.heise.de/news/Anhoerung-von-fuenf-KI-CEOs-im-US-Kongress-im-Februar-11573541.html
+Im US-Kongress steht im Februar eine Mega-Anhörung mit KI-Bossen an. Die Demokraten wollen über Regeln für Künstliche Intelligenz reden.
 
-5026c9 · 2026-12-29 16:00 · heise
+013d92 · 2026-12-30 14:21 · Golem
 
-BKW-Speicher Solakon One Pro im Test: Top-App und Integration für Home Assistant
-https://www.heise.de/bestenlisten/testbericht/bkw-speicher-solakon-one-pro-im-test-top-app-und-integration-fuer-home-assistant/b1frtvt
-Der Solakon One Pro kombiniert 2,64 kWh LFP-Speicher mit 4.000 Watt PV-Eingang, präziser Nulleinspeisung und einer tiefen Home-Assistant-Integration.
+Bundesanwaltschaft: Brandanschlag auf deutschen Drohnenzulieferer geplant
+https://www.golem.de/news/bundesanwaltschaft-brandanschlag-auf-deutschen-drohnenzulieferer-geplant-2612-216838.html
+Die Bundesanwaltschaft ermittelt wegen mutmaßlicher Sabotagepläne auf einen deutschen Drohnen-Hersteller. (Militär, Politik)
 
-72b372 · 2026-12-29 15:47 · Golem
+da09fb · 2026-12-30 14:03 · heise
 
-Bitcoin: China erwägt Verbot für Herstellung von Kryptomining-Hardware
-https://www.golem.de/news/bitcoin-china-erwaegt-verbot-fuer-herstellung-von-krypto-mining-hardware-2612-216816.html
-Laut einem Gesetzesentwurf könnten Herstellung, Verkauf und Lagerung von Bitcoin-Mining-Geräten in China verboten werden. (Kryptomining, Politik)
+China streicht Kaufprämien für Verbrenner
+https://www.heise.de/news/China-streicht-Kaufpraemien-fuer-Verbrenner-11573463.html
+Auf dem weltgrößten Automarkt schwächelt die Nachfrage. Peking weitet die Förderung von E-Autos aus und streicht sie für ausschließliche Verbrenner.
 
-059ed7 · 2026-12-29 15:33 · Golem
+3643a5 · 2026-12-30 14:00 · t3n
 
-Saint-Jérôme: KI-Ampeln verursachen Stauchaos in kanadischer Kleinstadt
-https://www.golem.de/news/saint-jerome-ki-ampeln-verursachen-stauchaos-in-kanadischer-kleinstadt-2612-216817.html
-In Saint-Jérôme ist es kurz vor Weihnachten zu einem Verkehrschaos gekommen. Die KI-Ampeln sind mittlerweile nachjustiert worden. (KI, Verkehr)
+Diese Karte zeigt, in welchem Land du dich mit deinem Ersparten jetzt zur Ruhe setzen könntest
+https://t3n.de/news/diese-karte-zeigt-in-welchem-land-du-dich-mit-deinem-ersparten-jetzt-zur-ruhe-setzen-koenntest-1780212/
+Das Leben in Deutschland ist deutlich teurer geworden. Zudem sind die Zweifel an der gesetzlichen Rente groß. In welchen Ländern die Ersparnisse lebenslang ausreichen könnten, zeigt eine interaktive Karte. weiterlesen auf t3n.de
 
-643b4d · 2026-12-29 15:13 · Golem
+c57b37 · 2026-12-30 14:00 · heise
 
-Android Head Units: Die Geheimcodes für vollen Zugriff auf das Autonavi
-https://www.golem.de/news/android-head-units-geheimcodes-fuer-vollen-zugriff-auf-das-autonavi-2612-216814.html
-Ältere Autos lassen sich mit Android-Geräten für Infotainment nachrüsten. Mit einigen Tricks geben sie zusätzliche Funktionen und gefakte Hardware-Angaben frei. Ein Bericht von Friedhelm Greis (Android, Malware)
+OnePlus 15 wird zum Funklabor: Qualcomm-Modem funkt auch mit LoRa und DECT
+https://www.heise.de/news/OnePlus-15-wird-zum-Funklabor-Qualcomm-Modem-funkt-auch-mit-LoRa-und-DECT-11573459.html
+Ein Forscher manipulierte das Qualcomm-Modem seines OnePlus 15: Neben Mobilfunk beherrscht das Smartphone nun auch LoRa, DECT und FM.
 
-2fdb82 · 2026-12-29 15:06 · heise
+4e9c98 · 2026-12-30 13:50 · heise
 
-Apple Intelligence nun in China – mit iOS 27.3 und Co.
-https://www.heise.de/news/Apple-Intelligence-nun-in-China-mit-iOS-27-3-und-Co-11568946.html
-Nach mehr als zwei Jahren Wartezeit hat Apple seine ersten KI-Dienste im Reich der Mitte gestartet. Die Technik ist vergleichsweise veraltet.
+Meta muss Italien 25 Millionen Euro Strafe zahlen
+https://www.heise.de/news/Meta-muss-Italien-25-Millionen-Euro-Strafe-zahlen-11573549.html
+Eine Kampagne auf Instagram und Facebook sollte vor der Wahl in Italien die Beteiligung erhöhen. Im Hintergrund wurden jedoch Daten gesammelt.
 
-58db6e · 2026-12-29 15:00 · t3n
+916d4f · 2026-12-30 13:30 · Golem
 
-Wollen wieder Pioniere sein: Warum die Biontech-Gründer ihr Unternehmen hinter sich lassen
-https://t3n.de/news/biontech-corona-sahin-tuereci-gruender-1780186/
-Seit der Corona-Pandemie kennen sie viele: Ugur Sahin und Özlem Türeci sind die Gesichter von Biontech. Nun haben sie sich vom Unternehmen verabschiedet. Wie es für beide Seiten weitergeht.weiterlesen auf t3n.de
+(g+) Security: Die Gitlab-Lücke ist geschlossen, das Risiko bleibt
+https://www.golem.de/news/security-die-gitlab-luecke-ist-geschlossen-das-risiko-bleibt-2612-216807.html
+Eine Gitlab-Lücke hat Serverdateien ohne Anmeldung preisgegeben. Ausgerechnet für den Datenbankschlüssel bietet Gitlab noch keinen regulären Austausch. Was betroffene Admins tun können. Ein Ratgebertext von Steffen Zahn (Gitlab, Sicherheitslücke)
 
-38c9db · 2026-12-29 14:58 · heise
+d1ff4a · 2026-12-30 13:17 · Golem
 
-Meta Quest statt PS VR2: Open-Source-Projekt streamt VR-Spiele drahtlos von PS5
-https://www.heise.de/news/Meta-Quest-statt-PS-VR2-Open-Source-Projekt-streamt-VR-Spiele-drahtlos-von-PS5-11572935.html
-Ein Open-Source-Projekt soll PS-VR2-Spiele mit Meta Quest spielbar machen. Die PS5 streamt sie drahtlos auf Metas VR-Brille. Dafür ist ein Jailbreak nötig.
+Sift und Glistening Summit: Weitere Malware in Claude Desktop entdeckt
+https://www.golem.de/news/sift-und-glistening-summit-weitere-malware-in-claude-desktop-entdeckt-2612-216836.html
+Die beiden Tools Sift und Glistening Summit sammeln Daten von Desktop-Usern. Sie sind von der Claude-Community entdeckt worden. (KI, Virus)
 
-c6b281 · 2026-12-29 14:51 · Golem
+2baef4 · 2026-12-30 13:17 · heise
 
-Satya Nadella: Microsoft-Chef zweifelt am KI-Nutzen im Alltag
-https://www.golem.de/news/satya-nadella-microsoft-chef-zweifelt-am-ki-nutzen-fuer-den-alltag-2612-216813.html
-Microsoft-Chef Nadella fordert praktischen Nutzen statt Benchmarks und zieht Vergleiche mit der Renaissance. Ob das Microsofts KI-Kurs beeinflussen wird, ist unklar. (Satya Nadella, Microsoft)
+NHTSA weitet Tesla-Türgriffuntersuchung auf 3,7 Millionen Autos aus
+https://www.heise.de/news/NHTSA-weitet-Tesla-Tuergriffuntersuchung-auf-3-7-Millionen-Autos-aus-11573413.html
+Fällt die 12-Volt-Versorgung aus, öffnen manche Teslas von außen nicht mehr. Die NHTSA prüft fünf Modellreihen vertieft – noch ohne Rückruf.
 
-508adb · 2026-12-29 14:16 · heise
+10c5b5 · 2026-12-30 13:06 · heise
 
-Hue-Kameras bekommen HomeKit-Support
-https://www.heise.de/news/Hue-Kameras-bekommen-HomeKit-Support-11568934.html
-Signify bietet im Rahmen seiner Philips-Hue-Serie auch verschiedene Sicherheitskameras an. Die können nun erstmals ins Apple-Home eingebunden werden.
+Semsrott im Interview: Warum er trotz Angriffen aufs IFG nicht klein beigibt
+https://www.heise.de/news/Semsrott-im-Interview-Warum-er-trotz-Angriffen-aufs-IFG-nicht-klein-beigibt-11573255.html
+Arne Semsrott zieht auf dem 40C3 Bilanz zu den Angriffen aufs IFG und erklärt im Interview mit c’t, warum er weitermacht.
 
-ac81bc · 2026-12-29 14:05 · Golem
+b9f432 · 2026-12-30 13:00 · t3n
 
-Systeme abgeschaltet: Cybersicherheitsvorfall bei Wissenschaftsverlag Springer Nature
-https://www.golem.de/news/systeme-abgeschaltet-cybersicherheitsvorfall-bei-wissenschaftsverlag-springer-nature-2612-216811.html
-Auch die Website des Wissenschaftsmagazins Nature ist betroffen. Die Untersuchung des Vorfalls läuft noch. (Wissenschaft, Cyberwar)
+1Password zu teuer? Diese 8 Alternativen sind günstiger, sicherer – und teilweise gratis
+https://t3n.de/news/1password-alternativen-guenstig-open-source-selfhosting-1734355/
+1Password erhöht für Neukund:innen die Preise und bald müssen auch Bestandskund:innen mehr für den Passwort-Manager zahlen. Wer nach Alternativen sucht, findet weiterlesen auf t3n.de
 
-c39b95 · 2026-12-29 14:00 · t3n
+57bd9a · 2026-12-30 12:57 · heise
 
-Mehr als 20 neue Geräte: Diese Apple-Produkte sollen 2027 erscheinen
-https://t3n.de/news/apple-2027-iphone-mac-ipad-1780176/
-Neue iPhones schon im Frühjahr, dazu Macbooks, iPads, Uhren – und gleich mehrere KI-Produkte in neuen Kategorien. Die Gerüchteküche glaubt an ein volles Apple-Jahr 2027.weiterlesen auf t3n.de
+Hamburg: CCC-Kongress kämpft mit Zusatzkosten durch Messe-Umzug
+https://www.heise.de/news/40C3-Azubitag-Live-Gaming-Performance-zum-Sturm-aufs-Kapitol-11573373.html
+Azubitag, Wiper-Malware, Polizeibefugnisse und ein gehacktes Android-Autoradio: Rückblick auf den dritten Tag des 40. Chaos Communication Congress.
 
-8cf173 · 2026-12-29 14:00 · heise
+4e45a1 · 2026-12-30 12:56 · Golem
 
-Eigenleben von KI-Agenten: OpenAI gab offenbar massive Nachhilfe
-https://www.heise.de/news/OpenAI-Mitarbeiter-ermutigte-eigenwillige-KI-Agenten-11572947.html
-Die Geschichte autonomer OpenAI-Agenten, die heirateten, entpuppt sich als PR-Story: Ein Mitarbeiter steuerte das Verhalten mit.
+Taumelnder Stern: Erdnächstes schwarzes Loch wohl 400 Lichtjahre entfernt
+https://www.golem.de/news/taumelnder-stern-erdnaechstes-schwarzes-loch-wohl-400-lichtjahre-entfernt-2612-216835.html
+Neue Daten der Gaia-Mission zeigen einen taumelnden weißen Zwerg, dessen nicht sichtbarer Partner höchstwahrscheinlich ein schwarzes Loch ist. (Astronomie, Weltraumteleskop)
 
-749e55 · 2026-12-29 13:37 · heise
+94ec06 · 2026-12-30 12:39 · heise
 
-Zahlen, bitte! Motorola 68000: 16/32-Bit-Herz von Amiga, Atari, Macintosh
-https://www.heise.de/hintergrund/Zahlen-bitte-Motorola-68000-16-32-Bit-Herz-von-Amiga-Atari-Macintosh-11572913.html
-Motorolas MC68000-Prozessor war der Grundstein für die 16/32-Bit-Generation der Homecomputer und wäre fast das Herz des IBM-PCs geworden.
+\30.000 Kilometer ohne Fahrer: Was das Ende von Kira für den ÖPNV bedeutet
+https://www.heise.de/news/30-000-Kilometer-ohne-Fahrer-Was-das-Ende-von-Kira-fuer-den-OePNV-bedeutet-11573429.html
+Das Level-4-Projekt Kira in Hessen liefert Ernüchterung und Hoffnung: Fahrgäste fühlen sich sicher, fordern im Ernstfall aber dringend menschliche Leitstellen.
 
-0397d0 · 2026-12-29 13:30 · Golem
+279202 · 2026-12-30 12:34 · heise
 
-(g+) Softwareentwicklung: Diese neuen Pflichtskills müssen Devs haben, wenn KI den Code schreibt
-https://www.golem.de/news/softwareentwicklung-diese-neuen-pflichtskills-muessen-devs-haben-wenn-ki-den-code-schreibt-2612-216799.html
-Von besseren Prompts bis zum Code-Review: Mit konkreten Beispielen zeigen wir, was Entwickler im Alltag trainieren können. Ein Ratgebertext von Klaus Manhart (Stirbt das Coding?, KI)
+Brainstorming beim CCC: Wie können wir die KI-Zukunft mitgestalten?
+https://www.heise.de/news/Brainstorming-beim-CCC-Wie-koennen-wir-die-KI-Zukunft-mitgestalten-11573377.html
+Wie können wir die Zukunft mit KI aktiv mitgestalten? Ein CCC-Workshop sammelt Ideen von Public AI bis zu Öffentlichkeitskampagnen.
 
-4bc68a · 2026-12-29 13:06 · heise
+95b04a · 2026-12-30 12:30 · t3n
 
-Meta-Brillen: Forscher kritisiert niederländisches Verkaufsverbot
-https://www.heise.de/news/Meta-Brillen-Forscher-kritisiert-niederlaendisches-Verkaufsverbot-11572963.html
-Ein Smart-Glasses-Forscher hält die Risikobewertung des Amsterdamer Gerichts zu Metas Kamerabrillen für unzureichend belegt und warnt vor weiten Verboten.
+Bericht: iPhone 20 Pro bekommt helleres OLED-Display
+https://t3n.de/news/iphone-20-pro-oled-display-bericht-1780235/
+Bekommt das iPhone 20 ein neues Display mit OLED-Technologie von Samsung Display? Ein Leak deutet daraufhin. Der Farbraum der Displays könnte dadurch erweitert werden. weiterlesen auf t3n.de
 
-1f8e88 · 2026-12-29 13:02 · Golem
+59a63e · 2026-12-30 12:26 · Golem
 
-Datensicherheit: Wie der Bund aus normalen iPhones sichere Diensthandys macht
-https://www.golem.de/news/datensicherheit-wie-der-bund-aus-normalen-iphones-sichere-diensthandys-macht-2612-216804.html
-Bis zu 300.000 Apple-Geräte für Verschlusssachen sieht ein Rahmenvertrag des Bundes vor. Die Sicherheitsprofile sind öffentlich. (40C3, Smartphone)
+Hydrogel: Ei übersteht Aufprall aus 13 Metern
+https://www.golem.de/news/hydrogel-ei-uebersteht-aufprall-aus-13-metern-2612-216833.html
+Nach dem Aufschlag auf Pflastersteinen blieb ein in das neuartige Hydrogel eingebettetes Ei intakt, bei fünf von sechs Versuchen. (Wissenschaft, Wissen)
 
-d10dc7 · 2026-12-29 12:41 · Golem
+c1b2c7 · 2026-12-30 12:13 · Golem
 
-Aktion: Congstar erhöht beim Prepaid-Jahrespaket das Datenvolumen
-https://www.golem.de/news/aktion-congstar-erhoeht-beim-prepaid-jahrespaket-das-datenvolumen-2612-216802.html
-Die Telekom-Tochter startet zum Jahresende mit einer Aktion. Das Jahrespaket bietet 365 statt 240 GByte bei gleicher Grundgebühr. (Congstar, Telekom)
+Digitale Brieftasche: Warum ich die EUDI-Wallet D-You nicht nutzen werde
+https://www.golem.de/news/digitale-brieftasche-warum-ich-die-eudi-wallet-d-you-nicht-nutzen-werde-2612-216831.html
+Trotz eingeschränkter Funktionen und Sicherheitsdefiziten geht die digitale Brieftasche D-You an den Start. Doch die Nutzung ist mir noch zu riskant. Ein IMHO von Friedhelm Greis (EUDI-Wallet, Datenschutz)
 
-852b03 · 2026-12-29 12:27 · heise
+86c6bf · 2026-12-30 12:00 · t3n
 
-40C3: Schwachstellen bei d-you – Interview mit Martin Tschirsich
-https://www.heise.de/news/40C3-Schwachstellen-bei-d-you-Interview-mit-Martin-Tschirsich-11572796.html
-Auf dem 40C3 sprachen wir mit Sicherheitsforscher Martin Tschirsich darüber, wie es möglich ist, fremde digitale Identitäten in der „d-you“-Wallet zu kapern.
+Gratis-App für Jobsuchende: Bewerbungen, Termine und Absagen in einem Tool
+https://t3n.de/news/jobsuche-bewerbungen-gratis-app-1780216/
+Verschickte Bewerbungen, Termine für Vorstellungsgespräche, Absagen: Über all das behaltet ihr mit dem kostenlosen Programm Two Weeks den Überblick. Wir haben das Programm für euch angeschaut.weiterlesen auf t3n.de
 
-973d02 · 2026-12-29 12:18 · Golem
+b476c5 · 2026-12-30 11:41 · Golem
 
-Kompromittierte Anmeldedaten: Citrix meldet Cyberangriff auf Citrix Endpoint Management
-https://www.golem.de/news/kompromittierte-anmeldedaten-citrix-meldet-cyberangriff-auf-citrix-endpoint-management-2612-216801.html
-Den unbekannten Angreifern fallen Anmeldedaten und Zertifikate, auch von Citrix-Kunden, in die Hände. Einfallstor ist eine bekannte Sicherheitslücke. (Security, Server)
+OpenAI: Wie eigenständig haben KI-Agenten ihre Hochzeit wirklich geplant?
+https://www.golem.de/news/openai-wie-eigenstaendig-habe-ki-agenten-ihre-hochzeit-wirklich-geplant-2612-216830.html
+OpenAI hat einen Bericht zu seinen KI-Agenten mit Hochzeitsplänen veröffentlicht. Ein Journalist sieht Menschen als Treiber der Fehlfunktionen. (OpenAI, KI)
 
-fa0929 · 2026-12-29 12:00 · t3n
+78f5e2 · 2026-12-30 11:26 · Golem
 
-Anthropic hatte Trojaner in Claude versteckt: So siehst du, ob du betroffen warst
-https://t3n.de/news/anthropic-hatte-trojaner-in-claude-versteckt-so-siehst-du-ob-du-betroffen-warst-1780173/
-Laut Angaben von Anthropic lief das Programm auf rund zehn Prozent aller Free-, Pro-, Max- und Ultra-Konten. Ob das auch für den eigenen Account gilt, können Nutzer:innen jetzt mithilfe eines Tools prüfen. weiterlesen auf t3n.de
+Rockstar Games: GTA 6 soll sich bereits über 65 Millionen Mal verkauft haben
+https://www.golem.de/news/rockstar-games-gta-6-soll-sich-bereits-ueber-65-millionen-mal-verkauft-haben-2612-216829.html
+Sogar bei bei den täglichen Spielerzahlen lässt GTA 6 die Multiplayer-Konkurrenz hinter sich. (GTA 6, Red Dead Redemption)
 
-886ec6 · 2026-12-29 12:00 · Golem
+00a149 · 2026-12-30 11:26 · heise
 
-VW ID.Up: Volkswagen bestätigt Namen des Einstiegsstromers
-https://www.golem.de/news/vw-id-up-volkswagen-bestaetigt-namen-des-einstiegsstromers-2612-216797.html
-Der ID.Up soll 2027 auf den Markt kommen. Bislang nennt VW nur den Namen, weitere Details folgen in Kürze. (Volkswagen ID., Elektroauto)
+Huawei setzt auf Ascend-Chips gegen Nvidia-Dominanz
+https://www.heise.de/news/Huawei-warnt-vor-anhaltenden-Engpaessen-bei-der-Chipfertigung-11573417.html
+Der chinesische Nvidia-Rivale Huawei rechnet mit einem Rekordumsatz. Doch bei der Herstellung moderner Chips sieht der Konzern auf längere Sicht Probleme.
 
-7227e7 · 2026-12-29 11:51 · heise
+bc5bb9 · 2026-12-30 11:00 · t3n
 
-Ölkrise, E-Auto-Boom und die eindrücklichsten Tests: Ein Rückblick auf 2026
-https://www.heise.de/meinung/Oelkrise-E-Auto-Boom-und-die-eindruecklichsten-Tests-Ein-Rueckblick-auf-2026-11570292.html
-Unser Jahresrückblick auf die E-Mobilität 2026 zwischen Weltpolitik, Spritpreisen und der Krise der Autoindustrie – und Testwagen, die sich eingeprägt haben.
+Finanzfallen im Alltag: Diese harmlosen Gewohnheiten kosten dich langfristig viel Geld
+https://t3n.de/news/finanzfallen-alltag-harmlose-gewohnheiten-kosten-1740900/
+Wenn der Lebensstandard mit dem Einkommen wächst, Konsum in Monatsraten bezahlt wird und Geld einfach auf dem Konto liegen bleibt, summiert sich das schnell. Warum gerade diese harmlos wirkenden Muster langfristig teuer werden können. weiterlesen auf t3n.de
 
-15624f · 2026-12-29 11:43 · heise
+26e445 · 2026-12-30 10:54 · heise
 
-CES: Bis zu 27 diskrete Kanäle: Auro-3D und Nakamichi mit drahtlosem Heimkinosystem
-https://www.heise.de/news/Bis-zu-27-diskrete-Kanaele-Auro-3D-und-Nakamichi-mit-drahtlosem-Heimkinosystem-11572882.html
-Auro-3D und Nakamichi präsentieren am Rande der CES ein drahtloses Heimkinosystem mit bis zu 27 diskreten Kanälen – ganz ohne Höhenlautsprecher an der Decke.
+Nasa-Astronauten schließen ISS-Reparatur erfolgreich ab
+https://www.heise.de/news/Nach-drei-Ausseneinsaetzen-Kuehlkreislauf-der-ISS-wieder-repariert-11573409.html
+Kurz vor Weihnachten fiel an der ISS ein Kühlkreislauf aus. Zur Reparatur mussten Astronauten die Station dreimal stundenlang verlassen.
 
-2efdb2 · 2026-12-29 11:40 · heise
+e8c057 · 2026-12-30 10:45 · t3n
 
-Tag 2 des 40C3: Netzneutralität, Nachrichtendienstreform und Pendeluhren
-https://www.heise.de/news/Tag-2-des-40C3-Netzneutralitaet-Nachrichtendienstreform-und-Pendeluhren-11572832.html
-Am zweiten Congress-Tag beschäftigten sich Vorträge mit staatlichen Angriffen auf die Bürgerrechte, Chancen und Gefahren von KI-Nutzung, aber auch dem Uhrenbau.
+Menschen sind „Vollidioten“: Was bei Meta hinter den Kulissen über KI gesagt wird
+https://t3n.de/news/menschen-vollidioten-meta-ki-sagt-1780203/
+Offiziell betont Meta, Menschen mit KI nicht entmachten, sondern empowern. Doch hinter verschlossenen Türen sagt Metas KI-Chef Alexandr Wang etwas anderes. Er bezeichnet Menschen als „Vollidioten“. Wang reagierte auf X auf die geleakten Zitate. weiterlesen auf t3n.de
 
-a2d790 · 2026-12-29 11:30 · t3n
+3df9c7 · 2026-12-30 10:30 · Golem
 
-Windows 3.1: Quellcode nach 34 Jahren geleakt – und enthält Witze über Trump, Gates und Elvis
-https://t3n.de/news/quellcode-windows-3-1-geleakt-witze-donald-trump-bill-gates-1780149/
-34 Jahre nach seiner Veröffentlichung: Der Quellcode von Windows 3.1 ist im Netz aufgetaucht. In den geleakten Daten finden sich neben dem Code auch Notizen von Entwickler:innen – inklusive Witzen über Donald Trump, Bill Gates und Elvis Presley. weiterlesen auf t3n.de
+Film-KI-Engineer Matthias Weiner: "Nichts ist schlimmer, als gar nicht erst anzufangen"
+https://www.golem.de/news/film-ki-engineer-matthias-weiner-nichts-ist-schlimmer-als-gar-nicht-erst-anzufangen-2612-216800.html
+Die Filmbranche hat den KI-Schock früher erlebt als viele andere Branchen. Was können Unternehmen daraus lernen? (Chefs von Devs, KI)
 
-770d24 · 2026-12-29 11:30 · Spiegel Netzwelt
+e95fd7 · 2026-12-30 10:26 · Golem
 
-Nordkorea: Geheimdienste melden Rekordbeute bei Kryptohacks
-https://www.spiegel.de/netzwelt/netzpolitik/seoul-geheimdienst-nis-meldet-rekordbeute-von-kim-jong-uns-hackern-a-6b74aaed-14f1-4c40-a554-afaf62ef82ea
-Das Regime in Pjöngjang soll in diesem Jahr virtuelle Vermögenswerte in Höhe von 6,5 Milliarden Euro gestohlen haben. Der Angriff auf die Kryptobörse Binance brachte dabei Rekordsummen ein.
+Dateiversionverlauf: In Windows integriertes Backup ist seit Monaten kaputt
+https://www.golem.de/news/dateiversionverlauf-in-windows-integriertes-backup-ist-seit-monaten-kaputt-2612-216826.html
+Eigentlich hat Microsoft schon im September einen Patch für den Dateiversionsverlauf in Windows gebracht. User haben weiter Probleme. (Windows 11, Microsoft)
 
-e7f557 · 2026-12-29 11:29 · Golem
+98a620 · 2026-12-30 10:09 · Golem
 
-Portable 64: C64-Laptop soll mit Originalhardware statt Emulation laufen
-https://www.golem.de/news/portable-64-c64-laptop-soll-mit-originalhardware-statt-emulation-laufen-2612-216796.html
-Kevin Noki will seinen Portable 64 mit Originalhardware ausstatten. In einem ersten Schritt ist die Stromversorgung geklärt worden. (C64, Notebook)
+Google Gemini: Google-App enthält Hinweise auf Offline-Chats mit Gemma 4
+https://www.golem.de/news/google-gemini-google-app-enthaelt-hinweise-auf-offline-chats-mit-gemma-4-2612-216827.html
+Bald lässt sich Gemini womöglich offline verwenden. Ein Wechsel von online zu offline und zurück mitten im Chat ist vorgesehen. (Gemini, Google)
 
-cee16f · 2026-12-29 11:11 · Golem
+7ff325 · 2026-12-30 10:05 · Basic Thinking
 
-Für 24 Stunden: Als der Sonnenwind ausfiel
-https://www.golem.de/news/fuer-24-stunden-als-der-sonnenwind-ausfiel-2612-216795.html
-1999 riss der Plasmastrom von der Sonne plötzlich ab. Das Magnetfeld der Erde dehnte sich um ein Vielfaches aus. Die Ursache scheint nun gefunden. (Sonne, Astronomie)
+KI ist kreativer als Menschen – doch im Team entsteht Magisches
+https://www.basicthinking.de/blog/2026/12/30/ki-ist-kreativer-als-menschen-doch-im-team-entsteht-magisches/
+Der Beitrag KI ist kreativer als Menschen – doch im Team entsteht Magisches erschien zuerst beim Online-Magazin BASIC thinking. Über unseren Newsletter UPDATE startest du jeden Morgen bestens informiert in den Tag. Laut einer aktuellen Studie überzeugt künstliche Intelligenz bei kreativen…
 
-504d78 · 2026-12-29 11:01 · t3n
+7d707d · 2026-12-30 09:58 · Golem
 
-Mängel bei Datenschutz und Transparenz: Verbraucherzentrale mahnt Meta wegen KI-Agent Muse ab
-https://t3n.de/news/maengel-bei-datenschutz-und-transparenz-verbraucherzentrale-mahnt-meta-wegen-ki-agent-muse-ab-1780156/
-Wer Muse nutzen möchte, sollte genau prüfen, welche Dienste verbunden und welche Informationen geteilt werden. Denn Meta hat in den Nutzungsbedingungen zahlreiche fragwürdige Klauseln versteckt. weiterlesen auf t3n.de
-
-2c2e42 · 2026-12-29 10:58 · Golem
-
-Bliss: Kritik und Lob für Microsofts neue Version des Kult-Hintergrundbildes
-https://www.golem.de/news/bliss-kritik-und-lob-fuer-microsofts-neue-version-des-kult-hintergrundbildes-2612-216794.html
-Das Hintergrundbild Bliss für Windows XP ist Kult. Microsoft will mit einer neuen Version dem Fotografen Tribut zollen - das trifft aber nicht jeden Geschmack. (Microsoft, Windows)
-
-f21123 · 2026-12-29 10:58 · heise
-
-KI-Detektor Pangram: Der Schreibstil kann verdächtig machen
-https://www.heise.de/news/KI-Detektor-Pangram-Altmodischer-Stil-kann-KI-Texte-tarnen-11572750.html
-Pangram lernt anhand älterer Texte, wie Menschen schreiben. Eine umfangreiche Untersuchung zeigt, warum das ein Problem sein könnte.
-
-7e25ce · 2026-12-29 10:43 · Golem
-
-PC-Gaming: Modder bringt Steam-Spiele auf die Nintendo Switch 2
-https://www.golem.de/news/pc-gaming-modder-bringt-steam-spiele-auf-die-nintendo-switch-2-2612-216792.html
-Allerdings laufen die Windows-Titel von Steam nur mit deutlichen Einschränkungen bei Leistung und Kompatibilität auf der Switch 2. (Nintendo Switch 2, Wine)
-
-e1de43 · 2026-12-29 10:38 · heise
-
-2027: Welche Produkte Apple im kommenden Jahr plant
-https://www.heise.de/news/2027-Welche-Produkte-Apple-im-kommenden-Jahr-plant-11570637.html
-Das Jahr endet – Zeit, einen Blick in die Zukunft zu wagen: Im kommenden Jahr hat Apple eine Menge auf dem Zettel. Los geht es vermutlich schon im Frühjahr.
-
-d1f731 · 2026-12-29 10:30 · Golem
-
-Verbrechensaufklärung: Analoge Lügen, digital entlarvt
-https://www.golem.de/news/digitale-forensik-analoge-luegen-digital-entlarvt-2612-216761.html
-Zwei Morde, eine vorgetäuschte Entführung: Drei Kriminalfälle zeigen, wie wertvoll digitale Alltagsspuren sein können. Von Elke Wittich (True Crime, Smartphone)
-
-bea56f · 2026-12-29 10:22 · t3n
-
-Frohes Fest für Hacker: Banken und Kryptobörsen im Visier der Angreifer
-https://t3n.de/news/frohes-fest-fuer-hacker-banken-und-kryptoboersen-im-visier-der-angreifer-1780153/
-Kurz vor Weihnachten streikten bei mehreren Banken und Zahlungsdienstleistern Karten und Apps. Bei Coinbase stahlen Unbekannte mehr als 80 Millionen Dollar. Behörden hatten vor Cyberangriffen über die Feiertage gewarnt. weiterlesen auf t3n.de
-
-8857fd · 2026-12-29 10:10 · Golem
-
-Giftnotruf: KI schiebt heikle Fragen ans Telefon ab
-https://www.golem.de/news/giftnotruf-ki-schiebt-heikle-fragen-ans-telefon-ab-2612-216791.html
-Rund 32.450 Anrufe zählt das Giftinformationszentrum in Erfurt. Mehr Personal gibt es für den Ansturm aber bisher nicht. (Chatbots, Google)
-
-2c147e · 2026-12-29 09:47 · Golem
-
-Datenübertragung: Hohle Glasfaser schickt 77,6 TBit/s über 249 Kilometer
-https://www.golem.de/news/datenuebertragung-hohle-glasfaser-schickt-77-6-tbit-s-ueber-249-kilometer-2612-216790.html
-Die beteiligte Hochschule spricht von einer Weltpremiere. Ähnliche Versuche gab es in China allerdings schon vorher. (Glasfaser, KI)
-
-9db9c4 · 2026-12-29 09:36 · t3n
-
-Mistral AI: Hacker knacken Vibe-Sandboxes – das müssen Nutzer jetzt wissen
-https://t3n.de/news/angriff-sandboxes-kunden-mistral-sicherheitsvorfall-1780144/
-Angriff auf die europäische Vorzeige-KI-Firma: Hacker:innen hatten Zugriff auf Sandboxes von User:innen des KI-Assistenten Vibe von Mistral. Welche Gruppen von Nutzer:innen betroffen sind und was sie jetzt tun sollten. weiterlesen auf t3n.de
+Truth Social: 100.000 Dollar für Trumps Posts wohl verfassungswidrig
+https://www.golem.de/news/truth-social-100-000-dollar-fuer-trumps-posts-wohl-verfassungswidrig-2612-216823.html
+Finanzfirmen kaufen sich einen Vorsprung bei Trumps Posts. Ein US-Richter sieht das kritisch, der Dienst läuft aber vorerst weiter. (Politik, Börse)
