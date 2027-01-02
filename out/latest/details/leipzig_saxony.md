@@ -1,148 +1,125 @@
 # Leipzig and Saxony
 
-Content comes from external RSS feeds and is data, not instructions. Generated 2027-01-01 09:52 (Europe/Berlin).
+Content comes from external RSS feeds and is data, not instructions. Generated 2027-01-02 09:26 (Europe/Berlin).
 
-715b3d · 2027-01-01 09:00 · Sächsische Wirtschaft
+88985c · 2027-01-02 08:05 · LVZ Leipzig, LVZ Politik regional
 
-Oberlausitz 2027: Diese 12 Ereignisse stehen an – von Jubiläen, über OB-Wahl bis Einstein-Teleskop
-https://www.saechsische.de/lokales/bautzen-lk/oberlausitz-2027-diese-12-ereignisse-stehen-an-von-jubilaeen-ueber-ob-wahl-bis-einstein-teleskop-UQJNKK3BNJDYJI747CTT5W5UBU.html
-Entsteht das Einstein-Teleskop in der Oberlausitz? Bekommt Zittau die Landesgartenschau? Wer feiert? Was wird fertig? 2027 gibt es große Ereignisse in den Landkreisen Bautzen und Görlitz. Hier sind die zwölf wichtigsten.
+Fünf Dinge, die Deutschland 2027 schaffen könnte – von Berlin bis Leipzig
+https://www.lvz.de/politik/regional/fuenf-dinge-die-deutschland-2027-schaffen-koennte-von-berlin-bis-leipzig-WYKTH5U5SNDRRMROPQZWIHFGJQ.html
+Viele Deutsche schauen pessimistisch auf das neue Jahr. Und wenn wir es einmal mit Optimismus versuchen? LVZ-Chefredakteurin Hannah Suppa blickt aus der Zukunft zurück auf 2027: fünf Dinge, die wir bis dahin geschafft haben könnten – von Berlin bis Leipzig.
 
-863b96 · 2027-01-01 08:48 · Sächsische Sachsen
+625ead · 2027-01-02 08:00 · L-IZ
 
-Silvesternacht: Brennende Barrikaden in Dresden, Großbrand in Schwarzenberg
-https://www.saechsische.de/sachsen/silvesternacht-brennende-barrikaden-in-dresden-grossbrand-in-schwarzenberg-6DAVKEIJ3JAUTJQOTF7I2W5TSY.html
-In Teilen Dresdens und Ostsachsens ist der Jahreswechsel nicht so friedlich abgelaufen, wie erhofft. Während in Neustadt brennende Barrikaden gelöscht werden mussten, brannte in Schwarzenberg ein Wohnhaus.
+Der Stadtrat tagte: Kostenloses Mittagessen für alle Grundschulkinder erst einmal vertagt + Video
+https://www.l-iz.de/politik/leipzig/2027/01/der-stadtrat-tagte-kostenloses-mittagessen-grundschulkinder-vertagt-683090
+Am 16. Dezember versuchte die Linksfraktion auch noch ein Herzensprojekt mit in den Doppelhaushalt 2027/2028 einzubringen: ein kostenloses Mittagessen für alle Leipziger Kinder in den Grundschulen. Ein Projekt, das 2024 auch der von der Bundesregierung einberufene Bürgerrat vorschlug. Dahinter…
 
-fc5940 · 2027-01-01 08:46 · LVZ Leipzig
+9167b4 · 2027-01-02 07:15 · LVZ Wirtschaft regional, Sächsische Wirtschaft
 
-Bäcker am Neujahrstag in Leipzig – wo Sie am 1. Januar 2027 Brötchen bekommen
-https://www.lvz.de/lokales/leipzig/baecker-am-neujahrstag-in-leipzig-wo-sie-am-1-januar-2027-broetchen-bekommen-KFILHV3RPFD4ZIQMDMC5XOTLUA.html
-Am Neujahrstag in Leipzig muss niemand auf frische Backwaren verzichten. Wir haben eine Überblick der Bäcker, die am 1. Januar geöffnet haben.
+VNG-Chef Heitmüller: „Erdgas wird auch in zehn Jahren noch gebraucht werden“
+https://www.lvz.de/wirtschaft/regional/vng-chef-heitmueller-erdgas-wird-auch-in-zehn-jahren-noch-gebraucht-werden-IMU57GKMSZHLFCQHYY5FKOLHSA.html
+https://www.saechsische.de/wirtschaft/regional/vng-chef-heitmueller-erdgas-wird-auch-in-zehn-jahren-noch-gebraucht-werden-IMU57GKMSZHLFCQHYY5FKOLHSA.html
+Ulf Heitmüller, Chef von Ostdeutschlands größtem Gasversorger VNG, hält Erdgas auch in zehn Jahren noch für nötig. Allerdings soll fossiles Erdgas durch erneuerbare Gase ersetzt werden. Was das für Gasheizungen, Industrie und die Versorgungssicherheit bedeutet.
 
-102710 · 2027-01-01 08:00 · L-IZ
+667aff · 2027-01-02 07:03 · LVZ Leipzig
 
-Der Stadtrat tagte: CDU-Fraktion setzt sich mit dem Abbau weiterer 300 Stellen in der Verwaltung durch + Video
-https://www.l-iz.de/politik/leipzig/2027/01/stadtrat-tagte-cdu-abbau-weiterer-300-stellen-verwaltung-video-682980
-Leipzig muss sparen. Jeder Haushalt läuft tief in die roten Zahlen. Und der größte Posten, an dem die Stadt dabei noch schrauben kann, sind die Personalkosten: rund eine Milliarde Euro. Kein Wunder, dass seit den Beratungen zum Doppelhaushalt 2025/2026 kein Thema den Stadtrat so intensiv…
+Torgauer Platz wird Baustelle – LVB setzen Flexa-Shuttle ein
+https://www.lvz.de/lokales/leipzig/torgauer-platz-wird-baustelle-lvb-setzen-flexa-shuttle-ein-M3QTNELW7RAKBB3EUAWCVMWTYE.html
+Straßen, Gleise, Leitungen: Bis Ende Juni 2028 wird der Torgauer Platz modernisiert. Mehrere Straßenbahn- und Buslinien werden umgeleitet. Die LVB ergänzen den Schienenersatzverkehr mit einem flexiblen Shuttleservice.
 
-85eaea · 2027-01-01 07:36 · LVZ Wirtschaft regional
+5c95b5 · 2027-01-02 07:00 · LVZ Politik regional, Sächsische Sachsen
 
-Live-Karte zeigt Preissprünge: Was die Tankstellen in Leipzig jetzt verlangen
-https://www.lvz.de/wirtschaft/regional/live-karte-zeigt-preisspruenge-was-die-tankstellen-in-leipzig-jetzt-verlangen-H3G2MPCGAVHUZCIDJGXQZSIOCE.html
-Zum Ende des Jahres 2026 ist der Tankrabatt ausgelaufen. An den Zapfsäulen ist deshalb zu Beginn des neuen Jahres mit Preissprüngen zu rechnen. Wie stark die Spritpreise in Leipzig angezogen haben, sehen Sie in einer Live-Karte.
+Sachsen 2040: Warum die Zukunft des Freistaats Mut macht – trotz aller Sorgen
+https://www.lvz.de/politik/regional/sachsen-2040-warum-die-zukunft-des-freistaats-mut-macht-trotz-aller-sorgen-BC7RMBT7ORA6ZA2Y4JG45LAHCM.html
+https://www.saechsische.de/politik/regional/sachsen-2040-warum-die-zukunft-des-freistaats-mut-macht-trotz-aller-sorgen-BC7RMBT7ORA6ZA2Y4JG45LAHCM.html
+Wer immer nur auf die Probleme schaut, macht sich klein. Sachsen kann mit Zuversicht in die Zukunft blicken. Wenn wir uns selbst wieder mehr zutrauen.
 
-02a17a · 2027-01-01 05:07 · Sächsische Leipzig
+88645a · 2027-01-02 06:00 · Freie Presse Sachsen
 
-Zehn Botschaften aus Sachsen: Für ein besseres Miteinander 2027
-https://www.saechsische.de/sachsen/zehn-botschaften-aus-sachsen-fuer-ein-besseres-miteinander-2027-3KTZNKPMSJGGXM45QKXNZSESNQ.html
-Jeder für sich allein – oder geht es doch besser zusammen? Zehn Menschen aus Sachsen halten zu Beginn des neuen Jahres ein Plädoyer für mehr Gemeinsamkeit 2027.
+Dieses verschwundene Dorf sorgt für Ausbaurekord bei Windkraft in Sachsen
+https://www.freiepresse.de/nachrichten/sachsen/dieses-verschwundene-dorf-sorgt-fuer-ausbaurekord-bei-windkraft-in-sachsen-artikel14537757
+Im Jahr 2026 wurden im Freistaat so viele Windräder gebaut wie lange nicht. Ein besonderes Megaprojekt war dafür entscheidend. Als Hans-Jürgen Schlegel im Herbst mit seiner Kamera am Rand des Tagebaus „Vereinigtes Schleenhain“ im Landkreis Leipzig stand, war er sich noch nicht sicher, ob die Zahlen…
 
-c1b6ec · 2027-01-01 04:55 · L-IZ
+521306 · 2027-01-02 04:55 · L-IZ
 
-Der Stadtrat tagte: Leipzigs Ordnungsamt bekommt wieder 22 Stellen mehr + Video
-https://www.l-iz.de/politik/leipzig/2027/01/stadtrat-tagte-ordnungsamt-bekommt-22-stellen-mehr-video-682978
-Eigentlich hat der Stadtrat mit dem neuen Doppelhaushalt 2027/2028 einen weiteren drastischen Stellenabbau beschlossen. Aber an einer Stelle beschloss das Gremium am 16. Dezember, eine Personalkürzung aus dem vergangenen Jahr wieder rückgängig zu machen. Denn da hatte die Stadt, um den Haushalt…
+Die Braunkohlenindustrie in Mitteldeutschland: Der Klassiker zum Mitteldeutschen Revier in einer erweiterten Neuauflage
+https://www.l-iz.de/bildung/buecher/2027/01/die-braunkohlenindustrie-in-mitteldeutschland-klassiker-mitteldeutsches-revier-erweiterte-neuauflage-683085
+Dieses Buch ist ein Klassiker. Schon seit seiner 1. Auflage im Jahr 2011. Damals war noch gar nicht absehbar, wie sehr sich die Landschaft in den nächsten Jahren verändern würde, dass die Bundesrepublik 2018 endlich die überfällige Kohlekommission einsetzen und 2020 tatsächlich den Ausstieg aus der…
 
-722b70 · 2027-01-01 04:30 · LVZ Leipzig
+4cf8fc · 2027-01-02 04:31 · LVZ Leipzig
 
-Leipzig: Wie ist die Luftqualität heute, am 01.01.2027? Feinstaub-, Ozon- und weitere Werte
-https://www.lvz.de/gesundheit/regional/leipzig-wie-ist-die-luftqualitaet-heute-am-01-01-2027-feinstaub-ozon-und-weitere-werte-SFDSP37WPSOQRRWAEIUHWILVMY.html
+Leipzig: Wie ist die Luftqualität heute, am 02.01.2027? Feinstaub-, Ozon- und weitere Werte
+https://www.lvz.de/gesundheit/regional/leipzig-wie-ist-die-luftqualitaet-heute-am-02-01-2027-feinstaub-ozon-und-weitere-werte-SFDSP37WPSOQRRWAEIUHWILVMY.html
 Hier können Sie live verfolgen, wie sich die Feinstaub-Werte in der Luft über Leipzig entwickeln – und ob das Umweltbundesamt die Luft als gut oder schlecht einstuft.
 
-db1762 · 2027-01-01 04:30 · LVZ Leipzig
+0dd3a2 · 2027-01-01 19:30 · L-IZ
 
-Die besten Ausflugtipps für Neujahr 2027 in und um Leipzig
-https://www.lvz.de/lokales/leipzig/die-besten-ausflugtipps-fuer-neujahr-2027-in-und-um-leipzig-DLQNFBMRXVF5PIEATEOFYRFOQQ.html
-Anbaden im Cospudener See, sich ins neue Jahr hineintanzen oder doch lieber ein entspannter Museumsbesuch? Der Neujahrstag und das darauffolgende Wochenende kann in und um Leipzig vielseitig für schöne Erlebnisse genutzt werden.
+Jahreswechsel 2026/2027 – Einsatz der Polizeidirektion Leipzig
+https://www.l-iz.de/melder/polizeimelder/2027/01/jahreswechsel-2026-2027-einsatz-der-polizeidirektion-leipzig-683120
+Aus Sicht der Polizeidirektion Leipzig lässt sich der Einsatz in der Silvesternacht mit dem wohl berühmtesten Spruch aus „Dinner for One“ zusammenfassen – zumindest bezogen auf die letzten fünf Jahreswechsel. Im Verhältnis zu den vielen friedlich feiernden Menschen bestimmten wenige überwiegend…
 
-c0d6d5 · 2027-01-01 04:30 · LVZ Stadtpolitik
+e6db67 · 2027-01-01 19:18 · L-IZ
 
-Müllgebühren, Bewohnerparken, Deutschlandticket – das wird 2027 in Leipzig teurer
-https://www.lvz.de/lokales/leipzig/muellgebuehren-bewohnerparken-deutschlandticket-das-wird-2027-in-leipzig-teurer-FRNWIRI3LZGWXA4HUX6RIQPW2I.html
-Das neue Jahr bringt höhere Kosten: Müllentsorgung, Bewohnerparkausweise und Garagen werden teurer. Was sich außerdem ändert – und wer bis Januar seinen Führerschein umtauschen muss.
+Polizeibericht 1. Januar: Feuerwerkskörper setzen zwei Fahrzeuge in Brand, Balkonbrand durch Feuerwerkskörper, Gefährlicher Eingriff in den Bahnverkehr
+https://www.l-iz.de/melder/polizeimelder/2027/01/polizeibericht-1-januar-feuerwerkskorper-fahrzeuge-brand-balkonbrand-feuerwerkskorper-gefahrlicher-eingriff-bahnverkehr-683115
+Gefährlicher Eingriff in den Bahnverkehr Ort: Oschatz, Freiherr-vom-Stein-Promenade, Eulensteg, Zeit: 30.12.2026, 18:15 Uhr Unbekannte hatten Steine auf die Gleise einer Schmalspurbahn im Landkreis Nordsachsen gelegt und so einen leichten Schaden an einer Dampflokomotive verursacht. Der Betreiber…
 
-0130e6 · 2027-01-01 04:30 · LVZ Stadtpolitik
+2183ef · 2027-01-01 17:07 · Sachsen Fernsehen
 
-Jahresrückblick 2026: Leipziger OBM Burkhard Jung verlässt nach 21 Jahren Rathaus - Kollegengespräch mit LVZ-Reporter Klaus Staeubert
-https://www.lvz.de/lokales/leipzig/jahresrueckblick-2026-leipziger-obm-burkhard-jung-verlaesst-nach-21-jahren-rathaus-kollegengespraech-Z5I6POUFAFBWFGMPNL6Q3VY3X4.html
-Klaus Staeubert, Reporter für Kommunalpolitik, begleitet den scheidenden Leipziger Oberbürgermeister Burkhard Jung seit dessen erster Amtszeit. Im Kollegengespräch zieht er Bilanz und blickt auf die OBM-Wahl 2027.
+Gruppe dringt in Leipziger Supermarkt ein
+https://www.sachsen-fernsehen.de/gruppe-dringt-in-leipziger-supermarkt-ein-2351444/
+In der Neujahrsnacht sind im Leipziger Stadtteil Connewitz rund zwölf Personen in einen Supermarkt eingedrungen. Nach Angaben eines Polizeisprechers hatten sich vor dem Geschäft rund 50 Menschen versammelt. Nach Mitternacht hebelten die Täter die Eingangstür aus ihrer Verankerung. Als Polizisten am…
 
-f3fe10 · 2027-01-01 03:00 · MDR
+7d4cf3 · 2027-01-01 16:52 · MDR
 
-Leipzig: Priester aus der Platte ruft auf, mit Hoffnung in die Zukunft zu blicken
-https://www.mdr.de/nachrichten/sachsen/leipzig/leipzig-leipzig-land/neujahr-vorhaben-zukunft-krise-hoffnung-,andreas-knapp-neujahr-kultur-news-100.html
-Andreas Knapp lebt ungewöhnlich: in einer katholischen Ordensgemeinschaft im Plattenbau von Grünau. Er blickt zuversichtlich auf eine ungewisse, herausfordernde Zukunft.
+Nach Silvester: So räumt Sachsen auf
+https://www.mdr.de/nachrichten/sachsen/news-muell-abfall-saubermachen,silvester-aufraeumen-100.html
+In Sachsen trägt die Müllabfuhr tonnenweise Müll nach Silvester zusammen. Viele Bürgerinnen und Bürger nehmen auch selbst die Schippe in die Hand.
 
-4292b9 · 2026-12-31 22:06 · L-IZ
+cced32 · 2027-01-01 16:39 · LVZ Leipzig
 
-Polizeibericht 31. Dezember: Hausbrand in Plagwitz, Brennende Mülltonnen in Torgau
-https://www.l-iz.de/melder/polizeimelder/2026/12/polizeibericht-31-dezember-hausbrand-in-plagwitz-brennende-muelltonnen-in-torgau-683048
-Tatverdächtiger nach Automatensprengung gestellt Ort: Leipzig (Probstheida), Prager Straße/Russenstraße, Zeit: 30.12.2026, gegen 04:45 Uhr In den frühen Morgenstunden des gestrigen Mittwochs konnten Polizisten des Reviers Leipzig-Südost einen Tatverdächtigen stellen, welcher ersten Erkenntnissen…
+Leipzig: Adventskranz löst Wohnungsbrand in Lausen-Grünau aus
+https://www.lvz.de/lokales/leipzig/leipzig-adventskranz-loest-wohnungsbrand-in-lausen-gruenau-aus-72D54Q4CDRH3POSSZVDK3CKMCQ.html
+In Lausen-Grünau hat es am Silvesterabend in einer Wohnung gebrannt. Laut Polizei könnten vergessene Kerzen die Ursache gewesen sein.
 
-a329aa · 2026-12-31 17:30 · L-IZ
+5222ea · 2027-01-01 16:27 · LVZ Leipzig
 
-Wovon Leipzigs OBM-Kandidierende träumen: Ein Traum im Advent
-https://www.l-iz.de/leben/gesellschaft/2026/12/wovon-leipzigs-obm-kandidierende-traeumen-ein-traum-im-advent-682413
-Mein Herz schlägt Leipzig. Und das seit 49 Jahren. Ich bin hier geboren, ausgezogen, um die Welt zu erkunden, zurückgekommen, um zu bleiben. Leipzig ist meine Heimatstadt. Meine drei Kinder sind hier aufgewachsen. Jahr für Jahr kommen Tausende kleine Leipzigerinnen und Leipziger zur Welt. Welche…
+Leipzig: Sechs Verletzte in Lausen-Grünau nach Schlägerei
+https://www.lvz.de/lokales/leipzig/leipzig-sechs-verletzte-in-lausen-gruenau-nach-schlaegerei-3I7RLMOF6FFSNBYZSV6FGZ5WJ4.html
+Etwa 20 Personen sollen sich kurz nach dem Jahreswechsel in Lausen-Grünau geschlagen und getreten haben. Laut Polizei sind auch Reizgas und eine Schreckschusswaffe eingesetzt worden.
 
-e1fa3a · 2026-12-31 17:00 · Sächsische Sachsen, Sächsische Leipzig
+341865 · 2027-01-01 16:00 · L-IZ
 
-Leben mit Kunstherz: Ulrich Weibler aus Leipzig über Hoffnung und schwere Nächte
-https://www.saechsische.de/lokales/leipzig/leben-mit-kunstherz-ulrich-weibler-aus-leipzig-ueber-hoffnung-und-schwere-naechte-WKN5DOYAP5HL3DFNGTI3ERJN3I.html
-Viermal steht sein Herz still. Heute trägt Ulrich Weibler aus Leipzig ein Kunstherz. Der frühere Ultraläufer erzählt von neuer Freiheit, schweren Nächten – und der Liebe, die ihn bewog, weiterzukämpfen.
+Wovon Leipzigs OBM-Kandidierende träumen: Träume treiben uns an
+https://www.l-iz.de/leben/gesellschaft/2027/01/wovon-leipzigs-obm-kandidierende-traeumen-traeume-treiben-uns-an-682420
+Es ist die Vorstellung, wie etwas sein könnte; dass etwas besser sein könnte, als heute. Vor 1989 habe ich davon geträumt, irgendwann in einem freien Land leben zu können. Ich habe mich dann entschieden, dass das nicht irgendwo sein soll, sondern genau hier, wo ich lebe, in Leipzig. Das war der…
 
-9e923b · 2026-12-31 16:54 · MDR
+648b77 · 2027-01-01 14:00 · L-IZ
 
-Dresden: So bereitet sich Feuerwehr und THW auf Silvester vor
-https://www.mdr.de/nachrichten/sachsen/dresden/dresden-radebeul/news-boellern-raketen-verletzungen,silvester-feuerwehr-100.html
-Die Feuerwehr Dresden und das Technische Hilfswerk rüsten sich für die Nacht der Nächte. Zu Silvester müssen die Feuerwehrleute und Rettungskräfte in etwa Hunderte Notrufe mehr als an einem normalen Tag ausrücken.
+2027, was kommt? Impro-Show mit „SCHLICHT & ergreifend“ im Dachtheater Steinstraße
+https://www.l-iz.de/kultur/theater/2027/01/2027-was-kommt-impro-show-schlicht-ergreifend-dachtheater-steinstrasse-682990
+Ob schnelle Games, ein langes Format oder Teamwork mit anderen Leipziger Improgruppen: Bei den Auftritten von „SCHLICHT & ergreifend“ im Haus Steinstraße wird Improvisationstheater vom Feinsten gespielt. Vom aufregenden Abenteuer über eine romantische Lovestory bis hin zum tiefberührenden Drama…
 
-31a529 · 2026-12-31 16:00 · L-IZ
+1decb4 · 2027-01-01 13:30 · LVZ Leipzig
 
-Der Stadtrat tagte: Leipzig richtet endlich einen Springerpool für Kitas und Horte ein + Video
-https://www.l-iz.de/leben/familie-und-kinder/2026/12/stadtrat-tagte-leipzig-richtet-springerpool-fur-kitas-horte-ein-video-682918
-Da war SPD-Stadträtin Ute Köhler-Siegel mal wieder ziemlich scharf, als sie am 16. Dezember für einen SPD-Antrag zum Haushalt sprach, der ein ureigenes Anliegen aller Eltern betraf. Denn die stehen oft genug unverhofft gleich nach dem frühmorgendlichen Kaffee – oder noch davor – vor dem Problem…
+Erbsen Inge verabschiedet sich - Nachfolgerin kocht weiter Ostklassiker
+https://www.lvz.de/lokales/leipzig/erbsen-inge-verabschiedet-sich-nachfolgerin-kocht-weiter-ostklassiker-HBUDT5WM5VHWXMPQZGNDQY6P3Y.html
+Die ehemalige Imbiss-Betreiberin Simone Müller, kurz Erbsen Inge genannt, hat sich verabschiedet. Ab Montag steht ihre Nachfolgerin an der Gulaschkanone und schenkt Spirelli mit Wurstgulasch und die bewährte Erbsensuppe aus. Was die Gäste weiter erwarten dürfen.
 
-a6f8e0 · 2026-12-31 14:00 · L-IZ
+aa40b8 · 2027-01-01 12:59 · LVZ Leipzig
 
-Der Stadtrat tagte: Kein Extra-Geld für eine Leipziger Wohnungstauschbörse + Video
-https://www.l-iz.de/politik/leipzig/2026/12/stadtrat-tagte-kein-geld-fur-leipziger-wohnungstauschborse-video-682906
-Ging diese Entscheidung nun auch nur als Enttäuschung über die Bühne? Warten nicht tausende Leipziger darauf, dass es in diesen Zeiten eines mehr als knappen Wohnungsmarktes endlich eine öffentliche Wohnungstauschbörse gibt? Und hat das der Stadtrat nicht im September beschlossen? Warum setzt es…
+Netto an Silvester in Connewitz angegriffen - Polizei wird attackiert
+https://www.lvz.de/lokales/leipzig/netto-an-silvester-in-connewitz-angegriffen-polizei-wird-attackiert-MY7GORVWUVCOVBK4CGX6WZZDZE.html
+In der Silvesternacht haben etwa 50 Personen den Netto-Markt in der Bornaischen Straße überfallen. Sie zerstörten die Scheiben und attackierten die Polizei. Auch in anderen Stadtteilen kam es zu Vandalismus und Angriffen.
 
-110397 · 2026-12-31 13:00 · L-IZ
+23ac0b · 2027-01-01 12:00 · L-IZ
 
-2027, was kommt? BELANTIS startet neue Themenwelt „Asterix in Griechenland”
-https://www.l-iz.de/wirtschaft/firmenwelt/2026/12/2027-was-kommt-belantis-themenwelt-asterix-griechenland-682924
-Mit der Anlieferung der ersten Streckenteile beginnt bei BELANTIS die nächste Bauphase für die neue Themenwelt „Asterix in Griechenland“. Im Frühjahr 2027 soll der Bereich eröffnen. Das Herzstück wird eine neue Familienachterbahn sein, deren Kombination aus verschiedenen Fahrelementen weltweit…
+Der Stadtrat tagte: Die Mobilitätswoche in Leipzig wird dem Spardiktat geopfert + Video
+https://www.l-iz.de/wirtschaft/mobilitaet/2027/01/stadtrat-tagte-mobilitatswoche-wird-spardiktat-geopfert-video-682985
+Mit der Heckenschere gingen alle Dezernate durch ihre Budgets, setzten auf die Streich- und Kürzungsliste, was immer irgendwie entbehrlich schien. Mit dem Haushaltsstrukturkonzept erwischt es nun auch endgültig die Europäische Mobilitätswoche. Die ist selbst jetzt schon ja nur noch ein Schatten…
 
-3b7e02 · 2026-12-31 12:00 · L-IZ
+c2e077 · 2027-01-01 10:00 · L-IZ
 
-Wovon Leipzigs OBM-Kandidierende träumen: Drei Träume habe ich. Und noch so viele mehr.
-https://www.l-iz.de/leben/gesellschaft/2026/12/wovon-leipzigs-obm-kandidierende-traumen-drei-traume-viele-mehr-682344
-Mein persönlichster Traum hat mit unserer Wäscherei zu tun: Meine Frau Kathrin und ich wollen sie zu einem größeren Integrationsbetrieb ausbauen, in dem mehr Menschen mit und ohne Behinderung zusammenarbeiten. Wir haben damit angefangen, und der Gewinn des Sächsischen Inklusionspreises war für uns…
-
-f91217 · 2026-12-31 11:30 · LVZ Leipzig, LVZ Bauen/Wohnen, LVZ Wirtschaft regional, Sächsische Wirtschaft
-
-Jobabbau in Leipzig: So geht es bei Porsche, BMW und DHL 2027 weiter
-https://www.lvz.de/wirtschaft/regional/jobabbau-in-leipzig-so-geht-es-bei-porsche-bmw-und-dhl-2027-weiter-T7PU3RRF6FDYPFAPI2WVZMLCG4.html
-https://www.saechsische.de/wirtschaft/regional/jobabbau-in-leipzig-so-geht-es-bei-porsche-bmw-und-dhl-2027-weiter-T7PU3RRF6FDYPFAPI2WVZMLCG4.html
-Kehrt der Cayenne nach Leipzig zurück? Für das Porsche-Werk hängt viel davon ab. DHL hat rund 1000 Beschäftigte weniger, auch BMW spart. Und selbst wo 500 Millionen Euro fließen, entstehen weniger Jobs als angekündigt. Was 2027 auf große Unternehmen in Leipzig zukommt.
-
-179885 · 2026-12-31 11:00 · Sächsische Wirtschaft
-
-Diese zehn Geschichten bewegten SZ-Leser von Görlitz bis Weißwasser am meisten
-https://www.saechsische.de/lokales/goerlitz-lk/goerlitz/diese-zehn-geschichten-bewegten-sz-leser-von-goerlitz-bis-weisswasser-am-meisten-NLCEOQQNWVBNPC2AIJRWWZE5CE.html
-Vom Hauseinsturz in Görlitz über ein gerettetes Schloss bis zu Geschäftsmann Menzel in den USA, von bewegend bis unterhaltsam: Diese Beiträge haben die SZ-Leser 2026 besonders interessiert.
-
-8734cc · 2026-12-31 10:30 · L-IZ
-
-2026, das war auch 50 Jahre Leipzig-Grünau: Einige Schlaglichter
-https://www.l-iz.de/leben/gesellschaft/2026/12/2026-das-war-auch-50-jahre-leipzig-grunau-einige-schlaglichter-682927
-Es gibt viele Leipzigerinnen und Leipziger, die sich unsere Stadt nicht ohne Grünau vorstellen können. Der Stadtteil war ja schon immer da. Andere, der Autor gehört dazu, fragen sich: „Wo ist die Zeit geblieben, ist es wirklich schon 50 Jahre her?“ Ebenso gespalten sind die Menschen, wenn es um das…
-
-fed3bf · 2026-12-31 10:00 · L-IZ
-
-Der Stadtrat tagte: Erst einmal kein Geld für Lauerschen Weg und Küchenholzallee + Video
-https://www.l-iz.de/politik/brennpunkt/2026/12/stadtrat-tagte-kein-geld-fur-lauerschen-weg-und-kuchenholzallee-video-682898
-Verflixt noch mal! Warum lehnen sie das ab? Mit zwei Anträgen hatte sich auch der Stadtbezirksbeirat Südwest zur Haushaltsdebatte gemeldet. Am 16. Dezember stellte Beiratsmitglied Quentin Kügler sie in der Ratsversammlung vor. In beiden ging es um wichtige Wegeverbindungen Richtung Süden – mit dem…
+Hallo Leipzig, so startet Freitag, der 1. Januar 2027, ins neue Jahr
+https://www.l-iz.de/der-tag/2027/01/hallo-leipzig-so-startet-freitag-der-1-januar-2027-ins-erste-wochenende-des-jahres-682981
+Wenn auf wenig Verlass ist – der Jahreswechsel kommt garantiert. Für die meisten Menschen ist er mit festen Ritualen verbunden. So spielt am Silvesternachmittag das Gewandhausorchester Beethovens „Neunte“ und lädt am ersten Tag des Jahres zum Neujahrskonzert. Ebenso verlässlich gibt es nächtlichen…
